@@ -73,6 +73,24 @@ O `id` se repete entre provas, porque é o número da questão. Uma questão é 
 | Criar | 1 | 1 |
 | **Total** | **2.444** | **659** |
 
+## Confiabilidade da classificação
+
+**Use os níveis de Bloom com cautela.** Eles foram atribuídos por um modelo de linguagem de pequeno porte e não foram revisados questão por questão.
+
+Para medir a confiabilidade, Mateus Brunozi classificou manualmente 75 questões do corpus deduplicado. Ele não tinha acesso ao nível dado pelo modelo durante a classificação. As 75 questões eram 50 sorteadas e as 25 usadas como exemplos no gerador de questões do TCC. A concordância com o modelo foi baixa:
+
+| Conjunto | n | Mesmo nível | Até 1 nível de distância | Kappa de Cohen | Kappa ponderado linear |
+|---|---:|---:|---:|---:|---:|
+| Amostra aleatória | 50 | 48,0% | 92,0% | 0,19 | 0,22 |
+| Exemplos do gerador | 25 | 36,0% | 64,0% | 0,20 | 0,20 |
+
+- O erro mais comum é entre **Aplicar** e **Analisar**: 16 das 26 divergências da amostra. Em geral, o modelo classifica como Aplicar questões que a classificação manual pôs em Analisar.
+- O modelo atribuiu **Avaliar** a 6 questões da amostra. A classificação manual não colocou nenhuma delas nesse nível. A proporção de Avaliar na tabela acima provavelmente está superestimada.
+- Nos níveis com poucas questões (**Lembrar** e **Compreender**), nenhum dos exemplos verificados foi confirmado pela classificação manual.
+- A concentração do corpus em Aplicar e Analisar se mantém na classificação manual: 47 das 50 questões da amostra.
+
+A classificação manual foi feita por um único avaliador, então ela não é um padrão de referência definitivo. Para usos que dependam do nível de cada questão, recomenda-se revisar o rótulo antes.
+
 ## Observações
 
 - Algumas questões têm `resposta_correta` igual a `*` ou vazia (11 no corpus completo), ou com mais de uma alternativa aceita, como `B ou D`. O valor foi mantido como consta na extração.
