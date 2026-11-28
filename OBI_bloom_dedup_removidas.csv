@@ -1,0 +1,1786 @@
+id_removido,enunciado_removido,nivel_bloom_removido,id_mantido,similaridade
+3,"Se Eduardo trabalhar no Projeto 2, qual das seguintes afirmações é necessariamen",Analisar,1,0.9118
+4,"Se Bia for escolhida para trabalhar no Projeto 3, qual das afirmações é necessar",Analisar,1,0.9233
+5,O engenheiro-chefe NÃO PODE fazer as seguintes atribuições:,Analisar,1,0.9343
+6,Qual das seguintes afirmações é verdadeira?,Analisar,1,0.9441
+1,Qual das seguintes listas seguintes é uma atribuição válida de funcionários aos ,Avaliar,1,1.0
+2,Qual das seguintes é uma lista completa e correta dos funcionários que o engenhe,Analisar,1,0.9583
+3,"Se Eduardo trabalhar no Projeto 2, qual das seguintes afirmações é necessariamen",Analisar,1,0.9118
+4,"Se Bia for escolhida para trabalhar no Projeto 3, qual das afirmações é necessar",Analisar,1,0.9233
+5,O engenheiro-chefe NÃO PODE fazer as seguintes atribuições:,Analisar,1,0.9343
+6,Qual das seguintes afirmações é verdadeira?,Analisar,1,0.9441
+14,"Se a terceira palavra em um comando é ‘humor’, a primeira letra da primeira pala",Aplicar,13,0.952
+15,A última palavra de um comando NÃO PODE iniciar com a letra,Aplicar,13,0.9739
+16,Qual das seguintes palavras é válida para iniciar um comando:,Aplicar,13,0.9864
+17,"Se “homem” é a última palavra em um comando, é possível que a primeira palavra n",Aplicar,13,0.963
+18,Cada uma das seguintes palavras pode ser a última palavra em um comando EXCETO,Aplicar,13,0.9745
+20,Considere que a motocicleta de Alan percorre 21 kilometros por litro de combustí,Aplicar,19,0.9954
+19,Considere que a motocicleta de Alan percorre 24 kilometros por litro de combustí,Aplicar,19,1.0
+20,Considere que a motocicleta de Alan percorre 21 kilometros por litro de combustí,Aplicar,19,0.9954
+21,Considere que a motocicleta de Alan percorre 25 kilometros por litro de combustí,Aplicar,19,0.9512
+9,"Se as provas da profa. Sônia forem agendadas para os dias 1 e 2, qual das seguin",Analisar,7,0.9467
+10,Qual dos seguintes pares de provas NÃO pode ser agendado para o mesmo dia?,Analisar,7,0.9905
+11,Se uma prova da profa. Sônia e a prova do prof. Udo forem agendadas para o mesmo,Analisar,7,0.9286
+12,"Se as provas do prof. Téo forem agendadas para dias consecutivos, qual das segui",Analisar,7,0.9654
+15,Qual dos seguintes pares de pessoas podem estar no mesmo sub-grupo que Waldo?,Analisar,13,0.9669
+16,Qual das seguintes afirmações é necessariamente verdadeira?,Analisar,13,0.9649
+17,"Qualquer dos seguintes pares de pessoas pode estar no sub-grupo de Xuxa, EXCETO:",Analisar,13,0.9719
+18,"Se um sub-grupo é formado por Taís, Yara e Zinho, qual das pessoas abaixo devem ",Analisar,13,0.965
+2,"Se os ônibus C e D forem escalados para partir às 8:00 e 9:00, respectivamente, ",Analisar,1,0.9905
+3,Qual das seguintes alternativas lista três ônibus que podem ser escalados para p,Analisar,1,0.9236
+4,"Se o ônibus F for escalado para partir às 11:00, o ônibus E deve ser escalado pa",Analisar,1,0.9928
+5,Qual das seguintes afirmações é necessariamente verdadeira?,Analisar,1,0.9356
+6,Qual é o horário mais tardio para o qual o ônibus B pode ser escalado para parti,Analisar,1,0.9635
+12,Num dia em que dois suspeitos que entram na casa primeiro são também os que saem,Aplicar,10,0.946
+13,"Em um dia em que Kiko entra na casa em segundo e Mel entra em terceiro, qual das",Aplicar,10,0.9489
+2,Qual das seguintes afirmações poderia ser verdadeira?,Avaliar,1,0.9617
+4,"Se nem Bia nem Clara estão alocadas no terceiro andar, então qual das afirmações",Analisar,1,0.9666
+5,Qual das seguintes afirmações é sempre verdadeira?,Analisar,1,0.9824
+9,"Se Maria plantar quatro canteiros, o número máximo de canteiros que podem ser pl",Aplicar,6,0.9496
+12,Qual das seguintes afirmações poderia ser verdadeira?,Avaliar,10,0.9824
+14,Suponha que nenhuma das camadas é de presunto (nem a do sanduíche B). Se todas a,Analisar,10,0.9728
+19,Se o mapa de danos for 000010010 o menor número de postes de madeira a serem uti,Aplicar,18,0.9938
+20,Se o mapa de danos for 100101001000 o menor número de postes de madeira a serem ,Aplicar,18,0.9881
+21,Se o mapa de danos for 001010111000001000 o menor número de postes de madeira a ,Aplicar,18,0.9939
+2,"Se L é carregada, qual das seguintes músicas não pode ser carregada?",Analisar,1,0.968
+3,"Se exatamente duas músicas longas são carregadas, qual das seguintes músicas dev",Analisar,1,0.9613
+4,"Se J é carregada, cada uma das seguintes músicas deve ser também carregada EXCET",Analisar,1,0.9626
+5,"Se H não é carregada, qual dos seguintes pares de músicas poderia ser carregado?",Analisar,1,0.9633
+6,Qual dos seguintes é um par de músicas que NÃO pode ser carregado junto?,Analisar,1,0.9639
+7,"Se exatamente quatro músicas são carregadas e uma delas é L, qual das seguintes ",Analisar,1,0.96
+9,"Se a apresentação de R na primeira semana for na terça-feira, qual das seguintes",Aplicar,8,0.9653
+11,"Se uma das apresentações de R é em uma sexta-feira, em qual dia da semana deve s",Analisar,8,0.9736
+12,"Se ambas as apresentação de R são tão tarde na semana quanto possível, qual é o ",Analisar,8,0.9715
+13,"Se uma das apresentações de T é em uma segunda-feira, qual das seguintes alterna",Analisar,8,0.9693
+15,"Se a palestra T for apresentada no Auditório 1, qual das seguintes palestras ser",Analisar,14,0.9642
+16,Se a palestra R for apresentada em um dos auditórios no mesmo horário que a pale,Analisar,14,0.9659
+17,"Se a ordem, da primeira para a última, das palestras no Auditório 2 for O, X, T,",Analisar,14,0.9666
+18,Se a palestra F for apresentada entre a palestra X e a palestra R no Auditório 2,Analisar,14,0.9637
+22,"Se B e E forem exibidas, qual das seguintes alternativas NÃO pode ser uma lista ",Aplicar,21,0.9686
+23,Cada uma das alternativas abaixo apresenta itens que podem ser exibidos juntos E,Aplicar,21,0.9825
+12,Qual das seguintes alternativas é um possível conjunto de medalhas a serem exibi,Aplicar,21,0.9749
+13,"Se F é exibida, qual das seguintes alternativas é necessariamente verdadeira?",Aplicar,21,1.0
+14,"Se B e E forem exibidas, qual das seguintes alternativas NÃO pode ser uma lista ",Aplicar,21,0.9686
+15,Cada uma das alternativas abaixo apresenta itens que podem ser exibidos juntos E,Aplicar,21,0.9825
+28,Qual a tradução correta para a forma pós-fixa da expressão infixa abaixo? ( a * ,Aplicar,26,0.9345
+29,Qual o valor da expressão pós-fixa abaixo? 5 3 + 6 * 2 1 + /,Aplicar,26,1.0
+30,Qual o valor da expressão pós-fixa abaixo? 1 2 + 3 4 - + 5 6 + 7 8 - - *,Aplicar,26,0.9896
+31,Qual a tradução correta para a forma pós-fixa da expressão infixa abaixo? ( a * ,Aplicar,26,0.9301
+2,Se o fazendeiro está em D e deseja chegar a A por uma sequência de trilhas que n,Aplicar,1,0.9361
+4,Se o fazendeiro percorre o comprimento inteiro de cada trilha exatamente uma vez,Analisar,1,0.9701
+5,"Se, tomando atalhos fora das trilhas, o fazendeiro pudesse ir de C a D por um ca",Analisar,1,0.9623
+6,Se a distância em linha reta entre A e D é igual à distância em linha reta entre,Analisar,1,0.9508
+8,Beto pode viajar com cada criança abaixo EXCETO,Aplicar,7,0.9719
+10,Aldo NUNCA pode viajar com qual das seguintes crianças?,Analisar,7,0.9697
+11,"Se Beto viaja na mesma van que Fátima, então Guta deve necessariamente viajar co",Analisar,7,0.9745
+23,"Se N vencer o jogo 5, qual dos seguintes é um par de jogadores que necessariamen",Analisar,22,0.9753
+25,"Se Y vencer o jogo 4 e o vencedor do jogo 1 não vencer o jogo 5, qual das seguin",Avaliar,22,0.967
+26,"Se N vence o jogo 5, qual dos seguintes é um jogador que vence pelo menos dois j",Analisar,22,0.9727
+27,"Se T vence ao menos um jogo, qual dos jogadores seguintes poderia ser o campeão?",Avaliar,22,0.9765
+28,"Se N vence o jogo 2, qual é o número máximo de jogadores que poderiam ser campeõ",Analisar,22,0.9697
+33,"Qual o número que falta na sequência 10, 5, 7, 22, ?, 63, 119, 216, ...",Analisar,32,0.9919
+34,"Qual o número que falta na sequência 4, 9, 25, 49, 121, ?, 289, 361, ...",Analisar,32,0.9916
+35,"Qual o número que falta na sequência 15, 46, 23, 70, 35, 106, 53, ?, 80, 40, 20,",Analisar,32,0.9904
+2,Que barras devem ser colocadas na bolsa para que ela carregue o maior valor poss,Aplicar,1,0.9014
+3,"Se a condição das barras terem de ser mantidas inteiras for desconsiderada, ou s",Aplicar,1,0.9133
+4,Qual barra possui a maior relação de valor por peso?,Aplicar,1,0.9135
+5,Se a condição da bolsa do arqueólogo carregar 5 quilos fosse mudada para uma car,Aplicar,1,0.954
+11,Quantas viagens são necessárias para o arqueólogo levar todas as barras ao barco,Aplicar,1,0.9657
+12,Se a condição da bolsa do arqueólogo carregar 5 quilos fosse mudada para uma car,Aplicar,1,0.9441
+14,Que barras devem ser colocadas na bolsa para que ela carregue o maior valor poss,Aplicar,1,0.8898
+15,"Se a condição das barras terem de ser mantidas inteiras for desconsiderada, ou s",Aplicar,1,0.9008
+7,"Se Carlos limpar a Cozinha, então qual das alternativas abaixo são os cômodos qu",Aplicar,6,0.9435
+8,"Se Alan limpar a Cozinha, então qual das alternativas abaixo são os cômodos que ",Aplicar,6,0.9424
+9,"Se Carlos limpar o Banheiro, então qual das alternativas abaixo são os cômodos q",Aplicar,6,0.9395
+10,"Se Alan limpar o Quintal, quem irá limpar a Cozinha?",Aplicar,6,0.9343
+8,"Se Carlos limpa a cozinha, então qual das alternativas seguintes é a lista compl",Analisar,6,0.878
+9,"Se Aldo limpa a cozinha, então qual das alternativas seguintes é a lista complet",Analisar,6,0.8841
+10,"Se Douglas não limpa o quarto, então qual das alternativas é a lista completa e ",Analisar,6,0.8869
+13,Suponha que só cabem quatro itens na sacola e Lucas está levando Alface. Quais s,Aplicar,11,0.9493
+14,Qual a menor quantidade de itens que Lucas deve comprar para satisfazer as condi,Aplicar,11,0.9341
+15,Qual a maior quantidade de itens que Lucas pode comprar satisfazendo as condiçõe,Aplicar,11,0.9337
+11,Qual a menor quantidade de itens que Lucas deve comprar para satisfazer as condi,Aplicar,11,0.9341
+12,Qual das opções abaixo mostra uma compra correta na feira?,Aplicar,11,1.0
+13,Suponha que só cabem quatro itens na sacola e Lucas está levando Alface. Quais s,Aplicar,11,0.9493
+14,Qual das opções abaixo mostra uma compra ERRADA na feira?,Avaliar,11,0.9906
+15,Qual a maior quantidade de itens que Lucas pode comprar satisfazendo as condiçõe,Aplicar,11,0.9337
+17,Qual ordem de digitação exibe na tela a sequência “1 3 5”?,Aplicar,16,0.9701
+18,O que é exibido na tela se for digitada a sequência “E-A-E-B-B-D-D-C-C-E”?,Aplicar,16,0.9531
+19,O que é exibido na tela se for digitada a sequência “D-D-C-D-B-D-D-A-E-E-D-E-A-B,Aplicar,16,0.951
+20,Deseja-se uma nova tecla que subtraia o valor sete de “NUM”. Qual das sequências,Aplicar,16,0.8976
+16,Qual ordem de digitação exibe na tela a sequência “10 9 8 7”?,Aplicar,16,1.0
+17,Qual ordem de digitação exibe na tela a sequência “1 3 5”?,Aplicar,16,0.9701
+18,"Se a tecla “B”tiver um problema e n˜ao puder ser usada, como pode ser impressa n",Aplicar,16,0.9601
+19,O que é exibido na tela se for digitada a sequência “E-A-E-B-B-D-D-C-C-E”?,Aplicar,16,0.9531
+20,O que é exibido na tela se for digitada a sequência “D-D-C-D-B-D-D-A-E-E-D-E-A-B,Aplicar,16,0.951
+16,"O que é exibido na tela se for digitada a sequência ""D-D-C-D-B-D-D-A-E-E-D-E-A-B",Aplicar,16,0.931
+17,"Qual ordem de digitação exibe na tela a sequência ""10 9 8 7""?",Aplicar,16,0.9753
+18,"Se a tecla ""B"" tiver um problema e não puder ser usada, como pode ser impressa n",Aplicar,16,0.9533
+19,"O que é exibido na tela se for digitada a sequência ""E-A-E-B-B-D-D-C-C-E""?",Aplicar,16,0.9357
+20,"Qual ordem de digitação exibe na tela a sequência ""1 3 5""?",Aplicar,16,0.9398
+16,"O que é exibido na tela se for digitada a sequência ""D-D-C-D-B-D-D-A-E-E-D-E-A-B",Aplicar,16,0.9498
+17,"Qual ordem de digitação exibe na tela a sequência ""10 9 8 7""?",Aplicar,16,0.9907
+18,"Se a tecla ""B"" tiver um problema e não puder ser usada, como pode ser impressa n",Aplicar,16,0.9609
+19,"O que é exibido na tela se for digitada a sequência ""E-A-E-B-B-D-D-C-C-E""?",Aplicar,16,0.9525
+20,"Qual ordem de digitação exibe na tela a sequência ""1 3 5""?",Aplicar,16,0.9612
+6,O que é exibido na tela se for digitada a sequência B D D A E E D E A B E ?,Aplicar,16,0.9474
+7,Qual ordem de digitação entre as seguintes exibe na tela a sequência 10 9 8 7?,Aplicar,16,0.9769
+8,"Se a tecla B tiver um problema e não puder ser usada, qual das ordens seguintes ",Aplicar,16,0.9469
+9,Qual o menor número de teclas que devem ser pressionadas para que a tela exiba o,Aplicar,16,0.9191
+10,Qual das ordens de digitação seguintes exibe na tela a sequência 1 3 5?,Aplicar,16,0.9561
+3,Qual das opções abaixo sempre é verdadeira?,Analisar,1,0.9597
+4,"Se João for colocado na cadeira adjacente à cadeira vazia, então quais são os tr",Analisar,1,0.9709
+5,"Se exatamente quatro gêneros de filmes são alugados, qual deve estar incluído?",Analisar,1,0.934
+20,Se Eduardo está na cadeira 3 então qual das opções abaixo é necessariamente verd,Aplicar,1,0.9517
+21,Suponha que a condição de existir uma cadeira vazia foi alterada tal que agora d,Analisar,1,0.9406
+22,Qual das seguintes opções é uma associação correta dos números das cadeiras com ,Analisar,1,0.9741
+23,"Se João for colocado na cadeira adjacente à cadeira vazia, então quais são os tr",Analisar,1,0.9617
+24,Qual das opções abaixo sempre é verdadeira?,Analisar,1,0.9511
+8,"Se exatamente quatro gˆeneros de ﬁlmes s˜ao alugados, qual deve estar inclu´ıdo?",Analisar,6,0.8767
+9,Qual o maior número de gêneros de filmes que podem ser alugados?,Aplicar,6,0.9487
+10,"Se faroeste é alugado, qual é o maior número de gêneros que podem ser alugados?",Aplicar,6,0.9388
+12,"Para as fichas 1, 2, 3, 4, 5, 0, 0, 2 de Roberto e 0, 0, 1, 2, 3, 3, 4, 5 de Ana",Aplicar,11,0.9398
+13,"Para as fichas 2, 3, 3, 4, 5, 1, 1, 2 de Roberto e 4, 4, 4, 2, 3, 1, 0, 5 de Ana",Aplicar,11,0.9416
+14,"Para as fichas 2, 3, 3, 4, 5, 1, 1, 2 de Roberto e 4, 4, 4, 2, 3, 1, 0, 5 de Ana",Aplicar,11,0.919
+15,"Para as fichas 1, 3, 4, 5, 2, 3, 1, 0, 1, 1, 0 de Roberto e 2, 3, 0, 5, 0, 4, 2,",Aplicar,11,0.8609
+3,Qual opção abaixo representa um caminho válido para o carteiro percorrer?,Aplicar,1,0.9053
+4,Considere que o valor “X” da tabela seja substitu´ıdo pelo valor 2 (ou seja: Ori,Aplicar,1,0.901
+5,Considere a estratégia de sempre escolher o próximo bairro do caminho como sendo,Aplicar,1,0.8671
+2,Qual a distância que o carteiro percorre se sair do bairro A e for para B atravé,Aplicar,1,0.9162
+3,Qual opção abaixo representa um caminho váido para o carteiro percorrer?,Aplicar,1,0.9036
+4,Considere que o carteiro já percorreu o caminho A-D-B e está no bairro B. Qual a,Analisar,1,0.8968
+5,Considere a estratégia de sempre escolher o próximo bairro do caminho como sendo,Aplicar,1,0.8708
+8,"Se S é selecionado, qual dos CDs abaixo também deve ser obrigatoriamente selecio",Aplicar,6,0.9785
+9,"Se V não é selecionado, qual par de CD’s deve ser obrigatoriamente selecionados?",Aplicar,6,0.976
+10,Qual dos pares contém CD’s que não podem ser selecionados ao mesmo tempo?,Analisar,6,0.9697
+12,"Suponha que o computador A envia uma mensagem M para B e para C, o computador B ",Aplicar,11,0.9506
+13,Considere a seguinte técnica para que os computadores determinem quem é o líder:,Aplicar,11,0.9395
+15,Sabe-se de um método de definição de líder para o qual uma rede com quatro compu,Aplicar,11,0.9045
+18,"Se Sandro adiciona em seu prato o menor número possível de acompanhamentos, qual",Aplicar,16,0.9638
+19,"Se Sandro adiciona o acompanhamento U e exatamente outros dois acompanhamentos, ",Aplicar,16,0.9408
+20,"Se Sandro adiciona o molho 1 e o molho 2, então qual das opções de acompanhament",Aplicar,16,0.9517
+21,Qual das opções abaixo pode ser uma lista completa e correta de molhos e acompan,Aplicar,16,1.0
+22,"Se exatamente quatro acompanhamentos são colocados, qual acompanhamento deve ter",Analisar,16,0.964
+23,"Se Sandro adiciona em seu prato o menor número possível de acompanhamentos, qual",Aplicar,16,0.9638
+24,"Se Sandro adiciona o acompanhamento U e exatamente outros dois acompanhamentos, ",Aplicar,16,0.9408
+25,"Se Sandro adiciona o molho 1 e o molho 2, então qual das opções de acompanhament",Aplicar,16,0.9517
+22,"Se H é visitada em segundo lugar, então a cidade S pode ser visitada em:",Aplicar,21,0.9804
+23,"Se E e G são, respectivamente, a primeira e a segunda cidades visitadas, quantas",Aplicar,21,0.9787
+7,"Se, na corrida, R termina em primeiro lugar, qual a pior colocação em que V pode",Analisar,6,0.9812
+8,"Se, na corrida, S termina em segundo lugar, qual das aﬁrmações abaixo pode ser v",Analisar,6,0.9968
+9,"Se, na corrida, S termina em sexto lugar e Q termina em quinto, qual das aﬁrmaçõ",Analisar,6,0.9927
+10,"Se, na corrida, R termina em segundo lugar e Q termina em quinto, qual das aﬁrma",Analisar,6,0.9982
+12,Qual das seguintes op¸c˜oes a seguir ´e necessariamente falsa?,Avaliar,11,0.9875
+15,"Se é verdade que a revista mais barata custa R$ 11,00 e a mais cara custa R$ 15,",Aplicar,11,0.9195
+18,"Se T e P são comidos, respectivamente, no dia 5 e 7, qual das opções abaixo é um",Aplicar,16,0.9608
+19,"Se P é comido algum dia antes de U, qual das opções abaixo é necessariamente fal",Analisar,16,0.9517
+20,"Se Q é comido no dia 7, qual das opções abaixo é um dia em que O pode ser comido",Aplicar,16,0.9601
+8,"Se Karina está trabalhando exatamente quatro dias da semana, então qual dos pare",Aplicar,6,0.9819
+9,Se José está trabalhando exclusivamente nos mesmos dias que Maria está trabalhan,Analisar,6,0.9635
+10,Se Karina está trabalhando somente um dia e Laura está trabalhando exatamente qu,Aplicar,6,0.9853
+12,Qual das opções abaixo é uma lista completa e correta de máquinas para as quais ,Aplicar,11,0.9552
+13,Qual das sequências de cabos abaixo representa um caminho que uma mensagem tem d,Aplicar,11,0.9624
+15,Mensagens restritas são mensagens que devem percorrer um único cabo. Qual cabo d,Analisar,11,0.9293
+17,Qual das seguintes opções é sempre verdadeira?,Aplicar,16,0.9731
+18,Qual é o número total de possíveis tarefas que podem ser realizadas em primeiro ,Aplicar,16,0.966
+19,Se R é a quinta tarefa a ser realizada então qual das opções é verdadeira?,Aplicar,16,0.9754
+7,Qual das seguintes opções é uma lista completa e correta de acompanhamentos que ,Analisar,6,0.9647
+9,Se H e G são escolhidos então qual dos acompanhamentos não pode ser escolhido?,Analisar,6,0.993
+10,Suponha que o acompanhamento A foi escolhido. Qual das opções abaixo é uma lista,Aplicar,6,0.9634
+13,"Se T está num grupo com R, qual das seguintes afirmações é verdadeira?",Analisar,11,0.9647
+14,"Se L não está num grupo com S, qual das opções é verdadeira?",Analisar,11,0.9605
+15,Qual é o número máximo de diferentes grupos que podem ser associados ao desenvol,Analisar,11,0.9604
+17,Se S está no carro 6 qual das seguintes opções é sempre verdadeira?,Analisar,16,0.9736
+18,"Se B está no carro 4, qual das seguintes opções não pode ser verdadeira?",Analisar,16,0.9724
+19,"Se A está no carro 6, qual dos seguintes carros B não pode estar?",Analisar,16,0.9779
+20,"Se S está no carro 2 e B está no carro 6, qual dos seguintes carros é aquele que",Analisar,16,0.9817
+2,"Se a reunião na casa de B é a terceira, então a reunião na casa de F pode ser em",Analisar,1,0.9396
+3,Se a reunião na casa de B é imediatamente antes ou imediatamente depois da reuni,Analisar,1,0.9422
+4,A segunda reunião pode ser na casa de:,Analisar,1,0.9415
+5,Qual das opções abaixo é uma lista correta e completa de possíveis casas nas qua,Analisar,1,0.9608
+1,Qual das seguintes opções é uma lista completa e correta da ordem das reuniões d,Analisar,1,1.0
+2,"Se a reunião na casa de B é a terceira, então a reunião na casa de F pode ser em",Analisar,1,0.9396
+3,Se a reunião na casa de B é imediatamente antes ou imediatamente depois da reuni,Analisar,1,0.9422
+4,A segunda reunião pode ser na casa de:,Analisar,1,0.9415
+5,Qual das opções abaixo é uma lista correta e completa de possíveis casas nas qua,Analisar,1,0.9608
+7,Qual dos seguintes livros não pode ser estudado pelo estudante B?,Analisar,6,0.9688
+8,"Se B estuda o livro 5, qual dos livros abaixo deve ser obrigatoriamente estudado",Analisar,6,0.9345
+9,"Se tanto A quanto C estudam o livro 3, qual dos livros abaixo sempre será estuda",Analisar,6,0.9626
+10,Se o livro 6 é removido da lista de livros e todas as outras condições permanece,Analisar,6,0.9697
+12,"Se P é exposto no sábado, qual das seguintes opções é um livro que deve necessar",Analisar,11,0.9736
+13,"Se M é exposto no sábado, qual das seguintes opções é um livro que deve necessar",Analisar,11,0.9729
+14,"Se tanto J quanto M são expostos no sábado, qual dos seguintes livros deve també",Analisar,11,0.9669
+15,"Se L, M e P são exposto no mesmo dia, qual das opções abaixo é um par de livros ",Analisar,11,0.9723
+17,"Se tanto Henrique quanto Leonardo não são escolhidos, então Guilherme pode ser e",Analisar,16,0.9543
+18,"Se Otávio e Úrsula são escolhidos pelo mesmo engenheiro, qual das seguintes opçõ",Analisar,16,0.9604
+19,Se Eduardo é escolhido por Bianca e Henrique é escolhido pelo mesmo engenheiro q,Analisar,16,0.9569
+23,Qual das seguintes lutas não pode ocorrer?,Analisar,21,0.9593
+24,"Se H e A lutam em segundo, a luta que ocorre em quarto pode ter quantos diferent",Analisar,21,0.9516
+25,"Se a terceira luta é H × D, qual das seguintes opções é verdadeira?",Analisar,21,0.9494
+7,"Se P está classificado com 1 em elenco, qual dos seguintes filmes não pode ser c",Analisar,6,0.9773
+8,Qual das seguintes opções deve obrigatoriamente ser falsa?,Analisar,6,0.9626
+9,"Se T está classificado com 4 em elenco, qual das seguintes opções é necessariame",Analisar,6,0.9756
+10,"Se Q está classiﬁcado com 2 em elenco, qual dos seguintes ﬁlmes deve estar class",Analisar,6,0.972
+12,Qual das seguintes crianças deve ser necessariamente incluída em um dos times?,Analisar,11,0.9712
+13,Qual das seguintes opções pode ser duas crianças não incluídas em nenhum time?,Analisar,11,0.9656
+14,"Se E está no mesmo time de F, qual das seguintes opções é verdadeira?",Analisar,11,0.9715
+15,"Se H não está incluído em nenhum time, qual dos pares abaixo de crianças podem e",Analisar,11,0.9609
+17,"Se K e N são misturados no mesmo produto, qual das seguintes substâncias deve, c",Analisar,16,0.9595
+18,Qual das seguintes opções é sempre verdadeira?,Analisar,16,0.9744
+19,"Se Q é a terceira substância do produto B, qual das seguintes opções é uma lista",Analisar,16,0.9883
+20,"Se O e J estão no mesmo produto, qual das seguintes opções são três substâncias ",Analisar,16,0.9684
+22,Qual é o máximo número de sabores diferentes que podem ser dados ao pressionar o,Analisar,21,0.9459
+24,Se o sabor de Presunto é dado pelo botão que está mais alto que o botão que dá o,Analisar,21,0.9032
+25,"Se o sabor de Pizza não está no botão rotulado Pizza, qual das seguintes opções ",Analisar,21,0.9292
+4,"Se G, I e S estão no grupo, quem deve estar também presente?",Aplicar,1,0.9891
+7,Depois de 2 minutos quantos clientes foram ao todo atendidos nos três caixas?,Aplicar,6,0.9595
+8,"Se somente o caixa A estiver atendendo, em quanto tempo os 100 clientes serão at",Aplicar,6,0.9578
+9,"Se somente os caixas B e C estiverem atendendo, quantos clientes serão atendidos",Aplicar,6,0.9581
+10,"Foram atendidos 24 clientes em 16 minutos, quais caixas estavam atendendo?",Aplicar,6,0.946
+12,"Se exatamente duas pessoas estão salvando o arquivo X, qual das seguintes pessoa",Analisar,11,0.9858
+13,"Se L não está salvando o mesmo arquivo que K ou I, qual das afirmações seguintes",Analisar,11,0.9871
+15,Haveria uma única forma de configurar as pessoas com seus arquivos se fosse adic,Analisar,11,0.9478
+17,"Se T, U e X foram escolhidos, quais devem ser os outros dois?",Aplicar,16,0.992
+18,Qual das opções é uma lista completa e correta de sabores escolhidos?,Aplicar,16,0.9717
+19,"Se Z não foi escolhido, qual outro sabor também não poderá ser escolhido?",Aplicar,16,0.9926
+20,"Se Y e W foram escolhidos, quais dois sabores não podem ser escolhidos?",Aplicar,16,0.9894
+3,"Se a casa H é a primeira a ser visitada, qual a quarta casa a ser visitada?",Aplicar,1,0.9726
+4,"Se exatamente uma casa foi visitada entre F e P, quais possíveis casas são estas",Analisar,1,0.9768
+5,nan,Analisar,1,0.9739
+7,"Se foram escolhidos mais alunos do diurno, deve estar incluído obrigatoriamente ",Analisar,6,0.9621
+8,"Se foram escolhidos mais alunos do noturno, deve estar incluído obrigatoriamente",Analisar,6,0.9538
+9,"Se F e M são escolhidos, qual das afirmações seguintes é verdadeira?",Analisar,6,0.9681
+10,"Se ao invés de três membros a equipe pudesse ser formada por quatro alunos, qual",Analisar,6,0.952
+13,Se a lista completa das pessoas que obtiveram a permissão para dirigir carro inc,Analisar,11,0.9749
+14,"Se as únicas pessoas que têm permissão para dirigir carro são M, P, N, J, L e O,",Analisar,11,0.9539
+15,"Se cada pessoa tem permissão para exatamente um tipo de veículo, qual das opções",Aplicar,11,0.9809
+17,"Se Y se matriculou no curso de Ciência da Computação, qual dos seguintes estudan",Analisar,16,0.9213
+18,"Se K se matriculou em Ciência da Computação noturno, qual dos seguintes estudant",Analisar,16,0.9422
+19,"Se M e J estão matriculados em Engenharia de Computação diurno, qual das seguint",Analisar,16,0.9129
+3,Qual das seguintes opções é uma vaga que H pode ocupar?,Aplicar,1,0.9462
+4,Qual das seguintes opções deve obrigatoriamente ser falsa?,Avaliar,1,0.9064
+7,"Se a planta F for cuidada imediatamente após a planta B, e além disto, a planta ",Analisar,6,0.9825
+8,Suponha que a planta D é a quinta a ser cuidada e I é a sétima. Qual das seguint,Analisar,6,0.9923
+9,"Se a quinta planta cuidada foi a H, então qual das seguintes opções é uma planta",Analisar,6,0.9809
+10,"Se ele cuidou do menor número de plantas que as regras permitem, então ele cuido",Analisar,6,0.9691
+13,Qual das seguintes afirmações deve obrigatoriamente ser falsa?,Analisar,11,0.9271
+14,Qual das seguintes opções é uma lista correta e completa de pessoas que dançaram,Analisar,11,0.9696
+15,"Se S e G dançam na quarta música, qual das seguintes afirmações deve obrigatoria",Analisar,11,0.9318
+17,Se F está no mesmo time de K e seu número de camisa é o número imediatamente ant,Analisar,16,0.9641
+18,"Se B e F estão juntos no time Y, qual dos seguintes jogadores deve obrigatoriame",Analisar,16,0.9612
+19,"Se J, H e M têm camisas com números consecutivos e estão no mesmo time, qual das",Analisar,16,0.9662
+1,Qual das seguintes op¸c˜oes ´e uma lista completa e correta de jogadores com cam,Analisar,16,0.9973
+2,Se F está no mesmo time de K e seu número de camisa é o número imediatamente ant,Analisar,16,0.9641
+3,"Se B e F estão juntos no time Y, qual dos seguintes jogadores deve obrigatoriame",Analisar,16,0.9612
+4,"Se J, H e M têm camisas com números consecutivos e estão no mesmo time, qual das",Analisar,16,0.9662
+5,Qual das seguintes afirmações não pode ser verdadeira?,Avaliar,16,0.9503
+23,"Se C e D estão no mesmo veículo, qual dos pares de pessoas deve estar no mesmo v",Analisar,21,0.9409
+24,"Se D está no veículo A e Q está no veículo B, qual das seguintes afirmações deve",Aplicar,21,0.9477
+6,Qual das seguintes opções é uma lista completa e correta de veículos com seus oc,Aplicar,21,1.0
+7,"Se C e T não estão no mesmo veículo, qual dos pares de pessoas deve estar no mes",Analisar,21,0.9413
+8,"Se C e D estão no mesmo veículo, qual dos pares de pessoas deve estar no mesmo v",Analisar,21,0.9409
+9,"Se D está no veículo A e Q está no veículo B, qual das seguintes afirmações deve",Analisar,21,0.9477
+10,Qual das seguintes aﬁrma¸c˜oes pode ser verdadeira?,Analisar,21,0.9404
+12,"Se O e T pintam o painel quatro, então S deve pintar qual dos seguintes painéis?",Analisar,11,0.9692
+13,"Se S pinta o painel três de marrom, então qual dos seguintes pares de pintores d",Analisar,11,0.9571
+14,"Se cinco painéis são pintados e o painel um e o painel cinco são azuis, então qu",Analisar,11,0.9513
+15,"Se somente quatro painéis são pintados e O e U pintam painéis diferentes, então ",Analisar,11,0.9942
+17,"Se as portas são simples e L e K estão trabalhando na porta dois, qual das opçõe",Analisar,16,0.9747
+18,"Se todos os oito carpinteiros estão trabalhando nas portas e C, F e H estão trab",Analisar,16,0.9734
+19,Se C e L estão trabalhando na porta um e H não está trabalhando em nenhuma porta,Analisar,16,0.9649
+20,"Se G e K estão trabalhando na porta dois e H e F estão trabalhando na porta um, ",Analisar,16,0.9504
+24,Se G é a terceira casa a ser limpa e é na semana seguinte à semana em que a casa,Analisar,21,0.9777
+25,"Se Dona Cida não limpa nenhuma casa na nona e décima semana, qual das seguintes ",Analisar,21,0.9381
+2,"Se exatamente dois apostadores acertaram os números sorteados, quais poderiam se",Aplicar,1,0.927
+4,"Sabendo que a soma dos números sorteados resulta em um valor maior que 20, quais",Aplicar,1,0.9254
+5,"Sabendo que o valor total do prêmio é de R$ 3.270,00, qual o máximo número de ap",Aplicar,1,0.972
+1,"Se na última semana cada vencedor recebeu R$ 200,00, e o valor do prêmio para a ",Aplicar,1,0.9424
+2,"Se exatamente dois apostadores acertaram os números sorteados, quais poderiam se",Aplicar,1,0.9328
+3,Tanto para Ana como para Clara faltou acertar apenas um número para ganhar. Ana ,Aplicar,1,0.9018
+4,"Se para João ganhar faltou acertar apenas um número, e os números sorteados fora",Aplicar,1,0.9022
+5,"Se o valor do prêmio a ser pago é R$ 327,00, então qual é o maior número de pess",Aplicar,1,0.9332
+1,"Se na última semana cada vencedor recebeu R$ 200,00, e o valor do prêmio para a ",Aplicar,1,0.9424
+2,"Se exatamente dois apostadores acertaram os números sorteados, quais poderiam se",Aplicar,1,0.9328
+3,Tanto para Ana como para Clara faltou acertar apenas um número para ganhar. Ana ,Aplicar,1,0.9018
+4,"Se para João ganhar faltou acertar apenas um número, e os números sorteados fora",Aplicar,1,0.9022
+5,"Se o valor do prêmio a ser pago é R$ 327,00, então qual é o maior número de pess",Aplicar,1,0.9332
+6,"Se na última semana cada vencedor recebeu R$ 200,00, e o valor do prêmio para a ",Aplicar,1,0.9424
+7,"Se exatamente dois apostadores acertaram os números sorteados, quais poderiam se",Aplicar,1,0.9328
+8,Tanto para Ana como para Clara faltou acertar apenas um número para ganhar. Ana ,Aplicar,1,0.9018
+9,"Se para João ganhar faltou acertar apenas um número, e os números sorteados fora",Aplicar,1,0.9022
+10,"Sabendo que a soma dos números sorteados resulta em um valor maior do que 30, en",Avaliar,1,0.9001
+1,"Se na última semana cada vencedor recebeu R$ 200,00, e o valor do prêmio para a ",Aplicar,1,0.9424
+2,"Se exatamente dois apostadores acertaram os números sorteados, quais poderiam se",Aplicar,1,0.9328
+3,Tanto para Ana como para Clara faltou acertar apenas um número para ganhar. Ana ,Aplicar,1,0.9018
+4,"Se para João ganhar faltou acertar apenas um número, e os números sorteados fora",Aplicar,1,0.9022
+5,"Sabendo que a soma dos números sorteados resulta em um valor maior do que 30, en",Avaliar,1,0.9001
+7,Considerando um período de cinco dias em que pelo menos dois carros são dirigido,Analisar,6,0.9273
+10,"Se o Sr. Obi dirige o carro A na sexta-feira, qual é o primeiro dia da semana, n",Aplicar,6,0.9586
+14,"Qual dos seguintes sabores deve estar junto, na mesma caixa, que a ração de fran",Aplicar,11,0.9596
+15,Uma caixa que contenha uma combinação de pacotes correta não pode conter dois pa,Analisar,11,0.9738
+20,"Se o andar 3 é pintado de laranja, qual é o andar mais baixo que pode ser pintad",Aplicar,16,0.9435
+1,Qual das alternativas abaixo é uma lista correta de cores para os andares da esc,Aplicar,16,1.0
+2,Qual das seguintes cores pode ser usada para pintar qualquer um dos seis andares,Lembrar,16,0.9589
+3,Qual das seguintes cores NÃO PODE ser usada para pintar o andar 3?,Avaliar,16,0.9534
+4,"Se o andar 5 não é pintado de laranja, qual das seguintes afirmativas é necessar",Analisar,16,0.947
+5,"Se o andar 3 é pintado de laranja, qual é o andar mais baixo que pode ser pintad",Aplicar,16,0.9435
+7,"Se S avalia o ﬁlme 1, qual das seguintes aﬁrma¸c˜oes deve obrigatoriamente ser v",Analisar,6,0.8817
+8,"Se T avalia o filme 5, qual dos pares de críticos abaixo podem estar avaliando f",Analisar,6,0.8959
+9,"Se U avalia o ﬁlme 4, quem NÃO pode avaliar o ﬁlme 5?",Analisar,6,0.8928
+10,"Se T avalia o ﬁlme 2, qual dos seguintes críticos deve obrigatoriamente avaliar ",Analisar,6,0.959
+13,"Se os três primeiros a largar foram A, C e B, respectivamente do primeiro ao ter",Aplicar,11,0.9615
+14,"Se A larga em segundo, D em quarto e B em último, quem poderia largar em primeir",Aplicar,11,0.9599
+15,Quem são os três garotos que não podem largar em primeiro em nenhuma configuraçã,Analisar,11,0.9639
+18,"Se A é visitado imediatamente antes de B, cada uma das afirmações pode ser verda",Analisar,16,0.9704
+19,"Se E é o terceiro amigo visitado, cada uma das seguintes afirmações pode ser ver",Analisar,16,0.9689
+2,"Cada uma das programações de música seguintes são possíveis para a semana, de se",Analisar,1,0.9471
+4,"Se uma peça do gênero comédia é programada para sexta-feira, qual das seguintes ",Avaliar,1,0.9584
+5,"Se peças do gênero comédia são programadas em dois dias, cada uma das seguintes ",Analisar,1,0.9656
+6,"Se peças do gênero drama são programadas para exatamente dois dias, é possível d",Analisar,1,0.9081
+15,"Se um aluno que recebeu M. H. for colocado no lugar 4, outro aluno que recebeu M",Analisar,14,0.932
+16,"Se os alunos que receberam bronze estão nos lugares 1 e 2, qual das seguintes af",Analisar,14,0.9464
+17,"Se o aluno que recebeu ouro está no lugar 2, qual das seguintes alternativas é n",Analisar,14,0.9743
+18,"Se nos lugares 1 e 3 tem alunos que receberam M. H., cada uma das afirmativas se",Analisar,14,0.9636
+21,Qual das afirmativas seguintes poderia ser verdadeira?,Avaliar,19,0.9653
+22,Qual das afirmativas seguintes poderia ser verdadeira?,Avaliar,19,0.9653
+23,"Se a cama de baixo do beliche C é pintada de branco, então cada uma das afirmati",Avaliar,19,0.9689
+26,"Se J usa o computador no turno 1, qual dos seguintes alunos deve usar o computad",Aplicar,25,0.9573
+28,"Se H usa o computador no turno 2, qual das seguintes alternativas é uma lista co",Aplicar,25,0.9435
+29,"Se H usa o computador imediatamente após K, e se F usa o computador imediatament",Analisar,25,0.9571
+9,"Se Marcelo é o terceiro professor entrevistado na segunda-feira, então o primeir",Analisar,7,0.9458
+10,"Se Roberto é entrevistado na terça-feira, qual das seguintes afirmativas pode se",Avaliar,7,0.9471
+11,"Se Paula é o segundo professor a ser entrevistado na terça-feira, então o quinto",Analisar,7,0.9467
+12,Se as entrevistas de Marcelo e Paula não são consecutivas (não são uma logo após,Analisar,7,0.9158
+17,Qual das afirmativas seguintes é suficiente para determinar a atividade de cada ,Analisar,13,0.947
+18,Cada uma das afirmativas abaixo é necessariamente falsa EXCETO:,Avaliar,13,0.9222
+27,Quantos cenários distintos poderiam ser o último cenário a ser modelado?,Analisar,25,0.9649
+29,"Se o porto é o terceiro cenário modelado, qual dos seguintes é uma lista complet",Aplicar,25,0.9634
+30,Se a escola é o terceiro cenário modelado e o porto é o primeiro cenário modelad,Aplicar,25,0.9605
+3,Qual das alternativas seguintes é necessariamente falsa?,Avaliar,1,0.9647
+4,"Se o processador S tem a mesma velocidade do que o processador Y, então qual das",Aplicar,1,0.9785
+5,"Se o processador U é mais veloz do que o processador Z, quantos processadores po",Aplicar,1,0.9784
+7,"Se a ordem em um turno é Enzo, Beto, Chico e Davi, e se apenas Chico é eliminado",Aplicar,6,0.9919
+8,"Se a ordem em um turno é Chico, Beto, Davi e Enzo, e se ninguém é eliminado ness",Aplicar,6,0.9916
+9,"Se a ordem em um turno é Beto, Davi, Enzo e Chico, e se ninguém é eliminado ness",Aplicar,6,0.9923
+6,"Se a ordem em um turno é Beto, Chico, Davi e Enzo, e nenhum competidor é elimina",Aplicar,6,1.0
+7,"Se a ordem em um turno é Enzo, Beto, Chico e Davi, e se apenas Chico é eliminado",Aplicar,6,0.9919
+8,"Se a ordem em um turno é Chico, Beto, Davi e Enzo, e se ninguém é eliminado ness",Aplicar,6,0.9916
+9,"Se a ordem em um turno é Beto, Davi, Enzo e Chico, e se ninguém é eliminado ness",Aplicar,6,0.9923
+10,"Se no primeiro turno e no segundo turno ninguém é eliminado, e se a ordem dos co",Analisar,6,0.973
+2,Qual das alternativas seguintes é a lista completa dos alunos que podem usar a c,Analisar,1,0.9541
+3,"Se Bia senta-se no banco 5, qual das alternativas seguintes é uma lista de camis",Analisar,1,0.9628
+5,Qual das alternativas seguintes é a lista completa das camisas que Maria poderia,Analisar,1,0.967
+12,"Se M é o único competidor Nível 1 selecionado para a comitiva, qual das seguinte",Analisar,11,0.983
+13,"Se quatro dos competidores selecionados são F, L, Q e R, quinto competidor selec",Analisar,11,0.9634
+14,"Se P é o único competidor nível 2 selecionado, qual das alternativas abaixo deve",Analisar,11,0.9733
+15,"Se G e H são ambos selecionados, então a comitiva deve incluir",Analisar,11,0.9764
+13,Qual das alternativas seguintes é uma comitiva possível?,Analisar,11,1.0
+14,"Se M é o único competidor Nível 1 selecionado para a comitiva, qual das seguinte",Analisar,11,0.983
+15,"Se quatro dos competidores selecionados são F, L, Q e R, o quinto competidor sel",Analisar,11,0.9635
+16,"Se P é o único competidor nível 2 selecionado, qual das alternativas abaixo deve",Analisar,11,0.9733
+17,"Se G e H são ambos selecionados, então a comitiva deve incluir",Analisar,11,0.9764
+17,Qual das alternativas seguintes poderia ser o único produto vendido pela loja?,Analisar,16,0.9659
+20,"Se a loja vende impressora, qual das alternativas seguintes é necessariamente fa",Avaliar,16,0.9529
+2,Para ir de Guará a Serrinha utilizando o menor número possível de linhas e paran,Aplicar,1,0.9317
+3,Se a linha L3 estiver fechada (não estiver operando) e um viajante quiser ir de ,Aplicar,1,0.9275
+4,"Para ir de metrô de Figueira a Guará, o número mínimo de paradas intermediárias ",Aplicar,1,0.9403
+5,"Se a conexão que liga diretamente Utinga e Quebrada estiver interrompida, um via",Aplicar,1,0.9309
+8,"Se a caixa 4 não contém camisetas pequenas, qual das seguintes alternativas é ne",Analisar,7,0.9894
+9,"Se a caixa 1 está etiquetada corretamente, qual das seguintes alternativas é nec",Analisar,7,0.9755
+10,"Se as caixas 1 e 4 são as que estão erradamente etiquetadas, qual das seguintes ",Analisar,7,0.9757
+11,"Se as caixas 1 e 4 são as que estão corretamente etiquetadas, qual das seguintes",Analisar,7,0.976
+7,"Se a caixa 3 não contém camisetas pequenas, qual das seguintes alternativas é ne",Analisar,7,1.0
+8,"Se a caixa 4 não contém camisetas pequenas, qual das seguintes alternativas é ne",Analisar,7,0.9894
+9,"Se a caixa 1 está etiquetada corretamente, qual das seguintes alternativas é nec",Analisar,7,0.9755
+10,"Se as caixas 1 e 4 são as que estão erradamente etiquetadas, qual das seguintes ",Analisar,7,0.9757
+11,"Se as caixas 1 e 4 são as que estão corretamente etiquetadas, qual das seguintes",Analisar,7,0.976
+12,"Se pelo menos camisetas pequenas e médias estão sabidamente na caixa 4, qual das",Avaliar,7,0.9726
+14,"Se o último jogo é contra R, então qual das seguintes alternativas poderia ser v",Analisar,13,0.9934
+15,"Se o segundo jogo é contra P, então qual das seguintes alternativas é a lista co",Analisar,13,0.9884
+16,"Se o jogo contra R é o imediatamente seguinte ao jogo contra S, qual das seguint",Analisar,13,0.9922
+17,"Se o primeiro jogo é contra T, então o jogo contra R poderia ser o",Analisar,13,0.9863
+18,"Se o jogo contra Q é o imediatamente seguinte ao jogo contra R, qual das seguint",Analisar,13,0.9868
+20,"Se Bia está na van 2, qual das seguintes alternativas é necessariamente verdadei",Aplicar,19,0.9449
+22,"Se Mário está na van 1, qual das seguintes alternativas é necessariamente verdad",Aplicar,19,0.9482
+24,"Se há exatamente seis competidores na van 1, quantas combinações de competidores",Aplicar,19,0.951
+28,"Se corrida ocorre no mesmo dia que salto em altura, qual das seguintes alternati",Aplicar,25,0.974
+29,"Se salto em distância ocorre no dia anterior a judô, qual das seguintes alternat",Analisar,25,0.9754
+30,"Se corrida ocorre no dia anterior a natação, qual das seguintes modalidades não ",Analisar,25,0.9754
+3,"Se a tarefa G é a quinta tarefa executada, qual das seguintes alternativas é nec",Analisar,1,0.9687
+5,"Se não há tarefas com prioridade baixa, qual das seguintes poderia ser a quarta ",Aplicar,1,0.9442
+6,"Se não há tarefas com prioridade alta, qual das seguintes tarefas não pode ter p",Analisar,1,0.9127
+20,"Se T dá palestra no dia 5, qual dos seguintes pares de pro ssionais pode dar pal",Analisar,18,0.9699
+21,"Se U dá palestra no dia 4, qualquer dos seguintes pro ssionais pode dar palestra",Analisar,18,0.973
+22,"Se P não dá palestra e R dá palestra no dia 1, qual das alternativas seguintes l",Analisar,18,0.9521
+23,Se Q dá palestra em um dia imediatamente anterior ou posterior ao dia em que R d,Analisar,18,0.9508
+25,"Se M não é escolhida, qual das seguintes a rmativas é necessariamente verdadeira",Analisar,24,0.9511
+26,"Se ambas I e M são escolhidas para a exposição, qual das seguintes alternativas ",Analisar,24,0.9699
+27,Qual das seguintes alternativas fornece informação su ciente para determinar tod,Analisar,24,0.9601
+28,"Se K não é escolhida para a exposição, qual das seguintes esculturas não pode se",Analisar,24,0.9572
+29,"Se I é colocada na posição 1, qual das seguintes alternativas são esculturas que",Analisar,24,0.9633
+30,"Se K é colocada na posição 3, qual das seguintes alternativas é necessariamente ",Analisar,24,0.9499
+11,Qual a palavra formada após a substituição?,Aplicar,3,1.0
+2,Qual a palavra formada após a substituição?,Aplicar,3,1.0
+2,Qual a palavra formada após a substituição?,Aplicar,3,1.0
+1,"Quando o torneio acaba, o jogador que ganhar terá quantas ﬁchas?",Aplicar,4,1.0
+3,Quantos cachorros Pedro comprou?,Aplicar,7,1.0
+6,Qual é a alternativa que mais se aproxima da quantidade de combustível que a emp,Aplicar,8,1.0
+7,Qual é o número máximo de testes que ele irá realizar?,Aplicar,5,1.0
+1,Qual é o número máximo de testes que ele irá realizar?,Aplicar,5,0.9882
+3,Qual é o número máximo de testes que ele irá realizar?,Aplicar,5,0.9882
+7,"Considerando ainda a questão anterior, qual é o número máximo de estradas que po",Aplicar,6,0.9742
+5,Qual é o número mínimo de estradas que podem ser construídas seguindo o plano de,Aplicar,6,1.0
+6,"Considerando ainda a questão anterior, qual é o número máximo de estradas que po",Aplicar,6,0.9742
+7,qual das ordens abaixo enche os caminhões resultando na menor soma de tempo de e,Avaliar,8,1.0
+8,qual o tempo mínimo para encher todos os caminhões?,Aplicar,8,0.9623
+4,qual das ordens abaixo enche os caminhões resultando na menor soma de tempo de e,Avaliar,8,1.0
+7,Qual o maior valor que um comerciante pode ter em seu caixa de forma que ele não,Aplicar,13,0.9923
+16,Se ele preparar 14 litros de suco de laranja e quiser levar a menor quantidade p,Aplicar,15,0.9683
+17,"Sem misturar sucos diferentes em uma mesma garrafa, qual das alternativas repres",Aplicar,15,0.9559
+18,"Se Daniel quiser utilizar apenas garrafas totalmente cheias de suco, qual das qu",Aplicar,15,0.9605
+19,"Uma das garrafas de Daniel quebrou e não poderá ser mais utilizada, mas Daniel n",Aplicar,15,0.9513
+15,Supondo que Daniel tenha feito 8 litros de suco de laranja e 4 litros de suco de,Aplicar,15,1.0
+16,Se ele preparar 14 litros de suco de laranja e quiser levar a menor quantidade p,Aplicar,15,0.9683
+17,"Sem misturar sucos diferentes em uma mesma garrafa, qual das alternativas repres",Aplicar,15,0.9559
+18,"Se Daniel quiser utilizar apenas garrafas totalmente cheias de suco, qual das qu",Aplicar,15,0.9605
+19,"Uma das garrafas de Daniel quebrou e não poderá ser mais utilizada, mas Daniel n",Aplicar,15,0.9513
+28,"Se Nei e Olavo dão aulas em escolas diferentes, qual das seguintes alternativas ",Analisar,25,0.949
+29,Qual das seguintes alternativas não pode ser um par de professores em Babilônia?,Analisar,25,0.942
+30,"Se Karina dá aulas em Atenas, então qual das seguintes alternativas é necessaria",Avaliar,25,0.9494
+12,"Se a senha cifrada armazenada no sistema do portão é “88”, qual é a senha do por",Aplicar,11,0.9579
+13,"Se a senha cifrada armazenada no sistema do portão é “60”, quantas senhas difere",Aplicar,11,0.948
+14,"Observe que, por exemplo, a senha cifrada de “10” também é “10”. Quantas das sen",Aplicar,11,0.8968
+21,Qual das opções a baixo mostra uma escolha válida?,Analisar,20,0.9194
+22,"Se Otávio decidir que Batata não será escolhida, quantas formas ele pode escolhe",Analisar,20,0.9407
+23,"Se as áreas destinadas a plantação não fossem limitadas a quatro, qual a maior q",Analisar,20,0.9305
+27,"Se Horácio joga o jogo de esportes, então ele pode jogar também no máximo:",Analisar,25,0.97
+29,"Se Horácio joga exatamente oito jogos, qual das seguintes alternativas é necessa",Analisar,25,0.9735
+30,"Se Horácio joga exatamente dois jogos de corrida, qual das seguintes alternativa",Analisar,25,0.9781
+2,Qual das seguintes alternativas é uma lista completa e correta de tarefas que Jo,Aplicar,1,0.9743
+3,"Se João quiser submeter a tarefa B e a tarefa E no mesmo dia, qual das seguintes",Aplicar,1,0.9878
+4,"Se João enviar a tarefa D no domingo, qual dos seguintes pares de tarefas poderi",Aplicar,1,0.9739
+5,Qual das seguintes alternativas é necessariamente verdadeira?,Aplicar,1,0.9734
+1,"Se João quiser submeter três tarefas no sábado, elas poderiam ser:",Aplicar,1,1.0
+2,Qual das seguintes alternativas é uma lista completa e correta de tarefas que Jo,Aplicar,1,0.9743
+3,"Se João quiser submeter a tarefa B e a tarefa E no mesmo dia, qual das seguintes",Aplicar,1,0.9878
+4,"Se João enviar a tarefa D no domingo, qual dos seguintes pares de tarefas poderi",Aplicar,1,0.9739
+5,Qual das seguintes alternativas é necessariamente verdadeira?,Aplicar,1,0.9734
+8,"Se Zorro, Teco e Kola aparecem na ordenação em posições consecutivas (ou seja, u",Analisar,6,0.9586
+10,Qual é o máximo número de nomes que poderiam estar entre os três mais populares ,Analisar,6,0.9548
+11,Qual das seguintes alternativas é uma possível lista completa e correta dos nome,Analisar,6,1.0
+12,Qual das seguintes alternativas é necessariamente verdadeira?,Aplicar,6,0.9765
+13,"Se Zorro, Teco e Fofo aparecem na ordenação em posições consecutivas (ou seja, u",Analisar,6,0.9583
+14,Qual o número total de nomes cuja posição na lista ordenada já pode ser determin,Aplicar,6,0.9445
+15,Qual é o máximo número de nomes que poderiam estar entre os três mais populares ,Analisar,6,0.9548
+11,Qual das seguintes alternativas é uma possível lista completa e correta dos nome,Analisar,6,1.0
+12,Qual das seguintes alternativas é necessariamente verdadeira?,Aplicar,6,0.9765
+13,"Se Zorro, Teco e Fofo aparecem na ordenação em posições consecutivas (ou seja, u",Analisar,6,0.9583
+14,Qual o número total de nomes cuja posição na lista ordenada já pode ser determin,Aplicar,6,0.9445
+15,Qual é o máximo número de nomes que poderiam estar entre os três mais populares ,Analisar,6,0.9548
+12,"Se a primeira palavra da sentença é “prato” e a terceira palavra é “reato”, a se",Aplicar,11,0.9617
+13,"Se a quinta palavra na sentença tem nove letras, qual o mínimo número de letras ",Aplicar,11,0.9932
+17,"Se Ana e Bia vão juntos ao mesmo passeio, qual das seguintes alternativas é nece",Analisar,16,0.9779
+18,"Se Carlos e Flávio são os únicos participantes em um passeio, qual das seguintes",Analisar,16,0.9617
+19,"Se o passeio Cinema é usado, qual das seguintes alternativas é uma lista complet",Analisar,16,0.962
+7,"Se Ana vai ao Zoológico e Deco vai ao Museu, qual das seguintes alternativas é n",Analisar,16,1.0
+8,"Se Ana e Bia vão juntos ao mesmo passeio, qual das seguintes alternativas é nece",Analisar,16,0.9779
+9,"Se Carlos e Flávio são os únicos participantes em um passeio, qual das seguintes",Analisar,16,0.9617
+10,"Se o passeio Cinema é usado, qual das seguintes alternativas é uma lista complet",Analisar,16,0.962
+11,Se o maior número possível de professores e de alunos participa do passeio Zooló,Aplicar,16,0.9323
+7,Qual das alternativas abaixo é uma lista completa e correta de quem poderia faze,Analisar,6,0.9914
+10,"Se Isa canta Rock e Bela canta Samba, qual das seguintes alternativas poderia se",Aplicar,6,0.9652
+18,"Se C e D estão juntos num time que usa uma câmera de vídeo, qual das seguintes a",Analisar,16,0.9455
+19,"Se D está num time que não usa uma câmera de vídeo, qual das alternativas abaixo",Analisar,16,0.937
+20,"Se V está no mesmo time que A, qual dos estudantes abaixo poderiam estar juntos ",Analisar,16,0.9454
+2,Qual das seguintes alternativas é necessáriamente verdadeira?,Analisar,1,0.9881
+3,Qual das alternativas seguintes é um par de empregados que poderiam ser ambos ge,Analisar,1,0.9907
+6,"Se D supervisiona exatamente dois empregados, qual das seguintes alternativas é ",Analisar,1,0.9807
+9,"João não pode jogar o jogo que custa R$ 1, 50 em qual dos seguintes dias?",Avaliar,7,0.9637
+10,"Se o jogo Z custa R$ 1,20, em qual dos seguintes dias João deve jogar o jogo Y?",Analisar,7,0.9631
+11,João não pode jogar o jogo Z em qual dos seguintes dias?,Analisar,7,0.9709
+12,Qual das alternativas seguintes poderia ser uma lista completa e correta dos dia,Analisar,7,0.9592
+7,Qual das alternativas seguintes é um valor que João pode gastar com os jogos em ,Avaliar,7,1.0
+8,Qual das alternativas abaixo poderia ser uma lista completa e correta dos jogos ,Analisar,7,0.9313
+9,"João não pode jogar o jogo que custa R$ 1, 50 em qual dos seguintes dias?",Avaliar,7,0.9637
+10,"Se o jogo Z custa R$ 1,20, em qual dos seguintes dias João deve jogar o jogo Y?",Analisar,7,0.9631
+11,João não pode jogar o jogo Z em qual dos seguintes dias?,Analisar,7,0.9709
+12,Qual das alternativas seguintes poderia ser uma lista completa e correta dos dia,Analisar,7,0.9592
+10,Qual das alternativas seguintes é um valor que João pode gastar com os jogos em ,Avaliar,7,1.0
+11,Qual das alternativas abaixo poderia ser uma lista completa e correta dos jogos ,Analisar,7,0.9312
+12,"João não pode jogar o jogo que custa R$ 1, 50 em qual dos seguintes dias?",Avaliar,7,0.9637
+13,"Se o jogo Z custa R$ 1,20, em qual dos seguintes dias João deve jogar o jogo Y?",Analisar,7,0.9631
+14,João não pode jogar o jogo Z em qual dos seguintes dias?,Analisar,7,0.9709
+15,Qual das alternativas seguintes poderia ser uma lista completa e correta dos dia,Analisar,7,0.9592
+14,"Se o último jogo é contra o Rumo, qual das seguintes alternativas poderia ser ve",Analisar,13,0.9822
+15,"Se o segundo jogo é contra o Franciscano, então qual das seguintes alternativas ",Analisar,13,0.9685
+16,"Se o jogo contra o Rumo é o imediatamente seguinte ao jogo contra o Salesiano, e",Analisar,13,0.9773
+17,"Se o primeiro jogo é contra o Terra, então o jogo contra o Rumo poderia ser",Analisar,13,0.9604
+18,Se o jogo contra o Rumo é o jogo imediatamente anterior ao jogo contra o Marista,Analisar,13,0.956
+13,Qual das seguintes alternativas poderia ser uma sequência de jogos?,Analisar,13,1.0
+14,"Se o último jogo é contra o Rumo, qual das seguintes alternativas poderia ser ve",Analisar,13,0.9822
+15,"Se o segundo jogo é contra o Franciscano, então qual das seguintes alternativas ",Analisar,13,0.9685
+16,"Se o jogo contra o Rumo é o imediatamente seguinte ao jogo contra o Salesiano, e",Analisar,13,0.9773
+17,"Se o primeiro jogo é contra o Terra, então o jogo contra o Rumo poderia ser",Analisar,13,0.9604
+18,Se o jogo contra o Rumo é o jogo imediatamente anterior ao jogo contra o Marista,Analisar,13,0.956
+21,"Se S é selecionado, qual das alternativas seguintes é a lista de todos os canhot",Analisar,19,0.9796
+22,"Se Z é selecionado e S não é selecionado, qual das seguintes alternativas é uma ",Analisar,19,0.9853
+23,"Se S e Z são os únicos jogadores destros selecionados, qual dos seguintes atleta",Analisar,19,0.9693
+24,"Se A é selecionado e exatamente dois destros são selecionados, qual das alternat",Analisar,19,0.9747
+28,"Se João escolhe ciclismo, qual das seguintes alternativas é necessariamente verd",Aplicar,25,0.9574
+29,"Se nenhum dos seis competidores escolhe corrida, qual das seguintes alternativas",Analisar,25,0.9528
+30,"Se Luís escolhe corrida, qual das seguintes alternativas é uma lista completa e ",Aplicar,25,0.9741
+2,Qual das seguintes alternativas é necessariamente verdadeira?,Analisar,1,0.9652
+4,"Se as palestras do geólogo e da jornalista são no mesmo dia, então qual das segu",Avaliar,1,0.9653
+5,"Se a palestra do médico é no dia anterior ao dia da palestra do sociólogo, qual ",Avaliar,1,0.9674
+6,"Se a palestra do geólogo é no dia anterior ao dia da palestra da psicóloga, qual",Analisar,1,0.9578
+20,"Se Nanda é testada sexta-feira, 8:00, qual é o dia e horário mais tarde na seman",Aplicar,19,0.95
+22,"Se Nanda e Olga são testadas em algum momento antes de Tina, qual é o dia e horá",Analisar,19,0.9336
+24,"Se Rute é testada na quinta-feira, 8:00 e Tina é testada na sexta-feira, 8:00, q",Aplicar,19,0.9566
+26,Se o cômodo 2 contém pelo menos uma fêmea beagle e o cômodo 4 contêm dois machos,Avaliar,25,0.9215
+27,Qual das seguintes alternativas é necessariamente verdadeira?,Avaliar,25,0.9561
+28,Qual das seguintes alternativas não pode ser a distribuição completa para os côm,Avaliar,25,0.9502
+29,"Se o cômodo 3 está vazio, e nenhum animal da raça beagle está em um cômodo imedi",Avaliar,25,0.886
+1,As duas amigas sentadas ao lado de Eunice são:,Compreender,1,1.0
+6,A diferença entre o valor do maior palíndrome de três dígitos e o menor palíndro,Aplicar,3,1.0
+4,A diferença entre o valor do maior palíndromo de três dígitos e o menor palíndro,Aplicar,3,0.993
+8,"Se Olga come romã, qual das seguintes alternativas é necessariamente verdadeira?",Analisar,6,0.965
+9,Qual dos seguintes pares de frutas Nei não pode comer?,Analisar,6,0.9715
+10,Qual dos seguintes pares de frutas Mario não pode comer?,Analisar,6,0.9675
+16,Qual das seguintes alternativas é uma possível lista de frutas e pessoas que as ,Aplicar,6,1.0
+17,"Se Olga come caqui e laranja, qual das seguintes alternativas é necessariamente ",Analisar,6,0.9658
+18,"Se Olga come romã, qual das seguintes alternativas é necessariamente verdadeira?",Analisar,6,0.965
+19,Qual dos seguintes pares de frutas Nei não pode comer?,Analisar,6,0.9715
+20,Qual dos seguintes pares de frutas Mario não pode comer?,Analisar,6,0.9675
+12,"Para que a maior quantidade de doces possível seja coletada, ou seja, para que E",Analisar,11,0.9813
+13,"Suponha que Maria, para ganhar mais doces, pudesse mudar exatamente uma parte da",Analisar,11,0.9669
+15,Qual das seguintes alternativas descreve uma situação que nunca pode ocorrer nes,Avaliar,11,0.9438
+18,"Se o computador executa exatamente três programas ao mesmo tempo, quantas combin",Analisar,16,0.9789
+20,"Qual das seguintes aﬁrmativas, se verdadeira, garantiria que o computador não es",Avaliar,16,0.9633
+16,Qual das seguintes alternativas é um par de programas que o computador pode exec,Aplicar,16,1.0
+17,"Se o computador executa exatamente dois programas num determinado momento, e um ",Analisar,16,0.9666
+18,"Se o computador executa exatamente três programas ao mesmo tempo, quantas combin",Analisar,16,0.9789
+19,Qual das seguintes alternativas não pode ser verdadeira?,Avaliar,16,0.9845
+20,"Qual das seguintes aﬁrmativas, se verdadeira, garantiria que o computador não es",Avaliar,16,0.9633
+23,Qual das seguintes alternativas é necessariamente verdadeira?,Avaliar,21,0.9617
+24,"Guto pode nadar em qualquer das ordens abaixo, exceto:",Analisar,21,0.9467
+25,"Se Silvia nada antes de Júlia, então o mais cedo que Júlia pode nadar é em:",Analisar,21,0.9262
+21,Qual das seguintes alternativas é uma possível lista completa e correta dos nada,Analisar,21,1.0
+22,"Se Vivian nada antes de Beto, então qual dos seguintes pode ser o segundo a nada",Avaliar,21,0.9404
+23,Qual das seguintes alternativas é necessariamente verdadeira?,Avaliar,21,0.9617
+24,"Guto pode nadar em qualquer das ordens abaixo, exceto:",Analisar,21,0.9467
+25,"Se Silvia nada antes de Júlia, então o mais cedo que Júlia pode nadar é em:",Analisar,21,0.9262
+4,"Se Clara não ﬁca no quarto de número 13, qual das seguintes alternativas é neces",Analisar,3,0.9518
+5,"Se Duda e Elisa ﬁcam no mesmo quarto, qual das seguintes alternativas é necessar",Analisar,3,0.9447
+7,Qual é o maior tamanho possível para o círculo de amigos de que Fernanda faz par,Analisar,6,0.9618
+9,"Se Guilherme e Diana não estiverem no mesmo círculo de amigos, e Ana e Ernesto f",Analisar,6,0.9373
+10,"Qual é o maior número de amizades que podem existir, ou seja, o maior número de ",Aplicar,6,0.9686
+13,"Se rock é tocado imediatamente após samba, qual poderia ser o segundo estilo toc",Aplicar,11,0.9653
+14,"Se samba é o segundo estilo a ser tocado, qual das seguintes aﬁrmativas é necess",Analisar,11,0.9697
+15,Cada um dos seguintes estilos poderia ser tocado imediatamente após hip-hop exce,Aplicar,11,0.9744
+3,"Quantas rodadas existem, no total, durante o torneio?",Aplicar,2,0.9745
+3,Qual o número total de partidas desse torneio?,Aplicar,2,0.9013
+4,Qual o número total de rodadas desse torneio?,Aplicar,2,0.8894
+7,Qual o número total de partidas desse torneio?,Aplicar,2,0.9013
+8,Qual o número total de rodadas desse torneio?,Aplicar,2,0.8894
+7,"Se Q é a segunda página mais popular, qual das seguintes aﬁrmativas não é falsa?",Avaliar,4,0.9723
+8,Cada uma das seguintes aﬁrmativas poderia ser verdadeira exceto:,Avaliar,4,0.9783
+9,"Se R é menos popular do que T e mais popular do que S, então qual das seguintes ",Avaliar,4,0.9781
+4,"Qual das seguintes poderia ser uma lista completa e correta das páginas, ordenad",Analisar,4,0.9857
+5,Qual seguintes não poderia ser a página mais popular?,Avaliar,4,0.9675
+6,"Se P é menos popular do que U, qual das seguintes aﬁrmativas poderia ser verdade",Aplicar,4,0.9652
+7,"Se Q é a segunda página mais popular, qual das seguintes aﬁrmativas não é falsa?",Avaliar,4,0.9627
+8,Cada uma das seguintes aﬁrmativas poderia ser verdadeira exceto:,Avaliar,4,0.9672
+9,"Se R é menos popular do que T e mais popular do que S, então qual das seguintes ",Avaliar,4,0.9655
+11,"Se Cacau e Bidu são treinados pela mesma policial, qual das seguintes aﬁrmativas",Analisar,10,0.943
+12,Qual das seguintes aﬁrmativas poderia ser verdadeira?,Analisar,10,0.9404
+13,Qual das seguintes alternativas é necessariamente verdadeira?,Analisar,10,0.956
+10,Qual das seguintes alternativas poderia ser uma lista completa e correta de poli,Analisar,10,0.9891
+11,"Se Cacau e Bidu são treinados pela mesma policial, qual das seguintes aﬁrmativas",Aplicar,10,0.9345
+12,Qual das seguintes aﬁrmativas poderia ser verdadeira?,Avaliar,10,0.9303
+13,Qual das seguintes alternativas é necessariamente verdadeira?,Analisar,10,0.9449
+14,"Se Espoleta é treinado por Tina, qual das seguintes alternativas é necessariamen",Avaliar,10,0.9363
+15,Os cães (ou cão) que são treinados por cada policial são completamente determina,Analisar,10,0.941
+17,Qual das seguintes aﬁrmativas poderia ser verdadeira?,Analisar,16,0.9681
+18,"Se Chico participa da terceira visita, qual das seguintes aﬁrmativas é necessari",Analisar,16,0.9727
+19,Qual dos seguintes alunos poderia participar de duas visitas consecutivas?,Analisar,16,0.969
+20,"Se Fred participa da quarta visita, então qual das seguintes aﬁrmativas poderia ",Analisar,16,0.9634
+21,Cada uma das alternativas a seguintes é uma lista completa e correta dos alunos ,Analisar,16,0.9756
+16,Qual das seguintes poderia ser uma lista correta dos pares de alunos que realiza,Analisar,16,0.9913
+17,Qual das seguintes aﬁrmativas poderia ser verdadeira?,Analisar,16,0.9327
+18,"Se Chico participa da terceira visita, qual das seguintes aﬁrmativas é necessari",Analisar,16,0.9639
+19,Qual dos seguintes alunos poderia participar de duas visitas consecutivas?,Analisar,16,0.9602
+20,"Se Fred participa da quarta visita, então qual das seguintes aﬁrmativas poderia ",Analisar,16,0.955
+21,Cada uma das alternativas a seguintes é uma lista completa e correta dos alunos ,Analisar,16,0.9668
+24,Se Manaus é visitada depois de Goiânia então qual das seguintes aﬁrmativas poder,Analisar,22,0.9502
+25,Qual das seguintes aﬁrmativas não pode ser verdadeira?,Avaliar,22,0.9518
+26,Se Salvador e Manaus são a primeira e a terceira cidades visitadas então qual da,Analisar,22,0.9513
+27,Qual das seguintes aﬁrmativas é necessariamente verdadeira?,Analisar,22,0.9427
+22,"Qual das seguintes poderia ser a ordem em que as cidades são visitadas, da prime",Analisar,22,0.9744
+23,"Se a quarta cidade visitada é Aracaju, então qual das aﬁrmativas seguintes é nec",Analisar,22,0.933
+24,Se Manaus é visitada depois de Goiânia então qual das seguintes aﬁrmativas poder,Analisar,22,0.9368
+25,Qual das seguintes aﬁrmativas não pode ser verdadeira?,Avaliar,22,0.9329
+26,Se Salvador e Manaus são a primeira e a terceira cidades visitadas então qual da,Analisar,22,0.9352
+27,Qual das seguintes aﬁrmativas é necessariamente verdadeira?,Analisar,22,0.926
+29,"Se tênis está no armário vermelho, qual das seguintes aﬁrmativas é necessariamen",Aplicar,28,0.9387
+31,"Se futebol está na prateleira 1 do armário vermelho, quantos tipos diferentes de",Aplicar,28,0.9523
+32,"Se judô está em uma prateleira de número mais baixo do que natação, qual das seg",Analisar,28,0.931
+33,"Se tênis está no armário vermelho, em uma prateleira abaixo de natação, quantas ",Aplicar,28,0.9389
+35,"Se Chico pede tomate, então qual das seguintes aﬁrmativas é necessariamente verd",Analisar,34,0.9659
+36,"Se Fábio pede alface e Chico não pede alface, qual das seguintes é uma lista com",Analisar,34,0.9794
+37,"Se Fábio não pede alface e Éder pede tomate, então qual dos seguintes são rechei",Analisar,34,0.9612
+39,Qual das seguintes aﬁrmativas é necessariamente falsa?,Avaliar,34,0.9547
+40,Se exatamente dois amigos pedem alface qual das seguintes aﬁrmativas poderia ser,Analisar,34,0.9737
+3,Qual o menor número de sapatos que você precisa pegar para garantir que no conju,Aplicar,2,0.9979
+30,"Se o prédio 2 tem exatamente três espécies de árvores, qual das seguintes aﬁrmat",Analisar,28,0.956
+32,"Se todos os quatro ipês e todos os quatro freixos são plantados, qual das seguin",Avaliar,28,0.9118
+33,"Se mais freixos são plantados do que ipês, e mais cedros são plantados do que ba",Avaliar,28,0.9387
+35,"Se apenas turmalinas azuis são usadas no colar, qual das seguintes aﬁrmativas so",Analisar,34,0.9577
+36,"Se o colar inclui quatro pedras verdes, qual das seguintes aﬁrmativas sobre o co",Analisar,34,0.9623
+38,Qual das seguintes aﬁrmativas sobre o colar é necessariamente falsa?,Avaliar,34,0.9527
+39,"Se o colar inclui o número máximo possível de pedras rosas, ele deve também incl",Analisar,34,0.9568
+40,"Se o colar inclui exatamente duas opalas rosas, qual das seguintes poderia ser u",Analisar,34,0.98
+1,Os dois amigos sentados ao lado de Eurico são:,Aplicar,1,0.9962
+2,Os dois amigos sentados ao lado de Eurico são:,Aplicar,1,0.9962
+3,Qual das alternativas abaixo não pode ser verdadeira?,Avaliar,1,0.9421
+3,Os dois amigos sentados ao lado de Eurico são:,Aplicar,1,0.9962
+4,Qual das alternativas abaixo não pode ser verdadeira?,Avaliar,1,0.9421
+1,Qual era a senha do cofre?,Lembrar,2,0.9927
+10,"Se D se apresenta no turno 1, qual dos seguintes alunos deve se apresentar no tu",Aplicar,9,0.9463
+12,"Se C se apresenta no turno 2, qual das seguintes alternativas é uma lista comple",Analisar,9,0.9474
+13,"Se C se apresenta imediatamente após E, e se A se apresenta imediatamente após F",Analisar,9,0.959
+14,Se B e F ambos se apresentam em algum turno antes do turno em que A se apresenta,Analisar,9,0.9373
+17,Qual das seguintes alternativas lista três disciplinas que podem ter seus exames,Analisar,15,0.9532
+18,"Se o exame da disciplina F for às 11:00, o exame da disciplina E deve ser:",Analisar,15,0.9939
+19,Qual das seguintes aﬁrmações é necessariamente verdadeira,Analisar,15,0.9749
+20,Qual é o horário mais tardio em que pode acontecer o exame da disciplina B?,Analisar,15,0.9759
+15,"Se o exame da disciplina G for às 9:00, o exame da disciplina E deve ser:",Analisar,15,0.9784
+16,"Se os exames das disciplinas C e D forem respectivamente às 8:00 e 9:00, o exame",Aplicar,15,0.9724
+17,Qual das seguintes alternativas lista três disciplinas que podem ter seus exames,Analisar,15,0.9455
+18,"Se o exame da disciplina F for às 11:00, o exame da disciplina E deve ser:",Analisar,15,0.9732
+19,Qual das seguintes aﬁrmações é necessariamente verdadeira,Analisar,15,0.9512
+20,Qual é o horário mais tardio em que pode acontecer o exame da disciplina B?,Aplicar,15,0.9531
+9,"Se o exame da disciplinas A for às 8:00, qual disciplina terá seu exame às 7:00?",Aplicar,15,0.9727
+10,"Se o exame da disciplina B for quatro horas depois do exame da disciplina A, em ",Analisar,15,0.9692
+13,"Se o exame da disciplina F for às 10:00, o exame da disciplina B deve ser:",Analisar,15,0.9939
+14,"Se o exame da disciplinas A for às 8:00, qual disciplina terá seu exame às 7:00?",Aplicar,15,0.9727
+15,"Se o exame da disciplina B for quatro horas depois do exame da disciplina A, em ",Aplicar,15,0.9692
+23,"Se Flora trabalhar em Arte, então qual das alternativas abaixo são tarefas que D",Analisar,21,0.9419
+24,"Se Carla trabalhar em Roteiro, então qual das alternativas abaixo são tarefas qu",Analisar,21,0.9334
+21,Qual das opções abaixo é uma atribuição de tarefas válida?,Aplicar,21,0.9467
+22,"Se Carla trabalhar em Arte, então qual das alternativas abaixo são tarefas que D",Analisar,21,0.8951
+23,"Se Flora trabalhar em Arte, então qual das alternativas abaixo são tarefas que D",Analisar,21,0.8957
+24,"Se Carla trabalhar em Roteiro, então qual das alternativas abaixo são tarefas qu",Analisar,21,0.889
+25,"Se Flora trabalhar em Testes, quem trabalhará em Arte?",Compreender,21,0.8707
+10,Qual o valor enviado na mensagem ?,Aplicar,1,0.9885
+11,Qual o maior valor possível de ser enviado em uma mensagem?,Aplicar,1,1.0
+11,"Se a ordem em um turno é S, P, Q e R, e se apenas Q termina nesse turno, qual da",Aplicar,10,0.9942
+12,"Se a ordem em um turno é Q, P, R e S, e se nenhum programa termina nesse turno, ",Aplicar,10,0.993
+13,"Se a ordem em um turno é P, R, S e Q, e se nenhum programa termina nesse turno, ",Aplicar,10,0.9969
+3,"Se L é a quarta música apresentada, qual das seguintes aﬁrmativas pode ser verda",Analisar,1,0.9742
+4,"Se P é a quarta música apresentada, então a sétima música apresentada deve neces",Aplicar,1,0.9746
+5,"Se K é apresentada em algum momento após M, a quinta música apresentada não pode",Analisar,1,0.9747
+1,"Qual das seguintes é uma ordem em que as músicas podem ser apresentadas, da prim",Aplicar,1,1.0
+2,Qual das seguintes aﬁrmativas pode ser verdadeira?,Analisar,1,0.9773
+3,"Se L é a quarta música apresentada, qual das seguintes aﬁrmativas pode ser verda",Analisar,1,0.9742
+4,"Se P é a quarta música apresentada, então a sétima música apresentada deve neces",Aplicar,1,0.9746
+5,"Se K é apresentada em algum momento após M, a quinta música apresentada não pode",Analisar,1,0.9747
+8,"Se Alda, Lia e Caio aparecem na ordenação em posições consecutivas (ou seja, um ",Analisar,6,0.9255
+9,Qual o número total de estudantes cuja posição na lista ordenada já pode ser det,Aplicar,6,0.9039
+10,Se a comissão eleitoral ﬁzer uma lista de todos os alunos que poderiam estar ent,Aplicar,6,0.9243
+6,Qual das seguintes alternativas poderia ser uma lista dos estudantes ordenados d,Analisar,6,1.0
+7,Qual das seguintes alternativas é necessariamente verdadeira?,Aplicar,6,0.9484
+8,"Se Alda, Lia e Caio aparecem na ordenação em posições consecutivas (ou seja, um ",Analisar,6,0.9255
+9,Qual o número total de estudantes cuja posição na lista ordenada já pode ser det,Aplicar,6,0.9039
+10,Se a comissão eleitoral ﬁzer uma lista de todos os alunos que poderiam estar ent,Aplicar,6,0.9243
+6,Qual das seguintes alternativas poderia ser uma lista dos estudantes ordenados d,Analisar,6,1.0
+7,Qual das seguintes alternativas é necessariamente verdadeira?,Aplicar,6,0.9484
+8,"Se Alda, Lia e Caio aparecem na ordenação em posições consecutivas (ou seja, um ",Analisar,6,0.9263
+9,Qual o número total de estudantes cuja posição na lista ordenada já pode ser det,Aplicar,6,0.9039
+10,Se a comissão eleitoral fizer uma lista de todos os alunos que poderiam estar en,Aplicar,6,0.9276
+11,Qual das seguintes alternativas poderia ser uma lista dos estudantes ordenados d,Analisar,6,1.0
+12,Qual das seguintes alternativas é necessariamente verdadeira?,Aplicar,6,0.9484
+13,"Se Alda, Lia e Caio aparecem na ordenação em posições consecutivas (ou seja, um ",Analisar,6,0.9263
+14,Qual o número total de estudantes cuja posição na lista ordenada já pode ser det,Aplicar,6,0.9039
+15,Se a comissão eleitoral fizer uma lista de todos os alunos que poderiam estar en,Aplicar,6,0.9276
+11,Qual das seguintes alternativas poderia ser uma lista dos estudantes ordenados d,Analisar,6,1.0
+12,Qual das seguintes alternativas é necessariamente verdadeira?,Aplicar,6,0.9484
+13,"Se Alda, Lia e Caio aparecem na ordenação em posições consecutivas (ou seja, um ",Analisar,6,0.9263
+14,Qual o número total de estudantes cuja posição na lista ordenada já pode ser det,Aplicar,6,0.9039
+15,Se a comissão eleitoral fizer uma lista de todos os alunos que poderiam estar en,Aplicar,6,0.9276
+13,"Se S é selecionado, qual das alternativas seguintes é a lista de todas as menina",Analisar,11,0.9758
+14,"Se Z é selecionado e S não é selecionado, qual das seguintes alternativas é uma ",Analisar,11,0.974
+15,"Se S e Z são os únicos meninos selecionados, qual dos seguintes estudantes poder",Analisar,11,0.9463
+16,"Se A é selecionada e exatamente dois meninos são selecionados, qual das alternat",Analisar,11,0.9554
+25,"Se Ana e Bia estão no time 2, qual das seguintes alternativas é necessariamente ",Analisar,23,0.9551
+26,"Se Fábio está no time 1, então qual das alternativas é necessariamente falsa?",Analisar,23,0.9307
+27,"Se Ana está no mesmo time de Fábio, então qual das seguintes alternativas é nece",Aplicar,23,0.9439
+35,"Se Z é selecionada, qual das seguintes poderia ser uma lista correta das quatro ",Analisar,34,0.9959
+36,"Se V é selecionada, qual dos seguintes é um par em que as duas tarefas devem nec",Analisar,34,0.9758
+38,"Se X não é selecionada, qual das seguintes aﬁrmativas é necessariamente verdadei",Analisar,34,0.9731
+39,"Se ambas T e X são selecionadas, qual dos seguintes é um par em que nenhuma das ",Analisar,34,0.9779
+40,Qual das seguintes tarefas deve ser obrigatoriamente selecionada?,Analisar,34,0.9774
+34,Qual das seguintes poderia ser uma lista correta e completa das tarefas selecion,Analisar,34,1.0
+35,"Se Z é selecionada, qual das seguintes poderia ser uma lista correta das quatro ",Analisar,34,0.9959
+36,"Se V é selecionada, qual dos seguintes é um par em que as duas tarefas devem nec",Analisar,34,0.9758
+37,"Se ambas S e Y são selecionadas, qual dos seguintes é um par em que as duas tare",Compreender,34,0.9785
+38,"Se X não é selecionada, qual das seguintes aﬁrmativas é necessariamente verdadei",Analisar,34,0.9731
+39,"Se ambas T e X são selecionadas, qual dos seguintes é um par em que nenhuma das ",Analisar,34,0.9779
+40,Qual das seguintes tarefas deve ser obrigatoriamente selecionada?,Analisar,34,0.9774
+14,Qual das seguintes é uma lista correta e completa das áreas em que M4 pode estar,Analisar,11,0.971
+15,Qual dos seguintes é um par em que ambos os macacos podem estar na área Z?,Analisar,11,0.9698
+16,"Se M3 não está na mesma área que M2, qual das seguintes aﬁrmativas é necessariam",Analisar,11,0.9796
+19,"Se Ada senta-se exatamente entre Bia e Fátima, então Caio deve sentar-se ao lado",Analisar,17,0.9411
+20,"Se Dino senta-se ao lado de Caio, então Ada pode sentar-se ao lado de (ou seja, ",Analisar,17,0.9422
+22,"Se Bia senta-se ao lado de Dino, qual das seguintes aﬁrmativas é necessariamente",Analisar,17,0.9515
+23,"Se Ada senta-se ao lado de Eva, então Bia não pode sentar-se exatamente entre",Analisar,17,0.9394
+25,"Se a linha 6 estiver no nível 10, então qual dessas linhas estará no nível 30?",Analisar,24,0.9379
+26,"Se a linha 7 estiver no nível 40, então em quais níveis poderá estar a linha 1?",Analisar,24,0.9431
+27,"Se as linhas 2 e 8 não estiverem no mesmo nível, então em quais níveis estarão a",Analisar,24,0.9434
+28,"Se a linha 2 estiver no nível 20, então em quais níveis poderá estar a linha 6?",Analisar,24,0.9427
+30,"Na quarta-feira Lena pode fazer, antes e depois da escola, respectivamente:",Aplicar,29,0.9527
+32,"Se Lena joga volei na terça-feira, então os horários em que estuda piano podem s",Aplicar,29,0.9317
+33,"Qual dos seguintes é um par de dias em que, em ambos os dias, Lena deve estudar ",Aplicar,29,0.9406
+9,Quantos postes são necessários para uma cerca com 27 traves?,Aplicar,8,0.9652
+10,"Cada poste custa R$ 10,00 e cada trave custa R$ 5,00. Qual o custo de uma cerca ",Aplicar,8,0.9507
+17,Uma amostra que permaneça vermelha quando submetida ao teste Z e que adquira cor,Analisar,16,0.9515
+18,"Uma amostra que adquira cor laranja quando submetida ao teste X, e que posterior",Analisar,16,0.9539
+19,Os dois testes NÃO conseguirão distinguir duas amostras contendo: Amostra 1 Amos,Analisar,16,0.9375
+16,Uma amostra que contenha o virus Chicungunha e o virus Dengue mas não contenha o,Analisar,16,1.0
+17,Uma amostra que permaneça vermelha quando submetida ao teste Z e que adquira cor,Analisar,16,0.9515
+18,"Uma amostra que adquira cor laranja quando submetida ao teste X, e que posterior",Analisar,16,0.9539
+19,Os dois testes NÃO conseguirão distinguir duas amostras contendo: Amostra 1 Amos,Analisar,16,0.9375
+22,"Se Sara é selecionada, e nenhuma outra ala é selecionada, qual das seguintes alt",Analisar,20,0.9684
+23,"Se Ana é a única armadora selecionada, cada uma das seguintes alternativas é nec",Analisar,20,0.9498
+25,"Se a única pivô selecionada é Lia, cada uma das seguintes alternativas poderia s",Analisar,20,0.9544
+7,Qual das opções abaixo mostra um sanduíche de acordo com as restrições?,Aplicar,6,0.9554
+9,Qual a maior quantidade de ingredientes que o sanduíche pode ter satisfazendo as,Aplicar,6,0.9947
+10,Suponha que no máximo quatro ingredientes serão usados no sanduíche e Alface ser,Analisar,6,0.9658
+22,"Se T e N são testados em algum momento antes de S, qual das seguintes alternativ",Analisar,20,0.9531
+23,"Se N e O são testados em algum momento antes de T, qual é o dia e horário mais c",Analisar,20,0.9393
+24,"Se nenhum menino é testado na quinta-feira, 8:00, qual das seguintes alternativa",Analisar,20,0.9625
+25,"Se R é testado na quinta-feira, 8:00 e T é testado na sexta-feira, 8:00, qual da",Aplicar,20,0.965
+5,Qual é o máximo número de atletas cada um dos quais pode ser o ocupante do apart,Analisar,4,0.9691
+6,"Se J ocupa um apartamento em um andar mais baixo do que L, então qual das seguin",Analisar,4,0.9611
+7,"Se P ocupa um apartamento de um andar acima de O, e O ocupa um apartamento de um",Analisar,4,0.9571
+8,"Suponha que M ocupe a quitinete do segundo andar, mas todas as outras condições ",Analisar,4,0.9151
+4,"Se K ocupa um andar mais baixo do que P, então quem necessariamente ocupa o apar",Analisar,4,1.0
+5,Qual é o máximo número de atletas cada um dos quais pode ser o ocupante do apart,Analisar,4,0.9691
+6,"Se J ocupa um apartamento em um andar mais baixo do que L, então qual das seguin",Analisar,4,0.9611
+7,"Se P ocupa um apartamento de um andar acima de O, e O ocupa um apartamento de um",Analisar,4,0.9571
+8,"Suponha que M ocupe a quitinete do segundo andar, mas todas as outras condições ",Analisar,4,0.9151
+15,Se o caminhão visita o supermercado D em algum momento antes de visitar o superm,Analisar,14,0.966
+17,Se o caminhão visita o supermercado A em algum momento antes de visitar o superm,Avaliar,14,0.9658
+14,Qual das seguintes poderia ser uma ordem em que o caminhão visita os supermercad,Analisar,14,1.0
+15,Se o caminhão visita o supermercado D em algum momento antes de visitar o superm,Analisar,14,0.966
+16,"Se o caminhão visita o supermercado C em algum momento antes do supermercado B, ",Avaliar,14,0.9797
+17,Se o caminhão visita o supermercado A em algum momento antes de visitar o superm,Avaliar,14,0.9658
+18,Se o caminhão entrega feijão para cada supermercado visitado após o supermercado,Aplicar,14,0.9763
+20,"Se Bia estuda matemática no sábado, qual das seguintes aﬁrmativas é necessariame",Aplicar,19,0.9657
+21,"Se Bia estuda história na quinta-feira, o dia que ela deve estudar artes é:",Aplicar,19,0.942
+22,"Se Bia estuda física no sábado, qual das seguintes alternativas é necessariament",Aplicar,19,0.9725
+23,Qual das seguintes é uma noite em que ela poderia estudar geograﬁa?,Aplicar,19,0.9313
+19,"Qual das seguintes alternativas é uma sequência de matérias, de domingo até sába",Aplicar,19,1.0
+20,"Se Bia estuda matemática no sábado, qual das seguintes aﬁrmativas é necessariame",Aplicar,19,0.9657
+21,"Se Bia estuda história na quinta-feira, o dia que ela deve estudar artes é:",Aplicar,19,0.942
+22,"Se Bia estuda física no sábado, qual das seguintes alternativas é necessariament",Aplicar,19,0.9725
+23,Qual das seguintes é uma noite em que ela poderia estudar geograﬁa?,Aplicar,19,0.9313
+25,"Se Guta é entrevistada imediatamente após Lia, então qual das seguintes aﬁrmativ",Analisar,24,0.9572
+26,Qual estudante não pode ser a primeira entrevistada?,Analisar,24,0.9596
+27,"Se a sexta estudante entrevistada é Hortênsia, então qual estudante é necessaria",Analisar,24,0.9582
+29,"Cada uma das aﬁrmativas a seguir é falsa, exceto:",Analisar,24,0.9521
+24,"Se Guta é entrevistada imediatamente após Lia, então qual das seguintes aﬁrmativ",Analisar,24,0.9572
+25,Qual estudante não pode ser a primeira entrevistada?,Analisar,24,0.9596
+26,"Se a sexta estudante entrevistada é Hortênsia, então qual estudante é necessaria",Analisar,24,0.9582
+27,"Se Fernanda é a segunda entrevistada, então qual estudante poderia ser a terceir",Aplicar,24,0.9533
+28,"Cada uma das aﬁrmativas a seguir é falsa, exceto:",Analisar,24,0.9521
+32,"Se J e M dão aulas de ﬂauta, então qual das seguintes alternativas poderia ser v",Analisar,30,0.9938
+33,"Se J e exatamente duas outras professoras dão aulas de piano, então qual das seg",Analisar,30,0.9779
+29,"Se apenas uma das cinco professoras dá aulas de ﬂauta, então qual das alternativ",Avaliar,30,1.0
+30,Qual das seguintes alternativas é necessariamente verdadeira?,Analisar,30,0.9889
+31,"Se J e M dão aulas de ﬂauta, então qual das seguintes alternativas poderia ser v",Analisar,30,0.9938
+32,"Se J e exatamente duas outras professoras dão aulas de piano, então qual das seg",Analisar,30,0.9779
+33,Qual das seguintes alternativas poderia ser verdadeira?,Compreender,30,0.9921
+34,Qual das seguintes aﬁrmativas poderia ser verdadeira?,Avaliar,30,0.9798
+36,Qual das seguintes alternativas é uma conﬁguração possível de mamíferos nos cinc,Analisar,35,0.9807
+38,"Se beija-ﬂores são exibidos no viveiro 5, qual das seguintes aﬁrmativas é necess",Avaliar,35,0.9878
+39,"Se beija-ﬂores são exibidos em dois viveiros, cada uma das aﬁrmativas seguintes ",Avaliar,35,0.9798
+40,"Se canários são exibidos em dois viveiros, é possível determinar os tipos de mam",Analisar,35,0.9719
+35,Qual das seguintes aﬁrmativas é necessariamente verdadeira?,Analisar,35,1.0
+36,Qual das seguintes alternativas é uma conﬁguração possível de mamíferos nos cinc,Analisar,35,0.9807
+37,"Se ambos beija-ﬂores e canários são exibidos, qual das seguintes alternativas é ",Avaliar,35,0.9654
+38,"Se beija-ﬂores são exibidos no viveiro 5, qual das seguintes aﬁrmativas é necess",Avaliar,35,0.9878
+39,"Se beija-ﬂores são exibidos em dois viveiros, cada uma das aﬁrmativas seguintes ",Avaliar,35,0.9798
+40,"Se canários são exibidos em dois viveiros, é possível determinar os tipos de mam",Analisar,35,0.9719
+4,Se a condição de que o conteúdo de cada arca tem que ser carregado inteiro for d,Analisar,1,0.9333
+5,"Se o barquinho fosse maior e pudesse carregar, além do pirata, no máximo 230 qui",Aplicar,1,0.9818
+1,Quantas viagens são necessárias para o pirata levar todas as arcas para a ilha s,Aplicar,1,1.0
+2,"Se o pirata decidir fazer apenas uma viagem do navio para a ilha, qual ou quais ",Avaliar,1,0.9655
+3,Qual arca possui a maior relação de valor por peso?,Avaliar,1,0.95
+4,Se a condição de que o conteúdo de cada arca tem que ser carregado inteiro for d,Analisar,1,0.9333
+5,"Se o barquinho fosse maior e pudesse carregar, além do pirata, no máximo 230 qui",Aplicar,1,0.9818
+7,"Se X tem a mesma cor de Z, então qual das seguintes afirmações é necessariamente",Analisar,6,0.975
+9,Qual das seguintes casas pode ter a mesma cor que W?,Compreender,6,0.9761
+10,"Se o menor número de cores possível é usado, e uma das casas é a única que é pin",Analisar,6,0.9705
+6,Qual dos seguintes pares são casas que devem ter cores diferentes uma da outra?,Analisar,6,1.0
+7,"Se X tem a mesma cor de Z, então qual das seguintes afirmações é necessariamente",Analisar,6,0.975
+8,Qual dos seguintes pares de casas podem ter a mesma cor?,Compreender,6,0.9774
+9,Qual das seguintes casas pode ter a mesma cor que W?,Compreender,6,0.9761
+10,"Se o menor número de cores possível é usado, e uma das casas é a única que é pin",Analisar,6,0.9705
+12,"Se C não é escolhido como ingrediente, qual dos ingredientes também não pode ser",Analisar,11,0.9718
+13,Qual é o maior número de ingredientes que podem ser escolhidos obedecendo às res,Analisar,11,0.9589
+14,Se G e H são escolhidos então qual dos ingredientes não pode ser escolhido?,Analisar,11,0.9721
+15,Suponha que o ingrediente A foi escolhido. Qual das opções abaixo é uma lista de,Analisar,11,0.9824
+12,Qual dos seguintes é um par que deve necessariamente ocupar faixas consecutivas ,Analisar,11,0.9666
+13,Qual das seguintes músicas é necessariamente uma composição da banda?,Analisar,11,0.9524
+14,"Se W precede Y no CD (ou seja, W é tocada antes de Y no CD), qual das seguintes ",Analisar,11,0.9618
+15,Se há exatamente duas músicas no CD tal que ambas precedem (tocam antes de) V e ,Analisar,11,0.9676
+12,"Se o ônibus de Xexéu chega antes do ônibus de Rochinha, então exatamente quantas",Analisar,11,0.932
+13,Qual das seguintes alternativas é necessariamente verdadeira?,Analisar,11,0.9737
+15,"Se exatamente um dos ônibus chega após o de Xexéu mas antes do de Zacarias, entã",Analisar,11,0.9546
+18,Qual das seguintes alternativas poderia ser verdadeira?,Compreender,16,0.9685
+19,"Se a horta não tem alface, então qual das seguintes alternativas é necessariamen",Aplicar,16,0.9674
+20,"Se a horta tem pimentão, então qual das seguintes alternativas é necessariamente",Aplicar,16,0.9676
+7,Qual das seguintes alternativas é necessariamente verdadeira?,Analisar,6,0.9694
+8,Para qual dos seguintes pares de técnicos os dois técnicos do par poderiam conse,Analisar,6,0.9846
+10,Qual das seguintes alternativas é necessariamente verdadeira?,Avaliar,6,0.9694
+12,Para qual dos seguintes pares de carteiros é necessariamente verdadeiro que nenh,Analisar,11,0.9653
+13,Qual das seguintes alternativas é a lista completa e correta dos carteiros que p,Analisar,11,0.9564
+14,"Se as ruas que Luiz atende são separadas pelo maior número possível de ruas, qua",Analisar,11,0.9543
+15,"Suponha que, ao invés de atender uma das ruas no final do bairro, Luiz atenda as",Analisar,11,0.95
+17,Cada uma das alternativas seguintes poderia ser uma lista completa e correta dos,Analisar,16,0.9927
+18,Qual das seguintes alternativas é necessariamente verdadeira?,Analisar,16,0.9692
+20,"Se vovó tem que entregar exatamente quatro bolos de laranja, então ela poderia t",Analisar,16,0.9604
+2,"Se Gal é entrevistada imediatamente após Lia, então qual das seguintes alternati",Analisar,1,0.9423
+3,Qual aluna não pode ser a primeira entrevistada?,Analisar,1,0.9386
+4,"Se Hebe é a sexta entrevistada, então qual aluna é necessariamente a primeira en",Analisar,1,0.9336
+6,"Cada uma das seguintes alternativas é necessariamente falsa, exceto:",Analisar,1,0.9358
+8,Qual dos seguintes pares de botões não podem ser associados ao mesmo tipo de est,Analisar,7,0.9651
+11,"Se os botões 6 e 8 são associados ao mesmo tipo de estação, qual das alternativa",Analisar,7,0.9768
+12,Qual das alternativas seguintes é um par de botões tal que os dois botões não po,Analisar,7,0.9726
+13,Se o botão 6 está associado a rock e o botão 5 está associado ao mesmo tipo de e,Aplicar,7,0.968
+7,Qual das seguintes alternativas é uma lista correta e completa de como os botões,Analisar,7,0.8855
+8,Qual dos seguintes pares de botões não podem ser associados ao mesmo tipo de est,Analisar,7,0.8522
+9,"Se o botão 2 é associado a samba, qual das seguintes alternativas é necessariame",Aplicar,7,0.8704
+10,"Se os botões 5 e 8 são associados a samba, qual das seguintes alternativas é nec",Avaliar,7,0.8624
+11,"Se os botões 6 e 8 são associados ao mesmo tipo de estação, qual das alternativa",Analisar,7,0.8651
+12,Qual das alternativas seguintes é um par de botões tal que os dois botões não po,Analisar,7,0.8632
+13,Se o botão 6 está associado a rock e o botão 5 está associado ao mesmo tipo de e,Aplicar,7,0.875
+16,Qual das seguintes alternativas é necessariamente verdadeira?,Avaliar,14,0.9376
+17,Se pipas amarelas estão imediatamente abaixo da pipa mais alta e acima da pipa m,Avaliar,14,0.9217
+18,"Se a pipa mais alta é vermelha, qual das seguintes alternativas é necessariament",Avaliar,14,0.9299
+19,"Se duas pipas de mesma cor são vizinhas em altura, uma imediatamente acima da ou",Analisar,14,0.9224
+14,"Qual das seguintes é uma lista correta e completa das pipas no parque, da mais a",Avaliar,14,0.9
+15,Qual das seguintes alternativas é necessariamente verdadeira?,Analisar,14,0.8441
+16,Qual das seguintes alternativas é necessariamente verdadeira?,Avaliar,14,0.8441
+17,Se pipas amarelas estão imediatamente abaixo da pipa mais alta e acima da pipa m,Avaliar,14,0.8382
+18,"Se a pipa mais alta é vermelha, qual das seguintes alternativas é necessariament",Avaliar,14,0.8421
+19,"Se duas pipas de mesma cor são vizinhas em altura, uma imediatamente acima da ou",Analisar,14,0.8385
+21,Qual dos seguintes colaboradores pode estar em apenas um time?,Analisar,20,0.9566
+22,"Se T está em um time junto com R, qual das seguintes alternativas é necessariame",Analisar,20,0.9617
+23,"Se L não está em um time junto com S, qual das seguintes alternativas é necessar",Analisar,20,0.9602
+24,"Se M está em exatamente dois times, qual das seguintes alternativas não pode ser",Analisar,20,0.9731
+25,"Se R trabalha em exatamente dois projetos, então qual das alternativas seguintes",Analisar,20,0.9651
+26,Qual é o número máximo de times diferentes que poderiam trabalhar no projeto F?,Analisar,20,0.9429
+20,Qual das seguintes alternativas é uma lista completa e correta dos times associa,Analisar,20,0.9056
+22,"Se T está em um time junto com R, qual das seguintes alternativas é necessariame",Analisar,20,0.8747
+23,"Se L não está em um time junto com S, qual das seguintes alternativas é necessar",Analisar,20,0.8733
+24,"Se M está em exatamente dois times, qual das seguintes alternativas não pode ser",Analisar,20,0.9062
+25,"Se R trabalha em exatamente dois projetos, então qual das alternativas seguintes",Analisar,20,0.8738
+26,Qual é o número máximo de times diferentes que poderiam trabalhar no projeto F?,Analisar,20,0.8717
+29,"Qual das seguintes alternativas é um par de animais que não podem, ambos, estar ",Analisar,27,0.9778
+30,"Se o coelho é o quinto animal a ser tratado, qual das seguintes alternativas é n",Aplicar,27,0.9755
+31,"Se P é tratado o mais cedo possível, então qual das seguintes alternativas é nec",Aplicar,27,0.978
+27,Qual das seguintes alternativas poderia ser uma lista completa e correta dos ani,Analisar,27,0.891
+28,Qual dos seguintes animais deve necessariamente estar em estado sério?,Analisar,27,0.8578
+29,"Qual das seguintes alternativas é um par de animais que não podem, ambos, estar ",Analisar,27,0.8747
+30,"Se o coelho é o quinto animal a ser tratado, qual das seguintes alternativas é n",Aplicar,27,0.857
+31,"Se P é tratado o mais cedo possível, então qual das seguintes alternativas é nec",Aplicar,27,0.8507
+32,"Se nenhum animal tem estado bom, qual dos seguintes poderia ser o quarto animal ",Compreender,27,0.8391
+33,"Se nenhum animal tem estado crítico, então qual dos seguintes animais não pode t",Avaliar,27,0.9031
+35,"Se a canoa amarela não é usada, qual das seguintes alternativas é necessariament",Analisar,34,0.9665
+37,"Se O vai na canoa verde e K vai na canoa amarela, então J poderia ir",Analisar,34,0.9642
+38,"Se L vai na canoa verde e N vai na canoa vermelha, qual das seguintes alternativ",Analisar,34,0.9743
+39,"Se N e O vão na mesma canoa e J vai na canoa amarela, então qual das seguintes a",Analisar,34,0.9759
+40,"Se quatro amigos vão na canoa vermelha, então qual dos seguintes amigos deve ir ",Avaliar,34,0.975
+34,Qual das seguintes alternativas é uma lista correta e completa de amigos que vão,Analisar,34,0.9218
+35,"Se a canoa amarela não é usada, qual das seguintes alternativas é necessariament",Avaliar,34,0.8676
+36,"Se K vai na canoa azul, qual das seguintes alternativas é necessariamente falsa?",Avaliar,34,0.8642
+38,"Se L vai na canoa verde e N vai na canoa vermelha, qual das seguintes alternativ",Avaliar,34,0.8828
+39,"Se N e O vão na mesma canoa e J vai na canoa amarela, então qual das seguintes a",Analisar,34,0.8837
+40,"Se quatro amigos vão na canoa vermelha, então qual dos seguintes amigos deve ir ",Avaliar,34,0.8906
+2,Se C nadar após o menor número de estudantes possível de acordo com as condições,Analisar,1,0.9711
+5,"Se B nadar imediatamente após F, qual das seguintes alternativas é necessariamen",Avaliar,1,0.981
+6,"Se A nadar em algum momento após C, qual das seguintes alternativas poderia ser ",Analisar,1,0.9787
+8,Aos domingos o preço da passagem Centro – Brejo é promocional e custa metade do ,Aplicar,7,0.9743
+4,Qual o menor valor total em passagens para ir de ônibus de Embu para Brejo?,Aplicar,7,1.0
+5,Aos domingos o preço da passagem Centro – Brejo é promocional e custa metade do ,Aplicar,7,0.9743
+9,Qual o menor valor total em passagens para ir de ônibus de Embu para Brejo?,Aplicar,7,1.0
+10,Aos domingos o preço da passagem Centro – Brejo é promocional e custa metade do ,Aplicar,7,0.9743
+10,"Na segunda corrida, os carros iniciaram na mesma ordem da primeira corrida (ou s",Aplicar,9,0.9556
+11,A seguinte ordem de ultrapassagens ocorreu durante a primeira corrida: o carro 2,Aplicar,9,1.0
+12,"Na segunda corrida, os carros iniciaram na mesma ordem da primeira corrida (ou s",Aplicar,9,0.9556
+12,"Se Maria ocupar a cadeira vizinha à direita da tia, quem deve ocupar a cadeira v",Aplicar,11,0.9231
+13,"Se a mãe ocupar uma cadeira vizinha à cadeira de João, qual das seguintes altern",Aplicar,11,0.9278
+15,"Se há duas cadeiras entre pai e tio, quais são as duas pessoas nas cadeiras vizi",Aplicar,11,0.9553
+6,Qual das seguintes alternativas é um possível arranjo da família ao redor da mes,Aplicar,11,1.0
+7,"Se Maria ocupar a cadeira vizinha à direita da tia, quem deve ocupar a cadeira v",Aplicar,11,0.9231
+8,"Se a mãe ocupar uma cadeira vizinha à cadeira de João, qual das seguintes altern",Aplicar,11,0.9278
+9,Se o tio ocupar uma cadeira vizinha à cadeira da mãe e a tia ocupar uma cadeira ,Analisar,11,0.9283
+10,"Se há duas cadeiras entre pai e tio, quais são as duas pessoas nas cadeiras vizi",Aplicar,11,0.9553
+13,Qual das seguintes alternativas é sempre verdadeira?,Analisar,11,0.9815
+14,Se ﬁgo esté presente em todas as merendas que contêm pêra e em todas as merendas,Analisar,11,0.9565
+15,Qual das seguintes alternativas é sempre verdadeira?,Analisar,11,0.9815
+2,Qual o menor número de notas que um cliente pode usar para pagar uma mercadoria ,Aplicar,1,0.9854
+14,Qual das seguintes alternativas é sempre verdadeira?,Analisar,13,0.9602
+15,"Se Bia ocupa a cadeira 5, qual das seguintes alternativas é sempre falsa?",Analisar,13,0.9693
+1,O primeiro número que aparece nas duas sequências é 17. Quais são o segundo núme,Aplicar,1,1.0
+2,O primeiro número que aparece nas duas sequências é 17. Qual é o segundo número ,Aplicar,1,0.9881
+11,Qual das seguintes aﬁrmativas poderia ser verdadeira?,Analisar,10,0.9612
+12,"Se Rildo participa da terceira prova, qual das seguintes aﬁrmativas é necessaria",Analisar,10,0.9573
+13,Qual dos seguintes alunos poderia participar de duas provas consecutivas?,Analisar,10,0.9644
+14,"Se Ulisses participa da quarta prova, então qual das seguintes aﬁrmativas poderi",Analisar,10,0.9601
+15,Cada uma das alternativas a seguintes é uma lista completa e correta dos alunos ,Analisar,10,0.9835
+9,Qual das seguintes poderia ser uma lista correta dos pares de alunos que realiza,Analisar,10,1.0
+10,Qual das seguintes aﬁrmativas poderia ser verdadeira?,Analisar,10,0.9612
+11,"Se Rildo participa da terceira prova, qual das seguintes aﬁrmativas é necessaria",Analisar,10,0.9573
+12,Qual dos seguintes alunos poderia participar de duas provas consecutivas?,Analisar,10,0.9644
+13,"Se Ulisses participa da quarta prova, então qual das seguintes aﬁrmativas poderi",Analisar,10,0.9601
+14,Cada uma das alternativas a seguintes é uma lista completa e correta dos alunos ,Analisar,10,0.9835
+14,Qual das seguintes poderia ser uma lista correta dos pares de alunos que realiza,Analisar,10,1.0
+15,Qual das seguintes aﬁrmativas poderia ser verdadeira?,Analisar,10,0.9612
+16,"Se Rildo participa da terceira prova, qual das seguintes aﬁrmativas é necessaria",Analisar,10,0.9573
+17,Qual dos seguintes alunos poderia participar de duas provas consecutivas?,Analisar,10,0.9644
+18,"Se Ulisses participa da quarta prova, então qual das seguintes aﬁrmativas poderi",Analisar,10,0.9601
+19,Cada uma das alternativas a seguintes é uma lista completa e correta dos alunos ,Analisar,10,0.9835
+17,"Se Heitor treinar Bolinha, então qual das alternativas abaixo são cachorrinhos q",Aplicar,16,0.96
+19,"Se Heitor treinar Dengoso, então qual das alternativas abaixo são cachorrinhos q",Aplicar,16,0.9474
+20,"Se Kevin treinar Xereta, quem treinará Bolinha?",Aplicar,16,0.941
+15,Qual das opções abaixo é uma atribuição válida de cachorrinhos a treinadores?,Aplicar,16,1.0
+16,"Se Heitor treinar Bolinha, então qual das alternativas abaixo são cachorrinhos q",Aplicar,16,0.96
+17,"Se Kevin treinar Bolinha, então qual das alternativas abaixo são cachorrinhos qu",Aplicar,16,0.952
+18,"Se Heitor treinar Dengoso, então qual das alternativas abaixo são cachorrinhos q",Aplicar,16,0.9474
+19,"Se Kevin treinar Xereta, quem treinará Bolinha?",Aplicar,16,0.941
+20,Qual das opções abaixo é uma atribuição válida de cachorrinhos a treinadores?,Aplicar,16,1.0
+21,"Se Heitor treinar Bolinha, então qual das alternativas abaixo são cachorrinhos q",Aplicar,16,0.96
+22,"Se Kevin treinar Bolinha, então qual das alternativas abaixo são cachorrinhos qu",Analisar,16,0.952
+23,"Se Heitor treinar Dengoso, então qual das alternativas abaixo são cachorrinhos q",Aplicar,16,0.9474
+24,"Se Kevin treinar Xereta, quem treinará Bolinha?",Aplicar,16,0.941
+22,"Se Ana e Bia voam juntas no mesmo avião, qual das seguintes alternativas é sempr",Analisar,21,0.9852
+23,"Se Carlos e Flávio são as únicas pessoas em um avião, qual das seguintes alterna",Analisar,21,0.978
+25,"Se o maior número possível de pilotos e copilotos voam no Xingu, esse grupo é co",Aplicar,21,0.9758
+26,"Se os ônibus C e D partirem respectivamente às 8:00 e 9:00, a partida do ônibus ",Aplicar,25,0.9905
+27,Qual das seguintes alternativas lista três ônibus que podem ter suas partidas em,Aplicar,25,0.9443
+28,"Se o ônibus F partir às 11:00, o ônibus E deve partir às:",Aplicar,25,0.9888
+30,Qual é o horário mais tardio em que o ônibus B pode partir?,Aplicar,25,0.9712
+25,"Se o ônibus G partir às 9:00, a partida do ônibus E deve ser:",Aplicar,25,1.0
+26,"Se os ônibus C e D partirem respectivamente às 8:00 e 9:00, a partida do ônibus ",Aplicar,25,0.9905
+27,Qual das seguintes alternativas lista três ônibus que podem ter suas partidas em,Aplicar,25,0.9443
+28,"Se o ônibus F partir às 11:00, o ônibus E deve partir às:",Aplicar,25,0.9888
+29,Qual das seguintes aﬁrmações é necessariamente verdadeira,Analisar,25,0.9638
+30,Qual é o horário mais tardio em que o ônibus B pode partir?,Aplicar,25,0.9712
+2,"Qual o menor número de moedas que um comerciante pode dar como troco, usando ape",Aplicar,1,0.9897
+1,Qual o menor número de moedas que um cliente pode usar para pagar uma mercadoria,Aplicar,1,1.0
+2,"Qual o menor número de moedas que um comerciante pode dar como troco, usando ape",Aplicar,1,0.9897
+1,Qual o menor número de moedas que um cliente pode usar para pagar uma mercadoria,Aplicar,1,1.0
+2,"Qual o menor número de moedas que um comerciante pode dar como troco, usando ape",Aplicar,1,0.9897
+4,"Se Alice convidar K, qual das seguintes amigas não pode ser também convidada?",Analisar,3,0.9947
+5,Qual é o maior número de amigas que Alice pode convidar?,Analisar,3,0.986
+3,"Se Alice convidar L, qual das seguintes amigas pode também ser convidada?",Analisar,3,1.0
+4,"Se Alice convidar K, qual das seguintes amigas não pode ser também convidada?",Analisar,3,0.9947
+5,Qual é o maior número de amigas que Alice pode convidar?,Analisar,3,0.986
+8,Cada uma das seguintes amigas poderia ser a quinta a cantar exceto:,Analisar,7,0.9654
+9,"Se Quésia é a quinta a cantar, então qual das seguintes alternativas poderia ser",Analisar,7,0.9775
+10,"Se Flora é a sexta a cantar, então qual das seguintes alternativas é sempre verd",Analisar,7,0.9809
+11,Qual das seguintes alternativas poderia ser verdadeira?,Analisar,7,0.97
+9,"Se Guga é a terceira a cantar, então qual das seguintes alternativas não pode se",Analisar,7,1.0
+10,Cada uma das seguintes amigas poderia ser a quinta a cantar exceto:,Analisar,7,0.9654
+11,"Se Quésia é a quinta a cantar, então qual das seguintes alternativas poderia ser",Analisar,7,0.9775
+12,"Se Flora é a sexta a cantar, então qual das seguintes alternativas é sempre verd",Analisar,7,0.9809
+13,Qual das seguintes alternativas poderia ser verdadeira?,Analisar,7,0.97
+14,"Se Rute é a sétima amiga a cantar, então qual das seguintes alternativas não pod",Avaliar,7,0.9748
+28,"Qual das seguintes alternativas poderia ser a ordem de apresentação das amigas, ",Analisar,7,0.8833
+29,"Se Gabi é a quarta amiga a se apresentar, então cada uma das alternativas seguin",Analisar,7,0.9132
+30,Cada uma das alternativas seguintes poderia ser falsa exceto:,Analisar,7,0.9098
+31,"Se Júlia é a sétima amiga a se apresentar, então qual das seguintes alternativas",Analisar,7,0.8966
+32,Se Alda é a primeira amiga a se apresentar e Flora é a terceira amiga a se apres,Analisar,7,0.9265
+33,"Se Flora é a segunda amiga a se apresentar, então qual das seguintes alternativa",Analisar,7,0.912
+34,Qual das alternativas seguintes não pode ser a quinta amiga a se apresentar?,Analisar,7,0.8984
+44,"Qual das seguintes alternativas poderia ser a ordem de apresentação das amigas, ",Analisar,7,0.8833
+45,"Se Gabi é a quarta amiga a se apresentar, então cada uma das alternativas seguin",Analisar,7,0.9132
+46,Cada uma das alternativas seguintes poderia ser falsa exceto:,Analisar,7,0.9098
+47,"Se Júlia é a sétima amiga a se apresentar, então qual das seguintes alternativas",Analisar,7,0.8966
+48,Se Alda é a primeira amiga a se apresentar e Flora é a terceira amiga a se apres,Analisar,7,0.9265
+49,"Se Flora é a segunda amiga a se apresentar, então qual das seguintes alternativa",Analisar,7,0.912
+50,Qual das alternativas seguintes não pode ser a quinta amiga a se apresentar?,Analisar,7,0.8984
+18,"Qual das seguintes alternativas poderia ser a ordem de apresentação das amigas, ",Analisar,7,0.8833
+19,"Se Gabi é a quarta amiga a se apresentar, então cada uma das alternativas seguin",Analisar,7,0.9132
+20,Cada uma das alternativas seguintes poderia ser falsa exceto:,Analisar,7,0.9098
+21,"Se Júlia é a sétima amiga a se apresentar, então qual das seguintes alternativas",Analisar,7,0.8966
+22,Se Alda é a primeira amiga a se apresentar e Flora é a terceira amiga a se apres,Analisar,7,0.9265
+23,"Se Flora é a segunda amiga a se apresentar, então qual das seguintes alternativa",Analisar,7,0.912
+24,Qual das alternativas seguintes não pode ser a quinta amiga a se apresentar?,Analisar,7,0.8984
+14,Qual das seguintes alternativas é uma lista completa e correta dos palhaços que ,Analisar,13,0.964
+15,"Se o primeiro tiro de canhão lança Dumdum, qual das seguintes alternativas não p",Analisar,13,0.9579
+16,Cada uma das alternativas seguintes poderia ser falsa exceto:,Analisar,13,0.9574
+17,Qual das seguintes alternativas não pode ser uma ordem em que os palhaços são la,Analisar,13,0.9882
+18,"Se Fubá é o primeiro palhaço lançado, qual das seguintes alternativas poderia se",Analisar,13,0.955
+4,"Qual das alternativas seguintes é uma ordem possível para os lançamentos, do pri",Analisar,13,1.0
+5,Qual das seguintes alternativas é uma lista completa e correta dos palhaços que ,Analisar,13,0.964
+6,"Se o primeiro tiro de canhão lança Dumdum, qual das seguintes alternativas não p",Analisar,13,0.9579
+7,Cada uma das alternativas seguintes poderia ser falsa exceto:,Analisar,13,0.9574
+8,Qual das seguintes alternativas não pode ser uma ordem em que os palhaços são la,Analisar,13,0.9882
+9,"Se Fubá é o primeiro palhaço lançado, qual das seguintes alternativas poderia se",Analisar,13,0.955
+22,"Se A e B são do mesmo time, qual das seguintes alternativas é sempre verdadeira?",Aplicar,19,0.9773
+24,"Se E ocupa a mesa 3 no primeiro turno, então qual das seguintes alternativas é u",Compreender,19,0.9852
+25,"Se E e C são do mesmo time, então qual das seguintes alternativas é sempre verda",Analisar,19,0.9771
+16,Qual das seguintes alternativas poderia ser a ocupação das mesas no primeiro tur,Analisar,19,1.0
+17,"Se B ocupa a mesa 1 no primeiro turno, então seu parceiro no time deve ser:",Aplicar,19,0.9787
+18,Qual das seguintes alternativas é sempre falsa?,Avaliar,19,0.974
+19,"Se A e B são do mesmo time, qual das seguintes alternativas é sempre verdadeira?",Aplicar,19,0.9773
+20,"Se E ocupa a mesa 2 no primeiro turno, qual das seguintes alternativas é uma lis",Compreender,19,0.9762
+21,"Se E ocupa a mesa 3 no primeiro turno, então qual das seguintes alternativas é u",Compreender,19,0.9852
+22,"Se E e C são do mesmo time, então qual das seguintes alternativas é sempre verda",Analisar,19,0.9771
+21,Qual das seguintes alternativas poderia ser a ocupação das mesas no primeiro tur,Analisar,19,1.0
+22,"Se B ocupa a mesa 1 no primeiro turno, então seu parceiro no time deve ser:",Aplicar,19,0.9787
+23,Qual das seguintes alternativas é sempre falsa?,Avaliar,19,0.974
+24,"Se A e B são do mesmo time, qual das seguintes alternativas é sempre verdadeira?",Aplicar,19,0.9773
+25,"Se E ocupa a mesa 2 no primeiro turno, qual das seguintes alternativas é uma lis",Compreender,19,0.9762
+27,"Se Beto vai ao médico in março, qual das seguintes alternativas é sempre verdade",Analisar,26,0.9539
+28,Qual das seguintes alternativas é sempre verdadeira?,Analisar,26,0.9523
+29,"Se Chico vai ao médico em algum mês anterior ao mês em que vai ao dentista, e el",Analisar,26,0.9487
+30,Todas as alternativas seguintes poderiam ser falsas exceto:,Analisar,26,0.9451
+23,Qual das seguintes alternativas poderia ser uma lista correta dos meses em que o,Analisar,26,1.0
+24,"Se Beto vai ao médico in março, qual das seguintes alternativas é sempre verdade",Analisar,26,0.9539
+25,Qual das seguintes alternativas é sempre verdadeira?,Analisar,26,0.9523
+26,"Se Chico vai ao médico em algum mês anterior ao mês em que vai ao dentista, e el",Analisar,26,0.9487
+27,Todas as alternativas seguintes poderiam ser falsas exceto:,Analisar,26,0.9451
+28,Qual das seguintes alternativas poderia ser verdadeira?,Analisar,26,0.9509
+26,Qual das seguintes alternativas poderia ser uma lista correta dos meses em que o,Analisar,26,1.0
+27,"Se Beto vai ao médico in março, qual das seguintes alternativas é sempre verdade",Analisar,26,0.9539
+28,Qual das seguintes alternativas é sempre verdadeira?,Analisar,26,0.9523
+29,"Se Chico vai ao médico em algum mês anterior ao mês em que vai ao dentista, e el",Analisar,26,0.9487
+30,Todas as alternativas seguintes poderiam ser falsas exceto:,Analisar,26,0.9451
+32,Qual das seguintes alternativas poderia ser verdadeira?,Analisar,31,0.9842
+34,Qual das seguintes alternativas poderia ser uma lista completa e correta dos ami,Analisar,31,0.9581
+35,Qual das seguintes alternativas poderia ser uma lista completa e correta dos ami,Analisar,31,0.964
+36,Qual das alternativas seguintes é sempre verdadeira?,Analisar,31,0.9916
+29,"Se Saulo não vai a Búzios, então qual das seguintes alternativas é sempre verdad",Analisar,31,1.0
+30,Qual das seguintes alternativas poderia ser verdadeira?,Analisar,31,0.9842
+31,"Se exatamente três dos amigos vão a Canoas, então qual das seguintes alternativa",Avaliar,31,0.9818
+32,Qual das seguintes alternativas poderia ser uma lista completa e correta dos ami,Analisar,31,0.9581
+33,Qual das seguintes alternativas poderia ser uma lista completa e correta dos ami,Analisar,31,0.964
+34,Qual das alternativas seguintes é sempre verdadeira?,Analisar,31,0.9916
+39,"Se o gasoduto 7 estiver no nível 40, então em quais níveis poderá estar o gasodu",Analisar,37,0.9474
+40,"Se os gasodutos 2 e 8 não estiverem no mesmo nível, então em quais níveis estarã",Analisar,37,0.9505
+11,"Se Tina usa a gaveta 3 e apenas Mário usa a gaveta 1, então qual das alternativa",Analisar,10,0.916
+12,"Se quatro meninos usam gavetas numeradas em sequência e João usa a gaveta 5, ent",Analisar,10,0.9397
+14,"Se as primeiras três gavetas são usadas por meninas, qual das seguintes alternat",Analisar,10,0.9261
+15,"Se a gaveta 1 é usada por um menino, a gaveta 2 também é usada por um menino, e ",Aplicar,10,0.9253
+15,Qual das seguintes é uma lista completa e correta das crianças que certamente es,Analisar,10,1.0
+16,"Se Tina usa a gaveta 3 e apenas Mário usa a gaveta 1, então qual das alternativa",Analisar,10,0.916
+17,"Se quatro meninos usam gavetas numeradas em sequência e João usa a gaveta 5, ent",Analisar,10,0.9397
+18,"Considerando que a gaveta que Rita usa esteja deﬁnida, qual é o número máximo de",Analisar,10,0.8946
+19,"Se as primeiras três gavetas são usadas por meninas, qual das seguintes alternat",Analisar,10,0.9261
+20,"Se a gaveta 1 é usada por um menino, a gaveta 2 também é usada por um menino, e ",Aplicar,10,0.9253
+36,"Se apenas papel azul é usado na corda, qual das seguintes aﬁrmativas sobre a cor",Analisar,35,0.933
+38,Qual das seguintes aﬁrmativas sobre a corda é necessariamente falsa?,Avaliar,35,0.9221
+39,"Se a corda inclui o número máximo possível de bandeirinhas rosas, ela deve també",Analisar,35,0.923
+40,"Se a corda inclui exatamente duas bandeirinhas de plástico rosas, qual das segui",Analisar,35,0.9684
+8,"Uma nova estrada está sendo construída, Matão – Nazaré, na qual há uma ponte em ",Aplicar,7,0.9712
+3,Qual o menor valor a ser pago em pedágios para um caminhão com peso de 18 tonela,Aplicar,7,1.0
+4,"Quando essa estrada estiver pronta, qual será o menor valor a ser pago em pedági",Aplicar,7,0.9867
+13,"Se Luiz tocar Bateria, então qual das alternativas abaixo são instrumentos que D",Analisar,11,0.9679
+14,"Se Chico tocar Guitarra, então qual das alternativas abaixo são instrumentos que",Aplicar,11,0.9643
+15,"Se Luiz tocar Viola, quem vai tocar Bateria?",Aplicar,11,0.968
+7,Qual das opções abaixo é uma atribuição válida de instrumentos?,Aplicar,11,1.0
+8,"Se Chico tocar Bateria, então qual das alternativas abaixo são instrumentos que ",Analisar,11,0.9676
+9,"Se Luiz tocar Bateria, então qual das alternativas abaixo são instrumentos que D",Analisar,11,0.9679
+10,"Se Chico tocar Guitarra, então qual das alternativas abaixo são instrumentos que",Aplicar,11,0.9643
+11,"Se Luiz tocar Viola, quem vai tocar Bateria?",Aplicar,11,0.968
+8,Qual foi o nome mais votado na pesquisa?,Lembrar,1,1.0
+9,"Se Metro não foi o menos votado, qual das alternativas é uma ordem correta para ",Analisar,1,0.9549
+14,Se Bárbara se apresenta nas Paralelas na rotação 1 e Denise não se apresenta nas,Analisar,12,0.9547
+15,Qual das opções abaixo é uma lista completa e correta dos aparelhos em que Adria,Analisar,12,0.976
+1,Se o robô está inicialmente parado e recebe a sequência de comandos F T T F T T ,Aplicar,1,0.9767
+2,Para qual das sequências de comandos abaixo a posição ﬁnal do robô não será igua,Analisar,1,0.9479
+5,"Se Paula ocupar a poltrona 33, qual das alternativas é sempre verdadeira?",Aplicar,4,0.9742
+1,Qual das alternativas abaixo é a senha do cofre de Vó Chica?,Aplicar,3,1.0
+5,Qual das alternativas abaixo é a senha do cofre de Vó Chica?,Aplicar,3,1.0
+10,Qual das alternativas abaixo é a senha do cofre de Vô João?,Analisar,3,0.9019
+7,Qual a distância entre pescada e escala?,Aplicar,6,0.9473
+6,Qual a distância entre poesia e poema?,Aplicar,6,1.0
+7,Qual a distância entre pescada e escala?,Aplicar,6,0.9473
+6,Qual a distância entre poesia e poema?,Aplicar,6,1.0
+7,Qual a distância entre pescada e escala?,Aplicar,6,0.9473
+11,Qual a distância entre cansar e contar?,Aplicar,6,0.9511
+12,Qual a distância entre cabrito e aflito?,Aplicar,6,0.9437
+6,Qual a distância entre alerta e palerma?,Aplicar,6,0.9259
+7,Qual a distância entre atravessar e travessia?,Aplicar,6,0.9466
+16,Qual das seguintes alternativas é necessáriamente verdadeira?,Analisar,15,0.9823
+17,Qual das alternativas seguintes é um par de colaboradores que poderiam ser ambos,Analisar,15,0.9849
+20,"Se Dina supervisiona exatamente dois colaboradores, qual das seguintes alternati",Analisar,15,0.9746
+2,Se os alunos não tivessem restrição de horário e pudessem ser alocados para inic,Aplicar,1,0.9719
+9,Que pedras preciosas devem ser colocadas na bolsa para que ela carregue o maior ,Aplicar,7,0.9291
+10,Se a condição de que as pedras preciosas devem ser mantidas inteiras for descons,Aplicar,7,0.9204
+11,Se a condição da bolsa de Pedro carregar 5 quilos fosse mudada para uma carga má,Aplicar,7,0.9602
+12,Quantas viagens são necessárias para Pedro retirar todas as pedras preciosas da ,Aplicar,7,1.0
+13,Qual pedra preciosa possui a maior relação de valor por peso?,Avaliar,7,0.9366
+14,Que pedras preciosas devem ser colocadas na bolsa para que ela carregue o maior ,Aplicar,7,0.9291
+15,Se a condição de que as pedras preciosas devem ser mantidas inteiras for descons,Aplicar,7,0.9204
+16,Se a condição da bolsa de Pedro carregar 5 quilos fosse mudada para uma carga má,Aplicar,7,0.9602
+16,"Se a barraca vende melancia, então qual das seguintes alternativas é sempre fals",Avaliar,12,0.9543
+17,"Se a condição “se a barraca não vende tangerina, então ela vende banana” for sus",Avaliar,12,0.9632
+19,"Se Flor e Gina participam, cada uma, de uma oﬁcina que tem apenas um estudante e",Analisar,18,0.9791
+21,"Se Flor participa da oﬁcina de Secretariado, qual das seguintes alternativas é s",Avaliar,18,0.9684
+22,Se Mauro coordena apenas uma oﬁcina e o maior número possível de estudantes part,Analisar,18,0.9652
+24,"Se Vivian salta antes de Beto, então qual dos seguintes pode ser o segundo a sal",Avaliar,23,0.9525
+25,Qual das seguintes alternativas é sempre verdadeira?,Avaliar,23,0.9694
+31,"Se dois quartos são limpos domingo e sábado, então em qual dia João deve limpar ",Analisar,29,0.9378
+33,"Se João limpa o quarto 2 no domingo, qual das seguintes alternativas é uma lista",Analisar,29,0.9511
+36,Se exatamente dois membros da diretoria votam a favor da proposta na reunião ini,Analisar,35,0.9691
+39,"Se na segunda reunião U vota a favor da proposta, qual das alternativas seguinte",Analisar,35,0.9763
+40,"Se S vota a favor da proposta na segunda reunião, qual das alternativas seguinte",Avaliar,35,0.9807
+19,"Se Meire e Nair têm a mesma pontuação, pelo menos quantos amigos devem ter pontu",Aplicar,17,0.9743
+20,A ordem de classiﬁcação de cada um dos amigos poderia ser completamente determin,Aplicar,17,0.9312
+21,"Se a pontuação de Nair é igual à de um outro amigo, qual das seguintes alternati",Avaliar,17,0.9584
+22,Qual é o número mínimo de diferentes pontuações dos nove amigos?,Aplicar,17,0.9384
+23,"Suponha que os amigos sejam classiﬁcados de acordo com sua pontuação, do primeir",Aplicar,17,0.9215
+25,"Se três tapetes de lã são escolhidos, então qualquer das alternativas seguintes ",Analisar,24,0.9668
+26,Os tapetes escolhidos para a exposição podem incluir qualquer dos seguintes exce,Analisar,24,0.9801
+27,"Se apenas um tapete de seda é escolhido para a exibição, então os outros tapetes",Analisar,24,0.9764
+28,"Se exatamente quatro tapetes são escolhidos, então os tapetes escolhidos poderia",Analisar,24,0.9765
+29,"Se todos os três tapetes de seda são escolhidos, então cada uma das alternativas",Analisar,24,0.97
+30,"Se exatamente seis tapetes são escolhidos, a exposição deve incluir:",Analisar,24,0.9834
+2,Qual das alternativas seguintes é a pessoa que foi o Paciente Zero?,Aplicar,2,1.0
+3,Qual das alternativas seguintes é a pessoa que infectou diretamente o maior núme,Avaliar,2,0.9751
+3,Qual das alternativas seguintes é a pessoa que foi o Paciente Zero?,Aplicar,2,1.0
+4,Qual das alternativas seguintes é a pessoa que infectou diretamente o maior núme,Avaliar,2,0.9751
+5,Qual das alternativas seguintes é a pessoa que foi o Paciente Zero?,Aplicar,2,1.0
+6,Qual das alternativas seguintes é a pessoa que infectou diretamente o maior núme,Avaliar,2,0.9757
+5,Qual das alternativas seguintes é a pessoa que foi o Paciente Zero?,Aplicar,2,1.0
+6,Qual das alternativas seguintes é a pessoa que infectou diretamente o maior núme,Avaliar,2,0.9757
+6,Qual é o número máximo de estradas que podem ser construídas seguindo o plano do,Aplicar,5,0.9931
+4,Qual é o número mínimo de estradas que podem ser construídas seguindo o plano do,Aplicar,5,1.0
+5,Qual é o número máximo de estradas que podem ser construídas seguindo o plano do,Aplicar,5,0.9931
+9,Qual é o número mínimo de estradas que podem ser construídas seguindo o plano do,Aplicar,5,1.0
+10,Qual é o número máximo de estradas que podem ser construídas seguindo o plano do,Aplicar,5,0.9931
+11,Se num passeio pelos cômodos Dona Minhoca percorre o comprimento inteiro de cada,Aplicar,8,0.9738
+12,Qual das seguintes alternativas é uma ordem correta de cômodos num passeio em qu,Avaliar,8,1.0
+13,Se Dona Minhoca está no cômodo D e deseja ir para o cômodo C por uma sequência d,Compreender,8,0.9726
+14,Se Dona Minhoca quer passear pelos cômodos da sua residência usando apenas túnei,Aplicar,8,0.9822
+15,Se num passeio pelos cômodos Dona Minhoca percorre o comprimento inteiro de cada,Aplicar,8,0.9738
+13,"Se Pipa é a quarta estudante a se apresentar, qual das seguintes alternativas é ",Analisar,12,0.9396
+14,"Se Ula se apresentar antes de Teco, qual das seguintes alternativas não pode ser",Analisar,12,0.9373
+15,"Se Quico é o terceiro a se apresentar, então Ula se apresenta imediatamente após",Analisar,12,0.9405
+12,"Se Holanda não recebe medalha, então qual dos seguintes são dois países que cert",Avaliar,11,0.9469
+13,"Se Grécia tem pontuação menor do que Brasil, então cada uma das alternativas aba",Avaliar,11,0.9333
+14,Qual dos seguintes é um país que não recebe medalha?,Avaliar,11,0.9554
+15,"Se Finlândia tem pontuação menor do que exatamente quatro outros países, então q",Avaliar,11,0.9367
+9,"Se Pedro viaja num assento de trás, qual das seguintes poderia ser uma distribui",Aplicar,3,0.9778
+10,"Se Paula viaja ao lado de João, qual das aﬁrmações abaixo é sempre falsa?",Analisar,3,0.9201
+10,"Se o arranjo branco é o terceiro a ser vendido, qual das seguintes alternativas ",Analisar,9,0.9833
+11,"Se o arranjo vermelho é vendido imediatamente depois do arranjo amarelo, qual da",Analisar,9,0.97
+7,Qual das seguintes alternativas é uma ordem correta em que os arranjos foram ven,Analisar,9,0.9868
+8,"Se o arranjo branco é o terceiro a ser vendido, qual das seguintes alternativas ",Analisar,9,0.9722
+9,"Se o arranjo vermelho é vendido imediatamente depois do arranjo amarelo, qual da",Analisar,9,0.9579
+10,"Se o arranjo vermelho é o primeiro a ser vendido, em quantas ordens diferentes o",Aplicar,9,0.9611
+13,Qual das seguintes alternativas é uma ordem correta em que os arranjos foram ven,Analisar,9,0.9868
+14,"Se o arranjo branco é o terceiro a ser vendido, qual das seguintes alternativas ",Analisar,9,0.9722
+15,"Se o arranjo vermelho é vendido imediatamente depois do arranjo amarelo, qual da",Analisar,9,0.9579
+14,Qual dos seguintes não pode ser o quinto atleta a terminar a corrida?,Analisar,13,0.9787
+15,Qual das seguintes é a melhor posição que P pode terminar a corrida?,Analisar,13,0.974
+11,Qual das seguintes alternativas é uma ordem correta em que os estudantes podem s,Aplicar,3,1.0
+12,Qual das seguintes alternativas é sempre verdadeira?,Analisar,3,0.9811
+14,"Se a família N é vizinha do lado oeste da família K, então qual das seguintes aﬁ",Analisar,11,0.9658
+15,"Se a família O mora numa casa ao leste da casa da família M, então qual das segu",Avaliar,11,0.9821
+2,Se Dona Mônica tem 52 anos e sabemos que um ﬁlho tem 15 anos e outro ﬁlho tem 19,Aplicar,1,0.9914
+1,"Qual das alternativas abaixo é uma possível ordem de chegada, do primeiro ao últ",Compreender,1,1.0
+1,"Qual das alternativas abaixo é uma possível ordem de chegada, do primeiro ao últ",Compreender,1,1.0
+2,"Se cada ﬁlho toca exatamente dois instrumentos, qual o número de ﬁlhos de Paulo ",Aplicar,2,1.0
+2,"Se cada ﬁlho toca exatamente dois instrumentos, qual o número de ﬁlhos de Paulo ",Aplicar,2,1.0
+4,"Se o muro tem dez metros de altura, Dona Lesma sobe sete metros por dia e escorr",Aplicar,3,0.9983
+3,"Se o muro tem cinco metros de altura, Dona Lesma sobe dois metros por dia e esco",Aplicar,3,1.0
+4,"Se o muro tem dez metros de altura, Dona Lesma sobe sete metros por dia e escorr",Aplicar,3,0.9983
+1,"Se o muro tem seis metros de altura, o Sr. Caramujo sobe três metros por dia e e",Aplicar,3,0.9113
+2,"Se o muro tem treze metros de altura e o Sr. Caramujo sobe seis metros por dia, ",Aplicar,3,0.9051
+1,"Se o muro tem seis metros de altura, o Sr. Caramujo sobe três metros por dia e e",Aplicar,3,0.9113
+2,"Se o muro tem treze metros de altura e o Sr. Caramujo sobe seis metros por dia, ",Aplicar,3,0.9051
+8,"Para conseguir exatamente 8 litros de combustível (em qualquer vasilhame), qual ",Aplicar,7,0.999
+7,"Para conseguir exatamente 4 litros de combustível (em qualquer vasilhame), qual ",Aplicar,7,1.0
+8,"Para conseguir exatamente 8 litros de combustível (em qualquer vasilhame), qual ",Aplicar,7,0.999
+13,"Se A e D estão em posições sucessivas (um imediatamente após o outro, em qualque",Analisar,11,0.9502
+5,"Qual das seguintes alternativas poderia ser o resultado da pesquisa, do time men",Avaliar,11,1.0
+6,Qual das seguintes alternativas é a lista de todos os times que podem ser o quar,Analisar,11,0.9755
+7,"Se A e D estão em posições sucessivas (um imediatamente após o outro, em qualque",Analisar,11,0.9502
+8,"Se D é o time menos votado, qual das seguintes alternativas é sempre verdadeira?",Aplicar,11,0.9854
+17,Os cachorros (ou cachorro) que são levados para passear por cada irmão são compl,Aplicar,15,0.9756
+19,Qual das seguintes alternativas é sempre verdadeira?,Avaliar,15,0.9683
+20,"Se Tadeu leva Einstein para passear, qual das seguintes alternativas é sempre fa",Avaliar,15,0.9639
+10,"Se o mágico apresentar C como a quinta mágica, qual das seguintes alternativas é",Analisar,9,0.9752
+12,"Se F é a segunda mágica a ser apresentada, qual das seguintes aﬁrmativas é neces",Analisar,9,0.9627
+13,Cada uma das seguintes mágicas poderia ser apresentada imediatamente após B exce,Analisar,9,0.9699
+16,"Qual das seguintes alternativas é uma possível lista das mágicas apresentadas, d",Analisar,9,1.0
+17,"Se o mágico apresentar C como a quinta mágica, qual das seguintes alternativas é",Analisar,9,0.9752
+18,"Se E é apresentada imediatamente após F, qual poderia ser a segunda mágica apres",Compreender,9,0.9627
+19,"Se F é a segunda mágica a ser apresentada, qual das seguintes aﬁrmativas é neces",Analisar,9,0.9627
+20,Cada uma das seguintes mágicas poderia ser apresentada imediatamente após B exce,Analisar,9,0.9699
+16,"Se Marisa almoça na cantina D segunda-feira, qual das seguintes alternativas é s",Analisar,14,0.9274
+17,Qual das seguintes alternativas é a lista de todas as cantinas em que Rui poderi,Analisar,14,0.9622
+18,"Se Edu almoça na cantina B duas vezes durante a semana, qual das seguintes aﬁrma",Avaliar,14,0.91
+20,Se Rui almoça na cantina C na quinta-feira e Edu almoça na cantina C na segunda-,Analisar,14,0.9229
+14,"Se K é visitada em algum momento após E, e J é a sexta escola visitada, então qu",Analisar,11,0.9713
+15,Qual das seguintes alternativas fornece informação suﬁciente para determinar com,Aplicar,11,0.9674
+2,A palavra cifrada TOJSBNCVP representa que palavra na comunicação entre eles?,Aplicar,1,0.9167
+1,Qual das alternativas seguintes seria usada para representar a palavra NAVIO?,Aplicar,1,1.0
+2,A palavra cifrada TOJSBNCVP representa que palavra na comunicação entre eles?,Aplicar,1,0.9167
+1,Qual das alternativas seguintes seria usada para representar a palavra NAVIO?,Aplicar,1,1.0
+2,A palavra cifrada TOJSBNCVP representa que palavra na comunicação entre eles?,Aplicar,1,0.9167
+3,Qual das alternativas abaixo é um possível resultado quando a busca é ‘Silvi? Ma,Compreender,3,1.0
+4,A busca que poderia ser usada para encontrar o nome Chico Buarque de Holanda é:,Aplicar,3,0.9118
+3,Qual das alternativas abaixo é um possível resultado quando a busca é ‘Silvi? Ma,Compreender,3,1.0
+4,A busca que poderia ser usada para encontrar o nome Chico Buarque de Holanda é:,Aplicar,3,0.9118
+7,Qual amigo tem a menor popularidade?,Aplicar,6,0.9989
+6,Qual amigo tem a maior popularidade?,Aplicar,6,1.0
+7,Qual amigo tem a menor popularidade?,Aplicar,6,0.9989
+10,Qual amigo tem a maior popularidade?,Aplicar,6,1.0
+11,Qual amigo tem a menor popularidade?,Aplicar,6,0.9989
+12,Qual das seguintes posições não pode ser o destino de Dona Pulga? P R S T Q,Analisar,8,1.0
+11,"Se o departamento Sapatos não ocupa o andar mais alto, então qual das seguintes ",Analisar,9,0.9637
+12,Qual dos seguintes poderiam ser os departamentos que ocupam respectivamente o an,Aplicar,9,0.9661
+14,"Se o departamento Brinquedos ocupa o andar 3, então qual das seguintes aﬁrmativa",Aplicar,9,0.9574
+8,"Qual das seguintes poderia ser a lista completa dos departamentos, do andar 1 ao",Aplicar,9,1.0
+9,"Se o departamento Decoração ocupa o andar 3, então qual das seguintes é a lista ",Analisar,9,0.9747
+10,"Se o departamento Sapatos não ocupa o andar mais alto, então qual das seguintes ",Analisar,9,0.9637
+11,Qual dos seguintes poderiam ser os departamentos que ocupam respectivamente o an,Aplicar,9,0.9661
+12,Se o departamento Sapatos não ocupa o andar imediatamente acima do departamento ,Avaliar,9,0.9526
+13,"Se o departamento Brinquedos ocupa o andar 3, então qual das seguintes aﬁrmativa",Aplicar,9,0.9574
+13,"Qual das seguintes poderia ser a lista completa dos departamentos, do andar 1 ao",Aplicar,9,1.0
+14,"Se o departamento Decoração ocupa o andar 3, então qual das seguintes é a lista ",Analisar,9,0.9747
+15,"Se o departamento Sapatos não ocupa o andar mais alto, então qual das seguintes ",Analisar,9,0.9637
+16,Qual dos seguintes poderiam ser os departamentos que ocupam respectivamente o an,Aplicar,9,0.9661
+17,Se o departamento Sapatos não ocupa o andar imediatamente acima do departamento ,Avaliar,9,0.9526
+18,"Se o departamento Brinquedos ocupa o andar 3, então qual das seguintes aﬁrmativa",Aplicar,9,0.9574
+17,Qual o número máximo de alunos na banda?,Aplicar,15,0.9598
+18,"Se o aluno 1 e o aluno 3 não são escolhidos, então qual dos seguintes é um par d",Analisar,15,0.9684
+19,"Se os alunos 5 e 6 são ambos escolhidos, então qual dos seguintes alunos é sempr",Analisar,15,0.9686
+20,"Se ambos os alunos 6 e 7 não são escolhidos, então qual o número máximo de aluno",Aplicar,15,0.9565
+14,Qual das seguintes poderia ser a lista de alunos escolhidos para formar a banda?,Aplicar,15,1.0
+15,"Se exatamente dois alunos são escolhidos para a banda, então qual dos seguintes ",Analisar,15,0.9733
+16,Qual o número máximo de alunos na banda?,Aplicar,15,0.9598
+17,"Se o aluno 1 e o aluno 3 não são escolhidos, então qual dos seguintes é um par d",Analisar,15,0.9684
+18,"Se os alunos 5 e 6 são ambos escolhidos, então qual dos seguintes alunos é sempr",Analisar,15,0.9686
+19,"Se ambos os alunos 6 e 7 não são escolhidos, então qual o número máximo de aluno",Aplicar,15,0.9565
+19,Qual das seguintes poderia ser a lista de alunos escolhidos para formar a banda?,Aplicar,15,1.0
+20,"Se exatamente dois alunos são escolhidos para a banda, então qual dos seguintes ",Analisar,15,0.9733
+21,Qual o número máximo de alunos na banda?,Aplicar,15,0.9598
+22,"Se o aluno 1 e o aluno 3 não são escolhidos, então qual dos seguintes é um par d",Analisar,15,0.9684
+23,"Se os alunos 5 e 6 são ambos escolhidos, então qual dos seguintes alunos é sempr",Analisar,15,0.9686
+24,"Se ambos os alunos 6 e 7 não são escolhidos, então qual o número máximo de aluno",Aplicar,15,0.9565
+23,Qual é o número total de bicicletas que poderiam ser a primeira a chegar?,Aplicar,21,0.9723
+24,"Se a bicicleta roxa é a quinta a chegar, então qual das seguintes aﬁrmativas é s",Aplicar,21,0.9755
+25,Qual das seguintes é a posição mais tardia que a bicicleta marrom pode ter chega,Aplicar,21,0.9813
+26,"Se a bicicleta azul foi a segunda a chegar, então qual das seguintes aﬁrmativas ",Analisar,21,0.9566
+25,Qual das seguintes poderia ser a ordem em que as bicicletas chegaram na biciclet,Analisar,21,1.0
+26,Qual das seguintes aﬁrmativas é sempre verdadeira?,Aplicar,21,0.9759
+27,Qual é o número total de bicicletas que poderiam ser a primeira a chegar?,Aplicar,21,0.9723
+28,"Se a bicicleta roxa é a quinta a chegar, então qual das seguintes aﬁrmativas é s",Aplicar,21,0.9755
+29,Qual das seguintes é a posição mais tardia que a bicicleta marrom pode ter chega,Aplicar,21,0.9813
+30,"Se a bicicleta azul foi a segunda a chegar, então qual das seguintes aﬁrmativas ",Analisar,21,0.9566
+28,Em qual dos seguintes dias as manchetes sempre incluem Música?,Analisar,27,0.9512
+29,Se Música é incluído na sexta-feira e Esporte é incluido em três dias consecutiv,Analisar,27,0.9286
+30,Para quantos dos tópicos é possível ser incluído em exatamete quatro dos cinco d,Analisar,27,0.9708
+33,Se Música é incluído na terça-feira e o menor número possível de tópicos são inc,Analisar,27,0.9553
+20,Qual dos seguintes dias tem o menor número de tópicos distintos incluídos nas ma,Analisar,27,1.0
+21,Em qual dos seguintes dias as manchetes sempre incluem Música?,Analisar,27,0.9512
+22,Se Música é incluído na sexta-feira e Esporte é incluido em três dias consecutiv,Analisar,27,0.9286
+23,Para quantos dos tópicos é possível ser incluído em exatamete quatro dos cinco d,Analisar,27,0.9708
+24,Se Esporte é incluído na sextafeira e os dias em que Música é incluído não são t,Avaliar,27,0.9252
+25,"Se Esporte é incluído na segundafeira, quantas combinações diferentes de dias e ",Aplicar,27,0.9562
+26,Se Música é incluído na terça-feira e o menor número possível de tópicos são inc,Analisar,27,0.9553
+36,Qual dos seguintes é um par de itens que não podem ser comprados juntos por Aldo,Analisar,34,0.9559
+37,"Se Aldo compra exatamente quatro itens, incluindo peixe, feijão e carne, ele pod",Aplicar,34,0.9529
+38,"Se Aldo compra repolho e batata mas não compra arroz, então ele precisa comprar:",Analisar,34,0.9483
+39,"Se Aldo compra vagem, carne e arroz, então qual das seguintes aﬁrmativas é sempr",Aplicar,34,0.9453
+40,"Se Aldo compra exatamente quatro itens, incluindo leite e repolho, os dois outro",Aplicar,34,0.954
+27,Qual das seguintes poderia ser a lista completa dos itens que Aldo compra?,Analisar,34,1.0
+28,"Se Aldo compra carne, então ele certamente compra qual dos seguintes itens?",Aplicar,34,0.9568
+29,Qual dos seguintes é um par de itens que não podem ser comprados juntos por Aldo,Analisar,34,0.9559
+30,"Se Aldo compra exatamente quatro itens, incluindo peixe, feijão e carne, ele pod",Aplicar,34,0.9529
+31,"Se Aldo compra repolho e batata mas não compra arroz, então ele precisa comprar:",Analisar,34,0.9483
+32,"Se Aldo compra vagem, carne e arroz, então qual das seguintes aﬁrmativas é sempr",Aplicar,34,0.9453
+33,"Se Aldo compra exatamente quatro itens, incluindo leite e repolho, os dois outro",Aplicar,34,0.954
+35,Se exatamente uma instalação de painel ocorre entre a instalação na casa D e a i,Analisar,34,0.9695
+37,A instalação do painel na casa C poderia ser:,Analisar,34,0.9724
+38,Se a instalação na casa E ocorre imediatamente antes ou imediatamente depois da ,Analisar,34,0.9632
+39,A quarta instalação realizada pela empresa não pode ser:,Analisar,34,0.9678
+9,"Três clientes diferentes entram no banco e solicitam retiradas de DL$ 21, DL$ 17",Aplicar,8,0.9815
+1,Os dois jogadores sentados ao lado de Beto são:,Aplicar,1,1.0
+1,Os dois jogadores sentados ao lado de Beto são:,Aplicar,1,1.0
+8,Qual das seguintes alternativas é necessariamente verdadeira?,Aplicar,7,0.941
+5,"Qual das seguintes alternativas poderia ser uma lista ordenada das amigas, da ma",Aplicar,7,1.0
+6,Qual das seguintes alternativas é necessariamente verdadeira?,Aplicar,7,0.941
+3,Qual das alternativas abaixo não é um palíndromo?,Compreender,9,1.0
+9,Qual das alternativas abaixo não é um palíndromo?,Compreender,9,1.0
+12,Qual das seguintes alternativas poderia ser verdadeira?,Compreender,10,0.9764
+9,Qual das seguintes alternativas poderia ser uma lista completa e correta das ﬂor,Compreender,10,1.0
+10,"Se o jardim tem lírio, então qual das seguintes alternativas é necessariamente v",Aplicar,10,0.9792
+11,Qual das seguintes alternativas poderia ser verdadeira?,Compreender,10,0.9764
+15,"Se Júlia se apresenta imediatamente após Isa, então qual das seguintes alternati",Analisar,13,0.9442
+13,Qual das alternativas seguintes poderia ser uma lista completa e correta da orde,Analisar,13,1.0
+14,Qual das alternativas abaixo é a lista completa das alunas que podem ser a prime,Compreender,13,0.9876
+15,"Se Júlia se apresenta imediatamente após Isa, então qual das seguintes alternati",Analisar,13,0.9442
+14,"Se Aldo participa da OBI, então qual das alternativas seguintes é a lista comple",Analisar,12,0.9894
+15,"Se Douglas não participa da OBM, então qual das alternativas é a lista completa ",Analisar,12,0.9859
+2,Se A = 22 e B = 10 qual o menor valor inteiro possível para C tal que a média e ,Aplicar,1,0.9659
+9,"Se A = 7, B = 2 e C = 6, os valores da média e da mediana são respectivamente:",Aplicar,1,1.0
+10,Se A = 22 e B = 10 qual o menor valor inteiro possível para C tal que a média e ,Aplicar,1,0.9659
+3,"Se A = 7, B = 2 e C = 6, os valores da média e da mediana são respectivamente:",Aplicar,1,1.0
+4,Se A = 22 e B = 10 qual o menor valor inteiro possível para C tal que a média e ,Aplicar,1,0.9659
+4,Suponha que o governo decida construir o menor número possível de pontes de form,Aplicar,3,0.9993
+3,Suponha que o governo decida construir o menor número possível de pontes de form,Aplicar,3,0.9277
+4,Suponha que o governo decida construir o menor número possível de pontes de form,Aplicar,3,0.9277
+7,Suponha que o governo decida construir o menor número possível de pontes de form,Aplicar,3,1.0
+8,Suponha que o governo decida construir o menor número possível de pontes de form,Aplicar,3,0.9993
+8,"Se J desembarca da van em algum momento antes de I, então qual das seguintes alt",Analisar,5,0.9781
+5,"Qual das seguintes alternativas poderia ser a ordem, do primeiro ao último, em q",Analisar,5,1.0
+6,Qual das seguintes alternativas poderia ser verdadeira?,Avaliar,5,0.971
+7,"Se F é o segundo juiz a desembarcar da van, então qual das seguintes alternativa",Aplicar,5,0.9828
+8,"Se J desembarca da van em algum momento antes de I, então qual das seguintes alt",Analisar,5,0.9781
+9,"Qual das seguintes alternativas poderia ser a ordem, do primeiro ao último, em q",Analisar,5,1.0
+10,Qual das seguintes alternativas poderia ser verdadeira?,Avaliar,5,0.971
+11,"Se F é o segundo juiz a desembarcar da van, então qual das seguintes alternativa",Aplicar,5,0.9828
+12,"Se J desembarca da van em algum momento antes de I, então qual das seguintes alt",Analisar,5,0.9781
+11,"Se as classiﬁcações de Pong, Onda e Kola forem consecutivas (isto é, uma imediat",Analisar,9,0.9623
+12,Qual o número total de nomes cujas classiﬁcações podem ser determinadas pelo res,Aplicar,9,0.9247
+13,Qual o maior número possível de nomes que poderiam estar entre os três nomes mai,Analisar,9,0.9532
+14,"Se Pong recebeu mais votos do que Jazz, então qual é o maior número possível de ",Aplicar,9,0.9516
+13,"Qual das seguintes alternativas poderia ser a ordem dos nomes, do primeiro ao sé",Analisar,9,1.0
+14,Qual das seguintes alternativas é sempre verdadeira?,Aplicar,9,0.9741
+15,"Se as classiﬁcações de Pong, Onda e Kola forem consecutivas (isto é, uma imediat",Analisar,9,0.9623
+16,Qual o número total de nomes cujas classiﬁcações podem ser determinadas pelo res,Aplicar,9,0.9247
+17,Se Kim visita a obra no dia 4 e Mara visita a obra em algum dia após o dia em qu,Analisar,15,0.9704
+18,"Se Hebe visita a obra no dia 2, então qual das seguintes alternativas é a lista ",Analisar,15,0.9724
+19,"Se Hebe visita a obra no dia seguinte ao dia em que Kim visita a obra, e se Fide",Aplicar,15,0.96
+20,Se o dia em que Gil visita a obra e o dia em que Lea visita a obra são ambos ant,Analisar,15,0.9769
+17,"Qual das seguintes alternativas poderia ser a ordem, do dia 1 ao dia 7, em que o",Analisar,15,1.0
+18,"Se Jael visita a obra no dia 1, então qual dos seguintes engenheiros obrigatoria",Aplicar,15,0.9742
+19,Se Kim visita a obra no dia 4 e Mara visita a obra em algum dia após o dia em qu,Analisar,15,0.9704
+20,"Se Hebe visita a obra no dia 2, então qual das seguintes alternativas é a lista ",Analisar,15,0.9724
+2,Se Cecília tem 52 palitos e quer desenhar duas casinhas com o mesmo número de an,Aplicar,1,0.9568
+5,Quantos palitos são necessários para construir uma casinha de quatro andares?,Aplicar,1,1.0
+6,Se Cecília tem 52 palitos e quer desenhar duas casinhas com o mesmo número de an,Aplicar,1,0.9568
+12,"Se Ana e Beto voam juntos no mesmo avião, então qual das seguintes alternativas ",Analisar,11,0.9824
+13,"Se Cida e Flávio são as únicas pessoas em um dos aviões, então qual das seguinte",Analisar,11,0.9607
+15,"Se o maior número possível de pilotos e co-pilotos voam no avião 4, então quanto",Aplicar,11,0.9278
+19,"Se Q é o quinto turista a desembarcar da van, então cada uma das alternativas se",Analisar,16,0.9862
+20,"Se V desembarca da van em algum momento antes de Z, então qual das seguintes alt",Compreender,16,0.98
+8,"Se Sara bate o pênalti imediatamente após Paula, então qual das seguintes altern",Aplicar,7,0.9708
+7,"Qual das alternativas abaixo poderia ser a ordem da cobrança dos pênaltis, do pr",Aplicar,7,1.0
+8,"Se Sara bate o pênalti imediatamente após Paula, então qual das seguintes altern",Aplicar,7,0.9708
+9,Cada uma das alternativas seguintes poderia ser verdadeira exceto:,Analisar,7,0.983
+10,"Se Vitória é a terceira a bater o pênalti, qual das seguines alternativas é semp",Avaliar,7,0.9677
+2,Qual o total de pontos que o campeão de um torneio ganha?,Aplicar,11,1.0
+13,"Se a ordem num turno é Rita, Paulo, Sara, Tito e nenhum participante é eliminado",Analisar,12,0.9916
+15,"Se dois turnos ocorrem sem que nenhum participante seja eliminado, e se a ordem ",Analisar,12,0.984
+6,"Se a ordem num turno é Tito, Paulo, Rita, Sara e somente Rita é eliminada nesse ",Analisar,12,1.0
+7,"Se a ordem num turno é Rita, Paulo, Sara, Tito e nenhum participante é eliminado",Analisar,12,0.9916
+8,"Se a ordem num turno é Paulo, Sara, Tito, Rita e nenhum participante é eliminado",Aplicar,12,0.992
+9,"Se dois turnos ocorrem sem que nenhum participante seja eliminado, e se a ordem ",Analisar,12,0.984
+15,"Se a ordem num turno é Tito, Paulo, Rita, Sara e somente Rita é eliminada nesse ",Analisar,12,1.0
+16,"Se a ordem num turno é Rita, Paulo, Sara, Tito e nenhum participante é eliminado",Analisar,12,0.9916
+17,"Se a ordem num turno é Paulo, Sara, Tito, Rita e nenhum participante é eliminado",Aplicar,12,0.992
+18,"Se dois turnos ocorrem sem que nenhum participante seja eliminado, e se a ordem ",Analisar,12,0.984
+19,Qual o número máximo de temperos que podem ser escolhidos?,Aplicar,16,0.9339
+20,"Se o cozinheiro escolher Hortelã, então qual das seguintes alternativas poderia ",Avaliar,16,0.9257
+21,"Se Cravo não é escolhido para a receita, então qual das seguintes alternativas é",Analisar,16,0.9615
+19,Qual das seguintes alternativas poderia ser a lista completa dos temperos escolh,Analisar,16,1.0
+20,"Se o cozinheiro escolhe Gengibre, então qual das alternativas seguintes é sempre",Aplicar,16,0.9228
+21,Qual das seguintes alternativas não pode ser verdadeira?,Avaliar,16,0.9365
+22,Qual o número máximo de temperos que podem ser escolhidos?,Aplicar,16,0.9339
+23,"Se o cozinheiro escolher Hortelã, então qual das seguintes alternativas poderia ",Avaliar,16,0.9257
+24,"Se Cravo não é escolhido para a receita, então qual das seguintes alternativas é",Analisar,16,0.9615
+23,"Se P é o segundo relógio que precisa de uma nova bateria, então qual das seguint",Analisar,22,0.9715
+24,Qual das seguintes alternativas é um relógio que sempre é inspecionado antes de ,Analisar,22,0.9769
+25,"Se O é inspecionado antes de N mas após L, então qual das seguintes alternativas",Analisar,22,0.9919
+26,"Se nem N nem L precisam de uma nova bateria, então qual das seguintes alternativ",Analisar,22,0.9796
+27,"Se ambos N e O precisam de novas baterias, então cada uma das seguintes alternat",Analisar,22,0.9867
+16,Qual das seguintes alternativas poderia ser verdadeira?,Analisar,22,1.0
+17,"Se P é o segundo relógio que precisa de uma nova bateria, então qual das seguint",Analisar,22,0.9715
+18,Qual das seguintes alternativas é um relógio que sempre é inspecionado antes de ,Analisar,22,0.9769
+19,"Se O é inspecionado antes de N mas após L, então qual das seguintes alternativas",Analisar,22,0.9919
+20,"Se nem N nem L precisam de uma nova bateria, então qual das seguintes alternativ",Analisar,22,0.9796
+21,"Se ambos N e O precisam de novas baterias, então cada uma das seguintes alternat",Analisar,22,0.9867
+25,Qual das seguintes alternativas poderia ser verdadeira?,Analisar,22,1.0
+26,"Se P é o segundo relógio que precisa de uma nova bateria, então qual das seguint",Analisar,22,0.9715
+27,Qual das seguintes alternativas é um relógio que sempre é inspecionado antes de ,Analisar,22,0.9769
+28,"Se O é inspecionado antes de N mas após L, então qual das seguintes alternativas",Analisar,22,0.9919
+29,"Se nem N nem L precisam de uma nova bateria, então qual das seguintes alternativ",Analisar,22,0.9796
+30,"Se ambos N e O precisam de novas baterias, então cada uma das seguintes alternat",Analisar,22,0.9867
+29,"Se ambos Kom e Nob se transformam em segdels, então exatamente quantos dos outro",Aplicar,28,0.9737
+31,Qual é o número máximo de doglins que se transformam em segdels se Mur não se tr,Aplicar,28,0.965
+33,"Se Led não se transforma em segdel, então cada uma das seguintes alternativas po",Avaliar,28,0.9675
+22,Qual das seguintes alternativas poderia ser uma lista completa dos doglins que s,Aplicar,28,1.0
+23,"Se ambos Kom e Nob se transformam em segdels, então exatamente quantos dos outro",Aplicar,28,0.9737
+24,"Se exatamente três doglins se transformam em segdels, então cada uma das seguint",Avaliar,28,0.9777
+25,Qual é o número máximo de doglins que se transformam em segdels se Mur não se tr,Aplicar,28,0.965
+26,"Se ambos Jiu e Nob se transformam em segdels, então qual das seguintes alternati",Analisar,28,0.9671
+27,"Se Led não se transforma em segdel, então cada uma das seguintes alternativas po",Avaliar,28,0.9675
+11,Qual das seguintes alternativas poderia ser uma lista completa dos doglins que s,Analisar,28,0.9941
+12,"Se exatamente dois doglins se transformam em segdels, então eles poderiam ser:",Analisar,28,0.9691
+13,"Se ambos Iko e Jiu não se transformam em segdels, qual das alternativas abaixo é",Analisar,28,0.9862
+14,"Se Led não se transforma em segdel, então cada uma das seguintes alternativas po",Avaliar,28,0.9619
+37,Se Arcadia é o primeiro jogo a ser lançado e Feras é o terceiro jogo a ser lança,Analisar,34,0.9754
+38,Qual das alternativas seguintes não pode ser o quinto jogo a ser lançado?,Avaliar,34,0.9855
+39,"Se Juízes é o sétimo jogo a ser lançado, então qual das seguintes alternativas n",Analisar,34,0.9814
+40,"Se Feras é o segundo jogo a ser lançado, então qual das seguintes alternativas é",Analisar,34,0.9746
+28,"Qual das seguintes alternativas poderia ser a ordem de lançamento dos jogos, do ",Analisar,34,1.0
+29,"Se Golaço é o quarto jogo a ser lançado, então cada uma das alternativas seguint",Aplicar,34,0.9766
+30,Cada uma das alternativas seguintes poderia ser falsa exceto:,Avaliar,34,0.9731
+31,Se Arcadia é o primeiro jogo a ser lançado e Feras é o terceiro jogo a ser lança,Analisar,34,0.9754
+32,Qual das alternativas seguintes não pode ser o quinto jogo a ser lançado?,Avaliar,34,0.9855
+33,"Se Juízes é o sétimo jogo a ser lançado, então qual das seguintes alternativas n",Analisar,34,0.9814
+34,"Se Feras é o segundo jogo a ser lançado, então qual das seguintes alternativas é",Analisar,34,0.9746
+11,Cada uma das alternativas seguintes é uma criança que pode ir junto com Bernardo,Aplicar,10,0.9393
+12,"Se Bernardo e Caio vão na mesma perua, qual das seguintes crianças também vai ne",Aplicar,10,0.9629
+14,Qual das alternativas abaixo é uma criança que não vai na mesma perua que Albert,Analisar,10,0.9491
+15,"Se Bernardo vai na mesma perua que Fernanda, então Giulia deve ir numa perua na ",Aplicar,10,0.9408
+38,Cada uma das seguintes séries poderia ser transmitida às 22:00 ou mais tarde exc,Avaliar,35,0.9672
+39,Qual das seguintes é uma série que poderia ser transmitida às 20:00?,Aplicar,35,0.9601
+40,"Se Quantum é transmitida às 22:00, então qual das alternativas é sempre verdadei",Avaliar,35,0.9523
+3,"Para a sequência S = {10, 22, 9, 33, 21, 50, 41, 61, 81} qual o número de elemen",Aplicar,2,0.9464
+4,Para qual das sequências a seguir a maior subsequência máxima tem exatamente doi,Aplicar,2,1.0
+5,"Para a sequência S = {10, 22, 9, 33, 21, 50, 41, 61, 81} qual o número de elemen",Aplicar,2,0.9464
+5,"Se queijo e tomate puderem ser usados em pastéis diferentes, mas todas as outras",Analisar,4,0.9684
+12,Qual das seguintes alternativas é uma ordem correta para os corredores participa,Analisar,6,1.0
+13,"Se Maria corre o primeiro trecho, qual das seguintes alternativas é a lista comp",Aplicar,6,0.9729
+5,Qual das seguintes alternativas é uma lista correta das camas em que as amigas d,Aplicar,8,1.0
+6,Qual das seguintes alternativas é sempre verdadeira?,Avaliar,8,0.9748
+8,Qual das seguintes alternativas é uma lista correta das camas em que as amigas d,Aplicar,8,1.0
+9,Qual das seguintes alternativas é sempre verdadeira?,Avaliar,8,0.9748
+10,Qual o maior número de rotas que poderão ser suspensas?,Analisar,7,1.0
+11,Vamos chamar de custo total a soma dos custos das rotas que continuarão funciona,Aplicar,7,0.9546
+12,Quantas canções podem ocupar a faixa mais distante do centro?,Aplicar,11,0.9558
+14,"Se K é mais distante do centro quanto possível, então qual das seguintes alterna",Analisar,11,0.9695
+15,Qual das seguintes alternativas é um par de canções que ambas não podem ser adja,Analisar,11,0.9765
+7,"Se William é mais baixo do que Carla, quantos netos podem ocupar a posição 5?",Aplicar,6,0.9145
+6,"Se Vó Joana tem duas netas e os valores das moedas são 12, 10, 20, 10, 7, 8 qual",Aplicar,1,1.0
+7,"Se Vó Joana tem três netas e os valores das moedas são 50, 10, 25, 16, 3, 11, 8 ",Analisar,1,0.9941
+8,Qual das alternativas abaixo mostra uma cadeia que não é palíndroma?,Avaliar,3,1.0
+9,"Considere a seguinte cadeia de caracteres, que vamos chamar de X: abbxxabxbaxabb",Aplicar,3,0.9643
+6,Qual a menor quantidade de recheios que a pizza deve conter para satisfazer as c,Analisar,5,0.9591
+7,Qual das alternativas abaixo mostra uma pizza que não obedece às restrições do c,Analisar,5,0.9893
+8,Qual a maior quantidade de recheios que a pizza pode ter satisfazendo as condiçõ,Analisar,5,0.9637
+9,Suponha que no máximo quatro recheios serão usados na pizza e que atum será incl,Analisar,5,0.9496
+9,Qual das alternativas abaixo mostra uma pizza que obedece às condições do client,Analisar,5,1.0
+10,Qual a menor quantidade de recheios que a pizza deve conter para satisfazer as c,Analisar,5,0.9591
+11,Qual das alternativas abaixo mostra uma pizza que não obedece às restrições do c,Analisar,5,0.9893
+12,Suponha que no máximo quatro recheios serão usados na pizza e que atum será incl,Analisar,5,0.9496
+12,"Se Eletra, Kidz e Giga aparecem na ordenação em posições consecutivas (ou seja, ",Analisar,10,0.9564
+14,Qual o número total de nomes cuja posição na lista ordenada já pode ser determin,Aplicar,10,0.9498
+13,Qual das seguintes alternativas poderia ser uma lista dos nome ordenados do mais,Analisar,10,1.0
+14,"Se Eletra, Kidz e Giga aparecem na ordenação em posições consecutivas (ou seja, ",Analisar,10,0.9564
+15,Se a empresa ﬁzer uma lista de todos os nomes que poderiam estar entre os três m,Aplicar,10,0.9681
+16,Qual o número total de nomes cuja posição na lista ordenada já pode ser determin,Aplicar,10,0.9498
+10,Qual das seguintes alternativas poderia ser uma lista dos nome ordenados do mais,Analisar,10,1.0
+11,Qual das seguintes alternativas é necessariamente verdadeira?,Avaliar,10,0.971
+12,"Se Eletra, Kidz e Giga aparecem na ordenação em posições consecutivas (ou seja, ",Analisar,10,0.9564
+13,Se a empresa ﬁzer uma lista de todos os nomes que poderiam estar entre os três m,Aplicar,10,0.9681
+14,Qual o número total de nomes cuja posição na lista ordenada já pode ser determin,Aplicar,10,0.9498
+18,Qual das seguintes alternativas é necessariamente verdadeira?,Analisar,15,0.9772
+20,"Se Luma e Kanji são compradas pelo mesmo feiticeiro, qual das seguintes aﬁrmativ",Analisar,15,0.9685
+17,Qual das seguintes alternativas poderia ser uma lista completa e correta de feit,Analisar,15,1.0
+18,Qual das seguintes aﬁrmativas poderia ser verdadeira?,Compreender,15,0.9699
+19,Qual das seguintes alternativas é necessariamente verdadeira?,Analisar,15,0.9772
+20,As vassouras (ou vassoura) que são compradas por cada feiticeiro são completamen,Aplicar,15,0.9711
+7,Cada uma das alternativas seguintes poderia ser a segunda prova na terça-feira e,Analisar,5,0.9782
+8,Se corrida ocorre em algum momento após nado livre então qual das seguintes alte,Analisar,5,0.9725
+17,Neto poderia ocupar quantas das barracas?,Analisar,15,0.9297
+18,"Se Mário ocupa a barraca 5, então qual das alternativas é necessariamente verdad",Analisar,15,0.9561
+19,Qual das seguintes alternativas poderia ser uma ocupação correta de barracas?,Analisar,15,0.9548
+20,Suponha que a restrição “Júlia ocupa uma barraca que é mais próxima do início do,Analisar,15,0.8951
+1,"Se N é igual a 5, a ordem dos carros na largada, do primeiro ao último, é 1 2 3 ",Aplicar,3,1.0
+2,"Se N é igual a 4, a ordem dos carros na largada, do primeiro ao último, é 1 2 3 ",Analisar,3,0.9877
+3,"Se N é igual a 5, a ordem dos carros na largada, do primeiro ao último, é 1 2 3 ",Aplicar,3,1.0
+4,"Se N é igual a 4, a ordem dos carros na largada, do primeiro ao último, é 1 2 3 ",Analisar,3,0.9877
+6,Quantas potências de 2 há na representação binária do número 164?,Aplicar,5,0.9596
+8,Quantas potências de 2 há em comum na representação binária dos números 122 e 14,Aplicar,5,0.9657
+3,Quais potências de 2 estão na representação binária do número 597?,Aplicar,5,1.0
+4,Quantas potências de 2 há na representação binária do número 164?,Aplicar,5,0.9596
+5,Quantas potências de 2 há na representação binária do número 255?,Lembrar,5,0.9662
+6,Quantas potências de 2 há em comum na representação binária dos números 122 e 14,Aplicar,5,0.9657
+10,"Se P é o quarto candidato a ser entrevistado, qual das seguintes alternativas é ",Analisar,9,0.9827
+11,"Se U é entrevistado em algum momento antes de T, qual das seguintes alternativas",Analisar,9,0.9809
+12,"Se Q é o terceiro a ser entrevistado, então U é entrevistado imediatamente após ",Analisar,9,0.9808
+5,Qual das alternativas abaixo é uma ordem em que os candidatos poderiam ser entre,Analisar,9,1.0
+6,"Se P é o quarto candidato a ser entrevistado, qual das seguintes alternativas é ",Analisar,9,0.9827
+7,"Se U é entrevistado em algum momento antes de T, qual das seguintes alternativas",Analisar,9,0.9809
+8,"Se Q é o terceiro a ser entrevistado, então U é entrevistado imediatamente após ",Analisar,9,0.9808
+15,"Se exatamente duas chaves estão ligadas, então qual das seguintes é uma chave qu",Analisar,13,0.9603
+16,"Se a chave 6 e a chave 7 estão ambas desligadas, então qual é a maior carga do p",Aplicar,13,0.9418
+17,"Se a chave 5 e a chave 6 estão ambas ligadas, então qual das seguintes chaves es",Aplicar,13,0.9595
+18,Qual é a carga máxima do painel?,Aplicar,13,0.936
+13,Qual das seguintes alternativas poderia ser a lista completa das chaves que estã,Aplicar,13,1.0
+14,"Se a chave 1 e a chave 3 estão ambas desligadas, então qual das seguintes altern",Analisar,13,0.966
+15,"Se exatamente duas chaves estão ligadas, então qual das seguintes é uma chave qu",Analisar,13,0.9603
+16,"Se a chave 6 e a chave 7 estão ambas desligadas, então qual é a maior carga do p",Aplicar,13,0.9418
+17,"Se a chave 5 e a chave 6 estão ambas ligadas, então qual das seguintes chaves es",Aplicar,13,0.9595
+18,Qual é a carga máxima do painel?,Aplicar,13,0.936
+25,Qual das seguintes alternativas poderia ser a lista completa das chaves que estã,Aplicar,13,1.0
+26,"Se a chave 1 e a chave 3 estão ambas desligadas, então qual das seguintes altern",Analisar,13,0.966
+27,"Se exatamente duas chaves estão ligadas, então qual das seguintes é uma chave qu",Analisar,13,0.9603
+28,"Se a chave 6 e a chave 7 estão ambas desligadas, então qual é a maior carga do p",Aplicar,13,0.9418
+29,"Se a chave 5 e a chave 6 estão ambas ligadas, então qual das seguintes chaves es",Aplicar,13,0.9595
+30,Qual é a carga máxima do painel?,Aplicar,13,0.936
+21,"Se exatamente uma loja vende fogão, então qual das seguintes alternativas poderi",Avaliar,19,0.9908
+22,Qual das seguintes alternativas é sempre verdadeira?,Analisar,19,0.9921
+23,"Se V é uma de exatamente três lojas que vendem lava-roupa, então qual das seguin",Analisar,19,0.9748
+19,Qual das seguintes alternativas poderia ser verdadeira?,Avaliar,19,1.0
+20,Qual das seguintes alternativas poderia ser verdadeira?,Analisar,19,1.0
+21,"Se exatamente uma loja vende fogão, então qual das seguintes alternativas poderi",Avaliar,19,0.9908
+22,Qual das seguintes alternativas é sempre verdadeira?,Analisar,19,0.9921
+23,"Se V é uma de exatamente três lojas que vendem lava-roupa, então qual das seguin",Analisar,19,0.9748
+24,"Se ambas as lojas S e V vendem fogão, qual das seguintes alternativas poderia se",Aplicar,19,0.992
+27,"Se Vitor está no time Koalas, então cada uma das alternativas seguintes é sempre",Aplicar,25,0.9476
+29,"Se Wagner está no time Koalas, então qual das seguintes alternativas é sempre ve",Avaliar,25,0.9354
+30,Qual dos seguintes estudantes não pode estar no time Leões?,Analisar,25,0.9621
+25,Qual das seguintes alternativas poderia ser a composição do time Leões?,Aplicar,25,1.0
+26,"Se Quézia e Wagner estão no mesmo time, qual dos seguintes estudantes deve també",Analisar,25,0.9444
+27,"Se Vitor está no time Koalas, então cada uma das alternativas seguintes é sempre",Aplicar,25,0.9476
+28,"Se Vitor está no time Mamutes, então qual das seguintes alternativas é o time Ko",Avaliar,25,0.9581
+29,"Se Wagner está no time Koalas, então qual das seguintes alternativas é sempre ve",Avaliar,25,0.9354
+30,Qual dos seguintes estudantes não pode estar no time Leões?,Analisar,25,0.9621
+9,Qual das seguintes alternativas poderia ser a composição do time Leões?,Aplicar,25,1.0
+10,"Se Quézia e Wagner estão no mesmo time, qual dos seguintes estudantes deve també",Analisar,25,0.9444
+11,"Se Vitor está no time Koalas, então cada uma das alternativas seguintes é sempre",Aplicar,25,0.9476
+12,"Se Vitor está no time Mamutes, então qual das seguintes alternativas é o time Ko",Avaliar,25,0.9581
+32,"Se o temporal passa por Otinga em algum momento antes de passar por Jarina, entã",Analisar,31,0.9707
+33,Se o temporal causa apenas chuva em cada cidade pela qual passa após passar por ,Analisar,31,0.9623
+34,"Se o temporal passa por Jarina em algum momento antes de passar por Otinga, entã",Analisar,31,0.9577
+35,"Se o temporal passa por Otinga em algum momento antes de passar por Lueira, entã",Analisar,31,0.968
+31,"Qual das seguintes alternativas poderia ser uma order em que temporal passa, da ",Analisar,31,1.0
+32,"Se o temporal passa por Otinga em algum momento antes de passar por Jarina, entã",Analisar,31,0.9707
+33,Se o temporal causa apenas chuva em cada cidade pela qual passa após passar por ,Analisar,31,0.9623
+34,"Se o temporal passa por Jarina em algum momento antes de passar por Otinga, entã",Analisar,31,0.9577
+35,"Se o temporal passa por Otinga em algum momento antes de passar por Lueira, entã",Analisar,31,0.968
+37,"Se a pergunta de André é 45.316 e a resposta de Flávia é ‘> < = > >’, qual das a",Aplicar,36,0.9706
+38,"Imagine que após fazer 3 perguntas, com os números 12.345, 14.972 e 88.658, e an",Aplicar,36,0.962
+39,"Suponha que André, antes de iniciar o jogo, decide que vai escolher de antemão q",Aplicar,36,0.9389
+36,"Se André faz duas perguntas, a primeira sendo 12.345 e a segunda sendo 48.719, q",Aplicar,36,1.0
+37,"Se a pergunta de André é 45.316 e a resposta de Flávia é ‘> < = > >’, qual das a",Aplicar,36,0.9706
+38,"Imagine que após fazer 3 perguntas, com os números 12.345, 14.972 e 88.658, e an",Aplicar,36,0.962
+39,"Suponha que André, antes de iniciar o jogo, decide que vai escolher de antemão q",Aplicar,36,0.9389
+40,"Suponha agora que André não tem suas perguntas “pré-ﬁxadas”, e pode, após cada p",Analisar,36,0.9539
+8,Qual das seguintes poderia ser a ordem de entrada no palco de uma lista parcial ,Analisar,7,0.9452
+9,Cada um dos seguintes palhaços poderia ser o primeiro a entrar no palco EXCETO:,Analisar,7,0.9573
+11,"Se Farofa entra no palco em algum momento após Dunga, então qual das seguintes a",Avaliar,7,0.96
+12,Qual das seguintes é uma posição em que Farofa não pode entrar no palco?,Analisar,7,0.9563
+19,Qual das seguintes alternativas poderia a ordem em que os palhaços entram no pal,Analisar,7,1.0
+20,Qual das seguintes poderia ser a ordem de entrada no palco de uma lista parcial ,Analisar,7,0.9452
+21,Cada um dos seguintes palhaços poderia ser o primeiro a entrar no palco EXCETO:,Analisar,7,0.9573
+22,"Se Espirro é o último palhaço a entrar no palco, então cada uma das alternativas",Avaliar,7,0.9678
+23,"Se Farofa entra no palco em algum momento após Dunga, então qual das seguintes a",Avaliar,7,0.96
+24,Qual das seguintes é uma posição em que Farofa não pode entrar no palco?,Analisar,7,0.9563
+14,"Se M e N têm o mesmo número de votos, pelo menos quantos estudantes devem ter nú",Analisar,13,0.9754
+16,"Se o número de votos de N é igual ao de um outro estudante, qual das seguintes a",Avaliar,13,0.9667
+18,Suponha que os números de votos dos estudantes sejam todos diferentes. Qual das ,Analisar,13,0.9473
+6,Qual o número total de vales-pizza que o campeão (ou a campeã) do torneio ganha?,Aplicar,1,0.9918
+4,Se Senhor Toupeira está na cozinha e deseja ir para a sala por uma sequência de ,Aplicar,2,0.9517
+5,Se Senhor Toupeira quer passear pelos cômodos da sua residência usando apenas tú,Aplicar,2,0.9659
+7,Se num passeio pelos cômodos Senhor Toupeira percorre o comprimento inteiro de c,Aplicar,2,1.0
+8,Qual das seguintes alternativas é uma ordem correta de cômodos num passeio em qu,Compreender,2,0.9691
+9,Se Senhor Toupeira está na cozinha e deseja ir para a sala por uma sequência de ,Aplicar,2,0.9517
+10,Se Senhor Toupeira quer passear pelos cômodos da sua residência usando apenas tú,Aplicar,2,0.9659
+11,"Se o carro J não ultrapassou o carro K, qual a melhor posição e a pior posição q",Analisar,6,1.0
+9,"Se Coari for lançado em algum momento antes de Juruá, qual das seguintes alterna",Analisar,7,0.973
+10,Qual das seguintes alternativas é a lista completa dos satélites que podem ser l,Aplicar,7,0.9706
+5,"Qual das seguintes alternativas é uma possível ordem de lançamento, do primeiro ",Aplicar,7,1.0
+6,Qual das seguintes alternativas é a lista completa dos satélites que podem ser l,Analisar,7,0.9706
+12,"Qual das seguintes alternativas é uma possível ordem de lançamento, do primeiro ",Aplicar,7,1.0
+13,"Se o Tefé for o quarto satélite lançado, qual das seguintes alternativas é sempr",Analisar,7,0.9744
+14,"Se Coari for lançado em algum momento antes de Juruá, qual das seguintes alterna",Analisar,7,0.973
+15,Qual das seguintes alternativas é a lista completa dos satélites que podem ser l,Aplicar,7,0.9706
+13,"Se Taís e Zélia aparecem juntas em uma fotografia, então qual das seguintes afir",Aplicar,12,0.9635
+14,Qual o número máximo de amigos que poderia aparecer em uma fotografia em que Yar,Aplicar,12,0.967
+15,"Se Ula e Zélia aparecem juntas em uma fotografia, então exatamente quantos outro",Aplicar,12,0.9743
+8,"Se Taís e Zélia aparecem juntas em uma fotografia, então qual das seguintes afir",Aplicar,12,0.9635
+9,Qual o número máximo de amigos que poderia aparecer em uma fotografia em que Yar,Aplicar,12,0.967
+10,"Se Ula e Zélia aparecem juntas em uma fotografia, então exatamente quantos outro",Aplicar,12,0.9743
+4,Se a gerente indica que o número da primeira caixinha para um certo tipo deve se,Aplicar,3,0.9856
+4,Se a gerente indica que o número da primeira caixinha para um certo tipo deve se,Aplicar,3,1.0
+5,Se a gerente indica que o número da primeira caixinha para um certo tipo deve se,Aplicar,3,0.9856
+12,Qual das alternativas seguintes é um par de salas devem ter cores diferentes uma,Avaliar,11,0.9649
+15,"Se o diretor quiser pintar F com cor diferente de G, e K com a mesma cor de H, m",Analisar,11,0.9198
+6,Qual o número de cubinhos que não terão qualquer face pintada de preto?,Aplicar,5,0.9963
+5,Qual o número de cubinhos que terão três faces pintadas de preto?,Aplicar,5,1.0
+6,Qual o número de cubinhos que não terão qualquer face pintada de preto?,Aplicar,5,0.9963
+9,"Se a entrega para L é feita após a entrega para G, então qual das alternativas p",Avaliar,7,0.9686
+10,Qual das seguintes alternativas é sempre falsa?,Avaliar,7,0.9605
+5,Qual das seguintes alternativas é uma ordem em que as entregas poderiam ser feit,Analisar,7,0.9315
+6,"Se primeira entrega é para M e a terceira entrega é para L, então qual das segui",Analisar,7,0.9035
+7,"Se a entrega para K é feita antes da entrega para L, então qual das alternativas",Avaliar,7,0.9062
+8,Qual das seguintes alternativas é sempre falsa?,Avaliar,7,0.8823
+7,Qual das seguintes alternativas é uma ordem em que as entregas poderiam ser feit,Analisar,7,1.0
+8,"Se a quarta entrega é para H, então qual das seguintes alternativas é sempre ver",Avaliar,7,0.9701
+9,"Se a entrega para L é feita após a entrega para G, então qual das alternativas p",Avaliar,7,0.9686
+10,Qual das seguintes alternativas é sempre falsa?,Avaliar,7,0.9605
+12,"Se a camada de morango não é colocada imediatamente acima da camada de coco, ent",Analisar,11,0.953
+13,"Se a sexta camada não é morango, então qual das alternativas seguintes é a lista",Analisar,11,0.9692
+14,"Se a terceira camada é de abacaxi, então qual das alternativas seguintes poderia",Analisar,11,0.9531
+15,"Qual das seguintes alternativas poderia ser a primeira e a segunda camada, de ba",Analisar,11,0.9589
+13,"Qual das seguintes alternativas poderia ser a lista das camadas do bolo, de baix",Analisar,11,1.0
+14,"Se a camada de morango não é colocada imediatamente acima da camada de coco, ent",Analisar,11,0.953
+15,"Se a terceira camada é de abacaxi, então qual das alternativas seguintes poderia",Analisar,11,0.9531
+16,"Qual das seguintes alternativas poderia ser a primeira e a segunda camada, de ba",Analisar,11,0.9589
+16,"Qual das seguintes alternativas poderia ser a lista das camadas do bolo, de baix",Analisar,11,1.0
+17,"Se a camada de morango não é colocada imediatamente acima da camada de coco, ent",Analisar,11,0.953
+18,"Se a sexta camada não é morango, então qual das alternativas seguintes é a lista",Analisar,11,0.9692
+19,"Se a terceira camada é de abacaxi, então qual das alternativas seguintes poderia",Analisar,11,0.9531
+20,"Qual das seguintes alternativas poderia ser a primeira e a segunda camada, de ba",Analisar,11,0.9589
+19,"Se Sílvia recebe seis mensagens, sendo a quinta de Lia, então qual das seguintes",Analisar,16,0.9606
+20,"Se Sílvia recebe duas mensagens de Lia, qual é o maior número de mensagens que e",Aplicar,16,0.9438
+17,Qual das seguintes alternativas poderia ser a lista das mensagens que Sílvia rec,Analisar,16,1.0
+18,Qual é o número máximo de mensagens que Sílvia recebe após a primeira mensagem d,Aplicar,16,0.9351
+19,"Se Sílvia recebe exatamente quatro mensagens, então qual das seguintes alternati",Avaliar,16,0.9635
+20,"Se Sílvia recebe seis mensagens, sendo a quinta de Lia, então qual das seguintes",Analisar,16,0.9606
+11,"Se o jogador contratado é Raí, então qual das seguintes alternativas é sempre ve",Analisar,9,0.9706
+12,"Se Raí tem o menor custo, então qual das seguintes alternativas poderia ser fals",Avaliar,9,0.9571
+11,Qual das seguintes alternativas poderia ser a lista dos jogadores em ordem de cu,Analisar,9,1.0
+12,Qual dos seguintes jogadores não pode ter o quarto menor custo?,Avaliar,9,0.9718
+13,"Se o jogador contratado é Raí, então qual das seguintes alternativas é sempre ve",Analisar,9,0.9706
+14,Qual das seguintes alternativas é sempre verdadeira?,Analisar,9,0.9725
+15,"Se Raí tem o menor custo, então qual das seguintes alternativas poderia ser fals",Avaliar,9,0.9571
+12,"Qual dos seguintes alunos poderia jogar em duas partidas consecutivas (ou seja, ",Analisar,11,0.9713
+13,"Se Tuca joga a partida 4, qual das seguintes alternativas poderia ser verdadeira",Analisar,11,0.957
+14,Qual das seguintes alternativas poderia ser verdadeira?,Analisar,11,0.9542
+15,Qual das seguintes alternativas é a lista completa dos alunos que não podem joga,Analisar,11,0.9621
+41,Qual das seguintes poderia ser uma lista dos alunos que jogam as quatro partidas,Analisar,11,1.0
+42,"Qual dos seguintes alunos poderia jogar em duas partidas consecutivas (ou seja, ",Analisar,11,0.9713
+43,"Se Tuca joga a partida 4, qual das seguintes alternativas poderia ser verdadeira",Analisar,11,0.957
+44,Qual das seguintes alternativas poderia ser verdadeira?,Analisar,11,0.9542
+45,Qual das seguintes alternativas é a lista completa dos alunos que não podem joga,Analisar,11,0.9621
+22,"Se G é o segundo carro mais caro, então qual das seguintes alternativas poderia ",Analisar,21,0.9772
+25,"Se H é mais caro do que J e menos caro do que K, então qual das alternativas seg",Analisar,21,0.9824
+16,"Qual das alternativas abaixo é uma ordenação dos carros, do mais caro ao menos c",Analisar,21,1.0
+17,"Se G é o segundo carro mais caro, então qual das seguintes alternativas poderia ",Analisar,21,0.9772
+18,Qual dos seguintes não pode ser o carro mais caro?,Avaliar,21,0.9835
+19,"Se L é mais caro do que F, então qual das seguintes alternativas poderia ser ver",Aplicar,21,0.9767
+20,"Se H é mais caro do que J e menos caro do que K, então qual das alternativas seg",Analisar,21,0.9824
+21,"Qual das alternativas abaixo é uma ordenação dos carros, do mais caro ao menos c",Analisar,21,1.0
+22,"Se G é o segundo carro mais caro, então qual das seguintes alternativas poderia ",Analisar,21,0.9772
+23,Qual dos seguintes não pode ser o carro mais caro?,Avaliar,21,0.9835
+24,"Se L é mais caro do que F, então qual das seguintes alternativas poderia ser ver",Aplicar,21,0.9767
+25,"Se H é mais caro do que J e menos caro do que K, então qual das alternativas seg",Analisar,21,0.9824
+27,"Se o Estado X exporta chá e soja, então qual das seguintes alternativas poderia ",Analisar,26,0.9665
+28,"Se o Estado Z exporta chá e trigo, então qual das seguintes alternativas é sempr",Analisar,26,0.966
+29,Qual das seguintes produções agrícolas não pode ser exportada por ambos os Estad,Analisar,26,0.9684
+30,Qual dos seguintes pares não pode ser as duas produções agrícolas que o Estado Y,Analisar,26,0.9725
+36,"Qual das seguintes alternativas poderia ser a lista completa, para cada Estado, ",Analisar,26,1.0
+37,"Se o Estado X exporta chá e soja, então qual das seguintes alternativas poderia ",Analisar,26,0.9665
+38,"Se o Estado Z exporta chá e trigo, então qual das seguintes alternativas é sempr",Analisar,26,0.966
+39,Qual das seguintes produções agrícolas não pode ser exportada por ambos os Estad,Analisar,26,0.9684
+40,Qual dos seguintes pares não pode ser as duas produções agrícolas que o Estado Y,Analisar,26,0.9725
+32,"Se M é o sétimo problema resolvido, então qualquer das seguintes alternativas po",Avaliar,31,0.9792
+35,"Se L é o quinto problema resolvido, então qual das seguintes alternativas poderi",Avaliar,31,0.9929
+26,Qual das seguintes alternativas poderia ser verdadeira?,Avaliar,31,1.0
+27,"Se M é o sétimo problema resolvido, então qualquer das seguintes alternativas po",Avaliar,31,0.9792
+28,Qual dos seguintes é um problema que não pode ser o quinto a ser resolvido?,Analisar,31,0.9725
+29,"Se J é o terceiro problema resolvido, então qual das seguintes alternativas é se",Compreender,31,0.9844
+30,"Se L é o quinto problema resolvido, então qual das seguintes alternativas poderi",Avaliar,31,0.9929
+37,"Se o carro V não recebe lavagem especial, qual das seguintes alternativas é semp",Analisar,36,0.9799
+39,Qual das seguintes alternativas é sempre verdadeira?,Analisar,36,0.9803
+40,Qual das seguintes alternativas é a lista completa dos carros que certamente rec,Analisar,36,0.9866
+31,Qual das seguintes alternativas poderia ser uma lista de carros na ordem em que ,Analisar,36,1.0
+32,"Se o carro V não recebe lavagem especial, qual das seguintes alternativas é semp",Analisar,36,0.9799
+33,"Se os dois últimos carros lavados recebem o mesmo tipo de lavagem, então qual da",Avaliar,36,0.9825
+34,Qual das seguintes alternativas é sempre verdadeira?,Analisar,36,0.9803
+35,Qual das seguintes alternativas é a lista completa dos carros que certamente rec,Analisar,36,0.9866
+26,Qual das seguintes alternativas poderia ser uma lista de carros na ordem em que ,Analisar,36,1.0
+27,"Se o carro V não recebe lavagem especial, qual das seguintes alternativas é semp",Analisar,36,0.9799
+28,"Se os dois últimos carros lavados recebem o mesmo tipo de lavagem, então qual da",Avaliar,36,0.9825
+29,Qual das seguintes alternativas é sempre verdadeira?,Analisar,36,0.9803
+30,Qual das seguintes alternativas é a lista completa dos carros que certamente rec,Analisar,36,0.9866
+23,Qual dos seguintes é um aluno que certamente participa da corrida?,Compreender,21,0.9831
+25,"Se I chega em terceiro lugar, cada uma das alternativas seguintes poderia ser ve",Analisar,21,0.9726
+1,Qual das alternativas abaixo é a lista correta de casacos esquecidos e seus resp,Aplicar,1,1.0
+2,Qual das alternativas abaixo é a lista correta de casacos esquecidos e seus resp,Aplicar,1,1.0
+3,"Se ele descansa para tomar um chá depois de colocar 485 frascos na prateleira, q",Aplicar,2,0.9946
+3,"Se ele descansa para tomar um chá depois de colocar 8 frascos na prateleira, qua",Aplicar,2,1.0
+4,"Se ele descansa para tomar um chá depois de colocar 485 frascos na prateleira, q",Aplicar,2,0.9946
+8,Qual a senha correta?,Analisar,4,1.0
+5,Qual a senha correta?,Analisar,4,1.0
+6,O número de tríades que contêm o dígito 2 e o número de tríades que contêm o díg,Aplicar,5,0.9823
+9,Quantas tríades são números pares?,Aplicar,5,1.0
+10,O número de tríades que contêm o dígito 2 e o número de tríades que contêm o díg,Aplicar,5,0.9823
+13,"Se Bia nada em algum momento antes de Maria, então qual das alternativas seguint",Analisar,12,0.9494
+14,"Se o último a nadar é Caio, então qual das alternativas seguintes é a lista comp",Analisar,12,0.9689
+15,"Qual das seguintes alternativas poderia ser o primeiro e o segundo a nadar, resp",Analisar,12,0.9609
+9,"Qual das seguintes alternativas poderia ser a lista dos nadadores, do primeiro a",Analisar,12,1.0
+10,"Se Bia nada em algum momento antes de Maria, então qual das alternativas seguint",Analisar,12,0.9494
+11,"Se o último a nadar é Caio, então qual das alternativas seguintes é a lista comp",Analisar,12,0.9689
+12,"Qual das seguintes alternativas poderia ser o primeiro e o segundo a nadar, resp",Analisar,12,0.9609
+3,"Na sequência abaixo o próximo número é formado somando o próprio valor (ou seja,",Aplicar,2,0.9829
+7,Na sequência abaixo o próximo número é formado somando sempre o mesmo valor (ou ,Aplicar,2,1.0
+8,"Na sequência abaixo o próximo número é formado somando o próprio valor (ou seja,",Aplicar,2,0.9829
+15,Considere que a posição da escola em natação é melhor do que em handebol e ambas,Analisar,13,0.9736
+9,"Ao virar as quatro cartas, qual das seguintes alternativas mostraria que João es",Avaliar,4,1.0
+10,Qual o menor subconjunto de cartas que devem ser viradas para mostrar a outra fa,Analisar,4,0.9656
+18,"Se Pia é da turma H, então qual das seguintes alternativas poderia ser verdadeir",Analisar,17,0.9288
+19,"Se a equipe de Oto ficou em segundo lugar, então qual das seguintes alternativas",Analisar,17,0.9295
+20,O parceiro (ou parceira) de Sara poderia ser qualquer dos seguintes exceto:,Analisar,17,0.9037
+13,Qual das seguintes alternativas poderia ser a lista dos membros e colocações das,Analisar,17,1.0
+14,"Se Pia é da turma H, então qual das seguintes alternativas poderia ser verdadeir",Analisar,17,0.9288
+15,"Se a equipe de Oto ficou em segundo lugar, então qual das seguintes alternativas",Analisar,17,0.9295
+16,O parceiro (ou parceira) de Sara poderia ser qualquer dos seguintes exceto:,Analisar,17,0.9037
+18,"Se Z foi o segundo a ganhar medalha, então cada uma das alternativas seguintes p",Analisar,17,0.9776
+19,Qual dos seguintes corredores certamente correu em algum dia antes do dia em que,Analisar,17,0.9357
+20,"Se nem X nem V ganharam medalhas, então qual das seguintes alternativas é sempre",Analisar,17,0.9771
+18,O salto de Mel não pode ser o,Aplicar,17,0.9341
+1,Qual das restrições está invertida?,Analisar,3,1.0
+7,Qual das restrições está invertida?,Analisar,3,1.0
+2,"Qual das seguintes é a ordem em que as amigas realizaram os pedidos, do primeiro",Aplicar,4,1.0
+8,"Qual das seguintes é a ordem em que as amigas realizaram os pedidos, do primeiro",Aplicar,4,1.0
+6,"Considere que a diretora ordenou que cada aluno deve receber exatamente 3 doces,",Aplicar,5,0.9532
+3,Considere que Paulo deseja distribuir doces para 8 alunos e possui 4 caixas com ,Aplicar,5,1.0
+4,"Considere que a diretora ordenou que cada aluno deve receber exatamente 3 doces,",Aplicar,5,0.9532
+5,Considere que Paulo deseja distribuir doces para 6 alunos e possui 6 caixas com ,Aplicar,5,0.9956
+6,"Considere que Paulo deseja distribuir doces para 24 alunos, a diretora ordenou q",Aplicar,5,0.9671
+1,Considere que Paulo deseja distribuir doces para 8 alunos e possui 4 caixas com ,Aplicar,5,1.0
+2,"Considere que a diretora ordenou que cada aluno deve receber exatamente 3 doces,",Aplicar,5,0.9532
+16,Considere a seguinte lista 1 3 5 7 1 2 8 3 9 2 3 8 1 3 5 2 Com essa lista de díg,Aplicar,15,0.957
+17,Qual o potencial da lista mostrada abaixo? 1 3 5 7 1 2 8 3 9 2 3 8 1 3 5 2,Aplicar,15,0.9968
+18,"Sabendo que o potencial da lista abaixo é 9394, qual deve ser o dígito X? 6 1 9 ",Aplicar,15,0.9693
+7,Qual o potencial da lista mostrada abaixo?,Aplicar,15,0.995
+8,"Com essa lista de dígitos, de quantas maneiras distintas o número 13 pode ser ob",Aplicar,15,0.9561
+9,Qual o potencial da lista mostrada abaixo?,Aplicar,15,0.995
+10,"Sabendo que o potencial da lista abaixo é 9394, qual deve ser o dígito X?",Aplicar,15,0.9686
+25,"Se o caminhão visita a obra P em algum momento antes do obra N, então qual das a",Avaliar,23,0.9833
+26,"Se o caminhão visita a obra M em algum momento antes de visitar a obra T, então ",Avaliar,23,0.9669
+27,Qual das seguintes poderia ser uma ordem em que o caminhão visita as obras?,Analisar,23,1.0
+28,"Se o caminhão visita a obra T em algum momento antes de visitar a obra M, então ",Avaliar,23,0.9672
+29,"Se o caminhão visita a obra P em algum momento antes do obra N, então qual das a",Avaliar,23,0.9833
+30,"Se o caminhão visita a obra M em algum momento antes de visitar a obra T, então ",Avaliar,23,0.9669
+31,"Se o caminhão entrega areia para cada obra visitada após a obra N, então qual da",Aplicar,23,0.9818
+13,Qual das seguintes poderia ser uma ordem em que o caminhão visita as obras?,Analisar,23,1.0
+14,"Se o caminhão visita a obra T em algum momento antes de visitar a obra M, então ",Avaliar,23,0.9672
+15,"Se o caminhão visita a obra P em algum momento antes do obra N, então qual das a",Avaliar,23,0.9833
+16,"Se o caminhão visita a obra M em algum momento antes de visitar a obra T, então ",Avaliar,23,0.9669
+17,"Se o caminhão entrega areia para cada obra visitada após a obra N, então qual da",Aplicar,23,0.9818
+36,Qual das seguintes alternativas é sempre verdadeira?,Analisar,35,0.9417
+37,"Se Carla almoça no restaurante Z na segunda-feira, qual das seguintes alternativ",Analisar,35,0.9411
+38,Qual das seguintes alternativas é a lista de todos os restaurantes em que Deco p,Analisar,35,0.9642
+40,Se Deco almoça no restaurante T na quinta-feira e Aldo almoça no restaurante T n,Analisar,35,0.9476
+38,Qual das alternativas seguintes poderia ser a lista dos restaurantes em que Bela,Analisar,35,1.0
+39,Qual das seguintes alternativas é sempre verdadeira?,Analisar,35,0.9417
+40,"Se Carla almoça no restaurante Z na segunda-feira, qual das seguintes alternativ",Analisar,35,0.9411
+41,Qual das seguintes alternativas é a lista de todos os restaurantes em que Deco p,Analisar,35,0.9642
+42,"Se Aldo almoça no restaurante Y duas vezes durante a semana, qual das seguintes ",Avaliar,35,0.928
+43,Se Deco almoça no restaurante T na quinta-feira e Aldo almoça no restaurante T n,Analisar,35,0.9476
+25,Qual das alternativas seguintes poderia ser a lista dos restaurantes em que Bela,Analisar,35,1.0
+26,Qual das seguintes alternativas é sempre verdadeira?,Analisar,35,0.9417
+27,"Se Carla almoça no restaurante Z na segunda-feira, qual das seguintes alternativ",Analisar,35,0.9411
+28,Qual das seguintes alternativas é a lista de todos os restaurantes em que Deco p,Analisar,35,0.9642
+29,"Se Aldo almoça no restaurante Y duas vezes durante a semana, qual das seguintes ",Avaliar,35,0.928
+30,Se Deco almoça no restaurante T na quinta-feira e Aldo almoça no restaurante T n,Analisar,35,0.9476
+20,Quantos quadradinhos de cor cinza possui o quadrado com lado igual a 10?,Aplicar,19,0.9952
+21,Quantos quadradinhos de cor branca possui o quadrado com lado igual a 15?,Aplicar,19,0.9848
+22,Quantos quadradinhos de cor cinza possui o quadrado com lado igual a 15?,Aplicar,19,0.9797
