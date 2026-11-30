@@ -107,9 +107,17 @@ python deduplicar_obi.py --input OBI_bloom.csv --output OBI_bloom_dedup.csv --th
 
 O primeiro comando refaz a classificação a partir das questões do corpus e grava o resultado em um arquivo novo. O segundo refaz a deduplicação. Como a classificação é feita por um modelo de linguagem, uma nova execução pode atribuir níveis diferentes em parte das questões.
 
-## Licença
+## Licença e direitos
 
-A licença [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) cobre o que foi produzido pelos autores: a organização estruturada dos dados, o nível de Bloom atribuído, a justificativa da classificação e a marcação de deduplicação. O texto das questões pertence à OBI e à SBC.
+Copyright (c) 2026 Mateus Brunozi e Nicole Alves Rodrigues.
+
+A organização estruturada dos dados, o nível de Bloom atribuído, a justificativa
+da classificação e a marcação de deduplicação estão licenciados sob a Creative
+Commons Atribuição 4.0 Internacional (CC BY 4.0), arquivo `LICENSE`.
+
+O texto das questões é da Olimpíada Brasileira de Informática (OBI) e da
+Sociedade Brasileira de Computação (SBC), que mantêm os direitos sobre ele.
+As provas originais estão em https://olimpiada.ic.unicamp.br/passadas/.
 
 ## Como citar
 
